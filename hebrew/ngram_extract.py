@@ -99,7 +99,14 @@ def main(targets, k_char3, k_char4, k_postri, k_lexbi):
                 if bn is None: continue
                 for ch in L.d(bn, "chapter"):
                     if any(s <= int(F.chapter.v(ch)) <= e for s, e in ranges):
-                        words.extend(L.d(ch, "word"))
+                        # Hebrew only, matching chunk_extract_big.unit_words:
+                        # Ezra 4:8-6:18 and 7:12-26 are Aramaic, as is Jer 10:11,
+                        # and a model of Hebrew must not be fitted to them.  Without
+                        # this the n-gram matrix carried 1542 words the
+                        # morphosyntactic matrix excluded, which also shifted the
+                        # passage boundaries so the two could not be joined.
+                        words.extend(w for w in L.d(ch, "word")
+                                     if F.language.v(w) == "Hebrew")
             if not words: continue
             verses, cur, curv = [], [], None
             for w in words:

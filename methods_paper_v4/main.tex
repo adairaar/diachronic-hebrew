@@ -697,7 +697,7 @@ in dependency order: corpus extraction from \bhsa{}, feature construction,
 validation, the permutation nulls, the undated predictions, and every robustness
 analysis reported below.  No number in this article is now produced by hand or
 at an interactive prompt; that this was not always true is the subject of the
-third paragraph.
+paragraphs below.
 
 Two properties are enforced, not merely claimed.  First, every quantity in the
 text is a macro read from a result file at build time; a missing result file
@@ -708,19 +708,44 @@ digest of each of its \NPipeOutputs{} outputs and compares them on the next run,
 so that a change anywhere becomes visible at once, not at the next reading.
 
 Running the pipeline twice from the corpus reproduces all \NPipeOutputs{}
-outputs byte for byte.  Achieving that required fixing three defects that a
-casual re-run would not have exposed: a feature matrix that no longer matched
-the extractor that had supposedly produced it, three result files that had been
-generated at an interactive prompt and never committed, and a permutation
-checkpoint that survived a corpus rebuild and was silently reused against a
-model it no longer described.  Each is the kind of error that changes published
-numbers without changing anything a reader can see.  Long-running stages now
-record a fingerprint of their inputs beside their checkpoint and refuse to
-resume across a mismatch.
+outputs byte for byte.  Reaching that point required fixing eight defects, none
+of which a casual re-run would have exposed, and several of which had already
+put stale figures into a draft of this article.
+
+Three concerned inputs that no longer matched whatever had produced them: a
+feature matrix that did not match its extractor, three result files generated at
+an interactive prompt and never committed, and a permutation checkpoint that
+survived a corpus rebuild and was silently reused against a model it no longer
+described.
+
+Three concerned the pipeline's reach.  Every script resolved its files through
+an absolute path belonging to the machine the analysis was developed on, so the
+pipeline ran nowhere else; paths are now resolved relative to the repository.
+Several calculations whose results are quoted here were absent from the runner, and
+because nothing rebuilt their inputs, four feature matrices had drifted out of
+step with the current extractor without any visible symptom; regenerating them
+moved the screening-power estimates and the specification curve reported below.
+The n-gram feature matrices were built without the language filter the
+morphosyntactic extractor applies, so they carried the Aramaic of Ezra and
+Jeremiah into a model of Hebrew, and the extra material displaced the passage
+boundaries so that the two feature families could not be aligned.
+
+The last two concerned determinism.  Two result files were written with whatever
+decimal representation their accumulated values happened to take, so their
+contents depended on whether a run had been interrupted rather than on what it
+computed; both now write a fixed precision.  The manuscript build invoked one
+generator before the generator that supplies its input, which succeeded only
+because that input was already on disk and fails on a fresh clone.
+
+Each of these is the kind of error that changes published numbers without
+changing anything a reader can see.  Long-running stages now record a
+fingerprint of their inputs beside their checkpoint and refuse to resume across
+a mismatch.
 
 The verification log is included in the repository.  Readers should note that
-reproducing the permutation nulls takes several hours; every other stage
-completes in about fifteen minutes.
+the two permutation nulls take roughly an hour each and the remaining stages
+about an hour together, and that the extraction stages require a local
+installation of \bhsa{} through Text-Fabric.
 
 \subsection*{Jackknife+ Prediction Intervals}
 

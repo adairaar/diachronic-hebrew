@@ -37,17 +37,29 @@ STAGES = [
     ("extract anchored corpus",
      ["python3", "chunk_extract_big.py", "--target", "500", "--klex", "250"],
      ["big_features_500.csv", "big_features_500_ctyp.csv"]),
+    # the specification curve reads 400/500/700/1000 and the power analysis
+    # 300/500/1000; extracting them here is what makes those stages runnable
+    # from a clone rather than from a directory somebody filled by hand
+    ("extract at 300 words", ["python3", "chunk_extract_big.py", "--target", "300",
+                              "--klex", "250"], ["big_features_300.csv"]),
+    ("extract at 400 words", ["python3", "chunk_extract_big.py", "--target", "400",
+                              "--klex", "250"], ["big_features_400.csv"]),
+    ("extract at 700 words", ["python3", "chunk_extract_big.py", "--target", "700",
+                              "--klex", "250"], ["big_features_700.csv"]),
+    ("extract at 1000 words", ["python3", "chunk_extract_big.py", "--target", "1000",
+                               "--klex", "250"], ["big_features_1000.csv"]),
     ("extract undated targets",
      ["python3", "target_chunks.py", "--target", "500"],
      ["target_chunks_500.csv"]),
     ("extract n-gram variant",
-     ["python3", "ngram_extract.py", "--targets", "500"],
-     ["ngram_features_500.csv"]),
+     ["python3", "ngram_extract.py", "--targets", "300", "500", "1000"],
+     ["ngram_features_300.csv", "ngram_features_500.csv",
+      "ngram_features_1000.csv"]),
     ("corpus descriptive audit",
      ["python3", "corpus_audit.py"],
      ["chunk_sizes.json", "feature_counts.json"]),
     ("clause-type comparison",
-     ["python3", "quicklobo.py"], []),
+     ["python3", "quicklobo.py"], ["quicklobo.log"]),
     ("clause-type leverage",
      ["python3", "clausetype_leverage.py"],
      ["clausetype_leverage.json"]),
@@ -105,6 +117,12 @@ STAGES = [
      ["python3", "share_control.py"], ["share_control.json"]),
     ("share pair provenance and subset sensitivity",
      ["python3", "share_provenance.py"], ["share_provenance.json"]),
+    ("screening power by passage size",
+     ["python3", "power_analysis_chunks.py"], ["power.log"]),
+    ("specification curve",
+     ["python3", "spec_curve.py"], ["spec_curve.csv", "spec_curve.json"]),
+    ("configuration sweep",
+     ["python3", "sweep.py"], ["sweep_summary.csv"]),
     ("greek genre control",
      ["python3", os.path.join(DH.GREEK, "greek_genre.py")], ["greek/greek_genre.json"]),
 ]
@@ -165,8 +183,9 @@ def main():
             continue
         t = time.time()
         print(f"[{i:>2}/{len(STAGES)}] {label:<40} ", end="", flush=True)
-        log = os.path.join(DH.RESULTS, "pipeline_logs",
-                           f"{i:02d}_{os.path.basename(cmd[1])}.log")
+        as_result = [o for o in outs if o.endswith(".log")]
+        log = resolve(as_result[0]) if as_result else os.path.join(
+            DH.RESULTS, "pipeline_logs", f"{i:02d}_{os.path.basename(cmd[1])}.log")
         os.makedirs(os.path.dirname(log), exist_ok=True)
         with open(log, "w") as fh:
             rc = subprocess.run(cmd, cwd=DH.HEBREW, stdout=fh, stderr=subprocess.STDOUT).returncode

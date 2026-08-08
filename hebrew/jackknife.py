@@ -87,6 +87,10 @@ for b in ALL:
           f"pair {100*pr:4.1f}%  MAE {m:5.1f}", flush=True)
 J = pd.DataFrame(rows).sort_values("rho")
 J.to_csv(DH.f("jackknife.csv"), index=False, float_format="%.12g")
+# and read it back, so the summary does not depend on whether the run was
+# interrupted: a resumed run summarises values that have been through the
+# 12-digit checkpoint and an uninterrupted one would not
+J = pd.read_csv(DH.f("jackknife.csv"))
 os.path.exists(CKPT) and os.remove(CKPT)
 print(f"\nrho across all 25 leave-one-out fits: "
       f"min {J.rho.min():+.3f} ({J.iloc[0].dropped}), "

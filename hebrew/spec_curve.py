@@ -204,10 +204,11 @@ for i, (s, f, a, c) in enumerate(GRID):
           f"  D {r.get('D_source_pred', float('nan')):>4.0f}"
           f"  P {r.get('P_source_pred', float('nan')):>4.0f}"
           f"   ({(time.time()-t0)/60:.1f} min)", flush=True)
-    pd.DataFrame(rows).to_csv(DH.f("spec_curve.csv"), index=False)
+    pd.DataFrame(rows).to_csv(DH.f("spec_curve.csv"), index=False, float_format="%.12g")
 
 D = pd.DataFrame(rows)
-D.to_csv(DH.f("spec_curve.csv"), index=False)
+D.to_csv(DH.f("spec_curve.csv"), index=False, float_format="%.12g")
+D = pd.read_csv(DH.f("spec_curve.csv"))
 passing = D[D.rho_genre > 0.2]
 print(f"\n{'='*78}\nSUMMARY\n{'='*78}")
 print(f"  {len(D)} specifications, {len(passing)} with genre-controlled rho > 0.20")

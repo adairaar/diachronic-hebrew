@@ -1,0 +1,54 @@
+[ 1/36] extract anchored corpus                  ok    0.5 min
+[ 2/36] extract at 300 words                     ok    0.3 min
+[ 3/36] extract at 400 words                     ok    0.3 min
+[ 4/36] extract at 700 words                     ok    0.3 min
+[ 5/36] extract at 1000 words                    ok    0.3 min
+[ 6/36] extract undated targets                  ok    0.3 min
+[ 7/36] extract n-gram variant                   ok    0.4 min
+[ 8/36] corpus descriptive audit                 ok    0.0 min
+[ 9/36] clause-type comparison                   ok    1.0 min
+[10/36] clause-type leverage                     ok    0.0 min
+[11/36] main leave-one-book-out                  ok   49.3 min
+[12/36] jackknife over books                     ok   10.7 min
+[13/36] nested configuration selection           ok    1.1 min
+[14/36] anchor sensitivity                       ok    1.0 min
+[15/36] predict undated targets                  ok    0.5 min
+[16/36] poems at three extractions               ok    0.7 min
+[17/36] jackknife+ intervals                     ok    0.4 min
+[18/36] poem intervals to jackknife+             ok    0.0 min
+[19/36] assemble published target table          ok    0.0 min
+[20/36] genre confound                           ok    0.0 min
+[21/36] genre, symmetric correction              ok    1.1 min
+[22/36] red-team ablations                       ok    0.6 min
+[23/36] lexical diagnosis                        ok    0.0 min
+[24/36] internal consistency                     ok    0.2 min
+[25/36] block separations under genre screen     ok    0.6 min
+[26/36] dispersion under genre screen            ok    0.5 min
+[27/36] permutation stopping-point table         ok    0.0 min
+[28/36] anchor-date bias direction               ok    0.7 min
+[29/36] feature scale test                       ok    0.7 min
+[30/36] variationist share features              ok    0.7 min
+[31/36] share-encoding controls                  ok    3.8 min
+[32/36] share pair provenance and subset sensitivity ok    1.0 min
+[33/36] screening power by passage size          ok    8.4 min
+[34/36] specification curve                      ok    0.0 min
+[35/36] configuration sweep                      ok    9.1 min
+[36/36] greek genre control                      ok    0.5 min
+
+all stages completed in 95 min
+
+==========================================================================
+REPRODUCIBILITY
+==========================================================================
+  identical : 43
+  changed   : 3
+  new       : 3
+  missing   : 0
+    [    new] block_robustness.json
+    [CHANGED] jackknife.json
+    [    new] null_stability.json
+    [    new] red_team.json
+    [CHANGED] spec_curve.csv
+    [CHANGED] spec_curve.json
+
+3 output(s) do not reproduce.

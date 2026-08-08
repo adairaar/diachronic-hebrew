@@ -1,0 +1,30 @@
+{
+  "n_spec": 48,
+  "n_pass": 44,
+  "ranges": {
+    "JE_source": {
+      "all_lo": 377.807580354,
+      "all_hi": 615.439751087,
+      "pass_lo": 377.807580354,
+      "pass_hi": 615.439751087,
+      "pass_ppost_lo": 0.38,
+      "pass_ppost_hi": 0.94
+    },
+    "D_source": {
+      "all_lo": 336.253665064,
+      "all_hi": 499.903364195,
+      "pass_lo": 336.253665064,
+      "pass_hi": 499.903364195,
+      "pass_ppost_lo": 0.74,
+      "pass_ppost_hi": 0.96
+    },
+    "P_source": {
+      "all_lo": 242.988688103,
+      "all_hi": 545.518145423,
+      "pass_lo": 242.988688103,
+      "pass_hi": 545.518145423,
+      "pass_ppost_lo": 0.64,
+      "pass_ppost_hi": 1.0
+    }
+  }
+}
