@@ -23,6 +23,11 @@ DH = _ilu.module_from_spec(_p); _p.loader.exec_module(DH)
 import numpy as np, pandas as pd
 import matplotlib
 matplotlib.use("Agg")
+# Type 42 (TrueType), not matplotlib's default Type 3.  Type 3 fonts are
+# bitmapped outlines that journal PDF checks reject, and pdfTeX cannot
+# apply font expansion to them, which breaks the manuscript build.
+matplotlib.rcParams["pdf.fonttype"] = 42
+matplotlib.rcParams["ps.fonttype"] = 42
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 

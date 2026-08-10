@@ -1,0 +1,194 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand*\HyPL@Entry[1]{}
+\bibstyle{plos2025}
+\HyPL@Entry{0<</S/D>>}
+\def\@LN@column{1}
+\citation{Hurvitz1982,Rooker1990,Polzin1976}
+\citation{Horrocks2010}
+\citation{Young2008,Rezetko2014}
+\def\@LN@column{1}
+\citation{Hurvitz1997,Rooker1990,Polzin1976,Young2003}
+\citation{Young2008,Rezetko2014}
+\citation{Hurvitz1982,Hurvitz2014,Robertson1972,Schniedewind2004}
+\citation{Young2008}
+\citation{Hurvitz1997}
+\def\@LN@column{1}
+\citation{Young2008,Rezetko2014}
+\def\@LN@column{1}
+\citation{Mosteller1984}
+\citation{Holmes1998}
+\citation{Burrows2002}
+\citation{Faigenbaum2025}
+\citation{BHSA2021}
+\citation{Roorda2018}
+\def\@LN@column{1}
+\citation{Wolff1986}
+\citation{Dell1996}
+\citation{Adler2022}
+\def\@LN@column{1}
+\def\@LN@column{1}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces \textbf  {The training corpus.} Dates are BCE; ``Pass.'' is the number of $\sim $500-word passages. Type~S dates rest on an explicit synchronism, a named ruler or regnal year checkable against Assyrian, Babylonian or Persian records. Type~H dates rest on a datable event, institution, or language contact documented outside the biblical tradition. Neither depends on the feature cline this model estimates. Type~T marks the one unit dated principally by resemblance to Hebrew of supposed date; Table~\ref {tab:anchors} reports the effect of removing it.}}{7}{table.caption.11}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{tab:corpus}{{1}{7}{\textbf {The training corpus.} Dates are BCE; ``Pass.'' is the number of $\sim $500-word passages. Type~S dates rest on an explicit synchronism, a named ruler or regnal year checkable against Assyrian, Babylonian or Persian records. Type~H dates rest on a datable event, institution, or language contact documented outside the biblical tradition. Neither depends on the feature cline this model estimates. Type~T marks the one unit dated principally by resemblance to Hebrew of supposed date; Table~\ref {tab:anchors} reports the effect of removing it}{table.caption.11}{}}
+\def\@LN@column{1}
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces \textbf  {Robustness of the headline statistics.} MAE and baseline are in years, the baseline being the constant predictor on the same subset. The jackknife drops each anchored unit in turn and re-runs the entire pipeline on the remaining 24; its spread is the leverage any single unit carries at this corpus size, and the full-corpus $\rho $ should be read against it rather than as a point estimate. The lower block removes the units whose dates are least independent of the language: Jonah, the one unit dated principally on typological grounds, together with Ecclesiastes, and then all six units lacking an explicit synchronism.}}{8}{table.caption.12}\protected@file@percent }
+\newlabel{tab:anchors}{{2}{8}{\textbf {Robustness of the headline statistics.} MAE and baseline are in years, the baseline being the constant predictor on the same subset. The jackknife drops each anchored unit in turn and re-runs the entire pipeline on the remaining 24; its spread is the leverage any single unit carries at this corpus size, and the full-corpus $\rho $ should be read against it rather than as a point estimate. The lower block removes the units whose dates are least independent of the language: Jonah, the one unit dated principally on typological grounds, together with Ecclesiastes, and then all six units lacking an explicit synchronism}{table.caption.12}{}}
+\def\@LN@column{1}
+\citation{Krutchkoff1967}
+\citation{Vovk2005,Lei2018}
+\citation{Barber2021}
+\def\@LN@column{1}
+\def\@LN@column{1}
+\newlabel{sec:validation}{{}{11}{Validation}{section*.21}{}}
+\def\@LN@column{1}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces \textbf  {Prior leakage inflates reported holdout accuracy.} ``Prior $\sigma $'' is the standard deviation of the scholarly prior in years; ``data share'' is the fraction of posterior precision contributed by the linguistic features; the two error columns are mean absolute errors in years under a prior centered on the unit's own scholarly date and under an agnostic prior, with the pipeline otherwise identical.}}{12}{table.caption.23}\protected@file@percent }
+\newlabel{tab:leakage}{{3}{12}{\textbf {Prior leakage inflates reported holdout accuracy.} ``Prior $\sigma $'' is the standard deviation of the scholarly prior in years; ``data share'' is the fraction of posterior precision contributed by the linguistic features; the two error columns are mean absolute errors in years under a prior centered on the unit's own scholarly date and under an agnostic prior, with the pipeline otherwise identical}{table.caption.23}{}}
+\def\@LN@column{1}
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces \textbf  {Leave-one-book-out performance.} Dates BCE; error is true minus estimated, so a positive error means the model placed the book too late. ``Pass.\ SD'' is the standard deviation of the book's passage-level estimates, a measure of internal homogeneity. Every quantity is out-of-sample: standardization, weighting, $\lambda $ selection and calibration were performed without the held-out book.}}{13}{table.caption.26}\protected@file@percent }
+\newlabel{tab:lobo}{{4}{13}{\textbf {Leave-one-book-out performance.} Dates BCE; error is true minus estimated, so a positive error means the model placed the book too late. ``Pass.\ SD'' is the standard deviation of the book's passage-level estimates, a measure of internal homogeneity. Every quantity is out-of-sample: standardization, weighting, $\lambda $ selection and calibration were performed without the held-out book}{table.caption.26}{}}
+\citation{Hurvitz1982}
+\citation{Krutchkoff1967}
+\def\@LN@column{1}
+\def\@LN@column{1}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces {\bf  Leave-one-book-out calibration.} Each point is one anchored book, dated by a model fitted without it. The dashed line is exact recovery; shaded bands are the 68\% and 90\% jackknife+ intervals. Books whose estimate falls on the wrong side of the exile are marked with diamonds. Standardization, weighting, regularization, and interval calibration were all performed inside the fold.}}{15}{figure.caption.31}\protected@file@percent }
+\newlabel{fig:calibration}{{1}{15}{{\bf Leave-one-book-out calibration.} Each point is one anchored book, dated by a model fitted without it. The dashed line is exact recovery; shaded bands are the 68\% and 90\% jackknife+ intervals. Books whose estimate falls on the wrong side of the exile are marked with diamonds. Standardization, weighting, regularization, and interval calibration were all performed inside the fold}{figure.caption.31}{}}
+\newlabel{sec:results}{{}{15}{Results: Within the Sources}{section*.33}{}}
+\def\@LN@column{1}
+\def\@LN@column{1}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces {\bf  Passage-level estimates within each source.} One point per 500-word passage; bars are interquartile ranges and the rule is the median. Sub-blocks are indented beneath their source. The shaded band is pre-exilic. Dispersion within a source and separation between its blocks are different measurements. The separations between blocks shown here do not survive a genre control and are discussed as register effects in the text; the dispersion ordering is robust only for D.}}{17}{figure.caption.35}\protected@file@percent }
+\newlabel{fig:layers}{{2}{17}{{\bf Passage-level estimates within each source.} One point per \HBtarget -word passage; bars are interquartile ranges and the rule is the median. Sub-blocks are indented beneath their source. The shaded band is pre-exilic. Dispersion within a source and separation between its blocks are different measurements. The separations between blocks shown here do not survive a genre control and are discussed as register effects in the text; the dispersion ordering is robust only for D}{figure.caption.35}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces {\bf  Internal structure of the Pentateuchal sources.} Dispersion of the estimated dates of the individual $\sim $500-word passages making up each unit, in years BCE. ``Pctile'' places each unit's standard deviation in the distribution of within-book dispersions measured on the 17 dated anchor books (median 79~yr): 50\% is an ordinary single composition, and higher values are more internally varied than that. Because dispersion rises with passage count ($\rho = +0.56$ across the anchors), the three-way comparison of the sources is made at matched count in the text; the raw values are given here. ``Post-exilic'' is the share of a unit's passages estimated later than 586~BCE. Sub-blocks are indented under their source.}}{17}{table.caption.36}\protected@file@percent }
+\newlabel{tab:layers}{{5}{17}{{\bf Internal structure of the Pentateuchal sources.} Dispersion of the estimated dates of the individual $\sim $500-word passages making up each unit, in years BCE. ``Pctile'' places each unit's standard deviation in the distribution of within-book dispersions measured on the 17 dated anchor books (median 79~yr): 50\% is an ordinary single composition, and higher values are more internally varied than that. Because dispersion rises with passage count ($\rho = +0.56$ across the anchors), the three-way comparison of the sources is made at matched count in the text; the raw values are given here. ``Post-exilic'' is the share of a unit's passages estimated later than 586~BCE. Sub-blocks are indented under their source}{table.caption.36}{}}
+\def\@LN@column{1}
+\newlabel{sec:placement}{{}{18}{Results: Placement Relative to the Exile}{section*.39}{}}
+\def\@LN@column{1}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces {\bf  All 48{} specifications.} Point estimates with 68\% jackknife+ intervals for the three sources under every combination of passage size, feature screen, weighting and calibration, ordered by genre-controlled Spearman $\rho $. Open circles fail validation. The lower panel marks which choices are active in each specification. The intervals never narrow, and no analytic choice organizes the estimates.}}{19}{figure.caption.41}\protected@file@percent }
+\newlabel{fig:speccurve}{{3}{19}{{\bf All \SPtotal {} specifications.} Point estimates with 68\% jackknife+ intervals for the three sources under every combination of passage size, feature screen, weighting and calibration, ordered by genre-controlled Spearman $\rho $. Open circles fail validation. The lower panel marks which choices are active in each specification. The intervals never narrow, and no analytic choice organizes the estimates}{figure.caption.41}{}}
+\citation{Albright1968,Cross1975,Robertson1972}
+\def\@LN@column{1}
+\def\@LN@column{1}
+\newlabel{sec:archaizing}{{}{21}{The Price of Archaizing}{section*.44}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces \textbf  {What total lexical archaizing buys.} Each securely dated late book had its Late Biblical Hebrew forms replaced by Classical counterparts at rate $r$ and was then re-dated by a model trained on the other 24 books. $r=1$ replaces every eligible token in the book. Dates BCE; a positive shift means the book appears older. Ezra, Nehemiah and Chronicles offer too few eligible tokens for their null results to be informative.}}{21}{table.caption.46}\protected@file@percent }
+\newlabel{tab:archaize}{{6}{21}{\textbf {What total lexical archaizing buys.} Each securely dated late book had its Late Biblical Hebrew forms replaced by Classical counterparts at rate $r$ and was then re-dated by a model trained on the other 24 books. $r=1$ replaces every eligible token in the book. Dates BCE; a positive shift means the book appears older. Ezra, Nehemiah and Chronicles offer too few eligible tokens for their null results to be informative}{table.caption.46}{}}
+\def\@LN@column{1}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces {\bf  The price of archaizing, by mechanism.} {\bf  A}, Hebrew: apparent antiquity gained as Late Biblical Hebrew forms are replaced by Classical counterparts at increasing rates in six securely dated late books. Solid lines are the books with enough eligible tokens for the result to be informative. {\bf  B}, Greek: displacement of the Second Sophistic Atticizers under a model trained only on non-archaizing Greek, with the model's own error on non-archaizing texts shaded for comparison. Lexical substitution moves an estimate by tens of years; reconstructed grammar moves it by hundreds.}}{22}{figure.caption.48}\protected@file@percent }
+\newlabel{fig:archaize}{{4}{22}{{\bf The price of archaizing, by mechanism.} {\bf A}, Hebrew: apparent antiquity gained as Late Biblical Hebrew forms are replaced by Classical counterparts at increasing rates in six securely dated late books. Solid lines are the books with enough eligible tokens for the result to be informative. {\bf B}, Greek: displacement of the Second Sophistic Atticizers under a model trained only on non-archaizing Greek, with the model's own error on non-archaizing texts shaded for comparison. Lexical substitution moves an estimate by tens of years; reconstructed grammar moves it by hundreds}{figure.caption.48}{}}
+\def\@LN@column{1}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces {\bf  Where the model's leverage lives.} Share of total leverage on the date estimate by feature family, where leverage is the absolute change in estimated date produced by a one-standard-deviation shift in a feature, summed within family. Lexical features carry the largest share but spread it across 250{} weak features; the majority of leverage sits in morphology and syntax.}}{23}{figure.caption.49}\protected@file@percent }
+\newlabel{fig:leverage}{{5}{23}{{\bf Where the model's leverage lives.} Share of total leverage on the date estimate by feature family, where leverage is the absolute change in estimated date produced by a one-standard-deviation shift in a feature, summed within family. Lexical features carry the largest share but spread it across \sensLexCount {} weak features; the majority of leverage sits in morphology and syntax}{figure.caption.49}{}}
+\def\@LN@column{1}
+\@writefile{lot}{\contentsline {table}{\numberline {7}{\ignorespaces \textbf  {Second Sophistic Atticizers under a model trained only on non-archaizing Greek.} Dates CE (negative = BCE). A negative shift means the text is dated earlier than it was written, i.e.\ the archaizing worked. These 14 texts were excluded from training entirely.}}{24}{table.caption.51}\protected@file@percent }
+\newlabel{tab:greek}{{7}{24}{\textbf {Second Sophistic Atticizers under a model trained only on non-archaizing Greek.} Dates CE (negative = BCE). A negative shift means the text is dated earlier than it was written, i.e.\ the archaizing worked. These 14 texts were excluded from training entirely}{table.caption.51}{}}
+\citation{Young2008}
+\def\@LN@column{1}
+\def\@LN@column{1}
+\citation{Albright1968,Cross1975}
+\def\@LN@column{1}
+\citation{Blenkinsopp1996,Nihan2007}
+\citation{Davies1992,Lemche1993}
+\citation{Hurvitz1982,Hurvitz2014}
+\def\@LN@column{1}
+\citation{Rooker1990,Polzin1976}
+\citation{Polzin1976}
+\def\@LN@column{1}
+\def\@LN@column{1}
+\gdef \LT@i {\LT@entry 
+    {4}{50.604pt}\LT@entry 
+    {1}{27.66501pt}\LT@entry 
+    {4}{54.321pt}\LT@entry 
+    {1}{27.66501pt}\LT@entry 
+    {4}{50.604pt}\LT@entry 
+    {1}{27.66501pt}}
+\def\@LN@column{1}
+\@writefile{lot}{\contentsline {table}{\numberline {8}{\ignorespaces {\bf  S1 Appendix. Source partitions.} Chapter specification of every undated unit. The five Pentateuchal books as received are omitted (they are simply the whole book). Partitions follow the standard critical division; the three poems were additionally re-extracted at verse precision.}}{31}{table.caption.65}\protected@file@percent }
+\newlabel{tab:s1}{{8}{31}{{\bf S1 Appendix. Source partitions.} Chapter specification of every undated unit. The five Pentateuchal books as received are omitted (they are simply the whole book). Partitions follow the standard critical division; the three poems were additionally re-extracted at verse precision}{table.caption.65}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {9}{\ignorespaces {\bf  S2 Table. Effective sample size by passage size.} Passages within a book are correlated, so the raw passage count overstates the information available. $n_{\mathrm  {eff}} = n/(1+(\bar  m -1)\rho _I)$ with $\rho _I$ the median intraclass correlation across features.}}{31}{table.caption.66}\protected@file@percent }
+\newlabel{tab:s2}{{9}{31}{{\bf S2 Table. Effective sample size by passage size.} Passages within a book are correlated, so the raw passage count overstates the information available. $n_{\mathrm {eff}} = n/(1+(\bar m -1)\rho _I)$ with $\rho _I$ the median intraclass correlation across features}{table.caption.66}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {12}{\ignorespaces {\bf  S4 Table, continued. Per-feature leverage.} All 578 features, years of apparent date per standard-deviation shift, ordered by magnitude. Read down the first pair of columns, then the second, then the third.}}{31}{table.12}\protected@file@percent }
+\newlabel{tab:s4full}{{12}{31}{{\bf S4 Table, continued. Per-feature leverage.} All 578 features, years of apparent date per standard-deviation shift, ordered by magnitude. Read down the first pair of columns, then the second, then the third}{table.12}{}}
+\def\@LN@column{1}
+\def\@LN@column{1}
+\gdef \LT@ii {\LT@entry 
+    {1}{79.97733pt}\LT@entry 
+    {1}{122.65646pt}\LT@entry 
+    {4}{39.35045pt}\LT@entry 
+    {4}{45.696pt}\LT@entry 
+    {4}{54.368pt}\LT@entry 
+    {1}{35.608pt}}
+\def\@LN@column{1}
+\@writefile{lot}{\contentsline {table}{\numberline {13}{\ignorespaces {\bf  S5 Table. The Greek corpus.} All 63 texts, with the composition date and its assumed standard deviation, the genre, the register label from the manifest, and the token count after extraction. Dates are CE; negative values are BCE. The fourteen texts labelled Atticizing are the archaizing authors whose displacement is measured in the Greek section; they are excluded from the training set under variant~A of Table~\ref {tab:s6}. A dagger marks the five texts reserved as a date-validation holdout.}}{34}{table.13}\protected@file@percent }
+\newlabel{tab:s5}{{13}{34}{{\bf S5 Table. The Greek corpus.} All 63 texts, with the composition date and its assumed standard deviation, the genre, the register label from the manifest, and the token count after extraction. Dates are CE; negative values are BCE. The fourteen texts labelled Atticizing are the archaizing authors whose displacement is measured in the Greek section; they are excluded from the training set under variant~A of Table~\ref {tab:s6}. A dagger marks the five texts reserved as a date-validation holdout}{table.13}{}}
+\def\@LN@column{1}
+\newlabel{S1_Appendix}{{}{35}{S1 Appendix}{section*.76}{}}
+\def\@LN@column{1}
+\@writefile{lot}{\contentsline {table}{\numberline {10}{\ignorespaces {\bf  S3 Table. Configuration search.} Out-of-sample metrics for each combination of passage size, feature set and calibration under leave-one-book-out. ``Coverage'' is the empirical coverage of the nominal 68\% interval; values near 1.0 indicate conservative intervals and values near 0.5 indicate the shrinkage problem discussed in the Model section.}}{36}{table.caption.67}\protected@file@percent }
+\newlabel{tab:s3}{{10}{36}{{\bf S3 Table. Configuration search.} Out-of-sample metrics for each combination of passage size, feature set and calibration under leave-one-book-out. ``Coverage'' is the empirical coverage of the nominal 68\% interval; values near 1.0 indicate conservative intervals and values near 0.5 indicate the shrinkage problem discussed in the Model section}{table.caption.67}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {11}{\ignorespaces {\bf  S4 Table. Feature leverage by family.} Leverage is the shift in apparent date, in years, produced by moving a feature one standard deviation while holding the rest of the passage fixed. No family carries the signal alone and no single feature approaches the size of the effects being estimated; the full per-feature listing follows.}}{36}{table.caption.68}\protected@file@percent }
+\newlabel{tab:s4}{{11}{36}{{\bf S4 Table. Feature leverage by family.} Leverage is the shift in apparent date, in years, produced by moving a feature one standard deviation while holding the rest of the passage fixed. No family carries the signal alone and no single feature approaches the size of the effects being estimated; the full per-feature listing follows}{table.caption.68}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {14}{\ignorespaces {\bf  S6 Table. Register sensitivity of the Greek archaizing measurement.} The displacement of the Atticizers depends on which texts are treated as non-archaizing training material. Variant A uses the corpus manifest's own labels; B additionally reclassifies authors independently described as classicizing in the literary-historical record; C discards register labels entirely and trains only on texts composed before 50~CE, prior to the Second Sophistic. Dates CE; a negative shift means the text is dated earlier than it was written.}}{36}{table.caption.69}\protected@file@percent }
+\newlabel{tab:s6}{{14}{36}{{\bf S6 Table. Register sensitivity of the Greek archaizing measurement.} The displacement of the Atticizers depends on which texts are treated as non-archaizing training material. Variant A uses the corpus manifest's own labels; B additionally reclassifies authors independently described as classicizing in the literary-historical record; C discards register labels entirely and trains only on texts composed before 50~CE, prior to the Second Sophistic. Dates CE; a negative shift means the text is dated earlier than it was written}{table.caption.69}{}}
+\newlabel{S1_Fig}{{}{36}{S1 Fig}{section*.77}{}}
+\newlabel{S2_Table}{{}{36}{S2 Table}{section*.78}{}}
+\def\@LN@column{1}
+\@writefile{lot}{\contentsline {table}{\numberline {15}{\ignorespaces {\bf  Sensitivity of each permutation $p$-value to the stopping point.} Permutation runs are expensive, and a run stopped after its result is known invites the objection that it was stopped favourably. Both nulls are therefore reported at a stopping point declared in advance, and this table gives the $p$-value that each prefix of the same draw sequence would have produced. The within-genre $p$ falls below 0.05 before 100 draws and stays there; the free-shuffle $p$ is below 0.01 throughout. The exact value drifts, but neither conclusion depends on where the run was stopped.}}{37}{table.caption.70}\protected@file@percent }
+\newlabel{tab:s7}{{15}{37}{{\bf Sensitivity of each permutation $p$-value to the stopping point.} Permutation runs are expensive, and a run stopped after its result is known invites the objection that it was stopped favourably. Both nulls are therefore reported at a stopping point declared in advance, and this table gives the $p$-value that each prefix of the same draw sequence would have produced. The within-genre $p$ falls below 0.05 before 100 draws and stays there; the free-shuffle $p$ is below 0.01 throughout. The exact value drifts, but neither conclusion depends on where the run was stopped}{table.caption.70}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {16}{\ignorespaces \textbf  {Undated units.} Dates BCE; intervals are 68\% conformal, calibrated on leave-one-book-out residuals. No unit here contributed to training, feature selection, weighting, regularization or calibration. The three poems are extracted at verse precision (see text).}}{37}{table.caption.71}\protected@file@percent }
+\newlabel{tab:targets}{{16}{37}{\textbf {Undated units.} Dates BCE; intervals are 68\% conformal, calibrated on leave-one-book-out residuals. No unit here contributed to training, feature selection, weighting, regularization or calibration. The three poems are extracted at verse precision (see text)}{table.caption.71}{}}
+\newlabel{S3_Table}{{}{37}{S3 Table}{section*.79}{}}
+\newlabel{S4_Table}{{}{37}{S4 Table}{section*.80}{}}
+\newlabel{S5_Table}{{}{37}{S5 Table}{section*.81}{}}
+\newlabel{S6_Table}{{}{37}{S6 Table}{section*.82}{}}
+\def\@LN@column{1}
+\@writefile{lot}{\contentsline {table}{\numberline {17}{\ignorespaces {\bf  Every analytic specification.} All 48 combinations of passage size, feature screen (share of features retained after dropping the most genre-diagnostic), inverse-density weighting and variance-matched calibration. Each row is a complete leave-one-book-out run. $\rho $ is raw Spearman correlation with true date, $\rho |$g the same with genre held fixed, MAE the mean absolute error in years, and the last three columns the point estimates for the sources in BCE. Rows marked $\dagger $ fall below the $\rho |\mathrm  {g} > 0.20$ validation threshold and are excluded from every figure quoted in the text. Sorted by validation statistic.}}{38}{table.caption.72}\protected@file@percent }
+\newlabel{tab:s9}{{17}{38}{{\bf Every analytic specification.} All 48 combinations of passage size, feature screen (share of features retained after dropping the most genre-diagnostic), inverse-density weighting and variance-matched calibration. Each row is a complete leave-one-book-out run. $\rho $ is raw Spearman correlation with true date, $\rho |$g the same with genre held fixed, MAE the mean absolute error in years, and the last three columns the point estimates for the sources in BCE. Rows marked $\dagger $ fall below the $\rho |\mathrm {g} > 0.20$ validation threshold and are excluded from every figure quoted in the text. Sorted by validation statistic}{table.caption.72}{}}
+\newlabel{S7_Table}{{}{38}{S7 Table}{section*.83}{}}
+\newlabel{S8_Table}{{}{38}{S8 Table}{section*.84}{}}
+\newlabel{S9_Table}{{}{38}{S9 Table}{section*.85}{}}
+\newlabel{S10_Table}{{}{38}{S10 Table}{section*.86}{}}
+\def\@LN@column{1}
+\@writefile{lot}{\contentsline {table}{\numberline {18}{\ignorespaces {\bf  Ablations designed to break the result.} Each variant removes something the result might depend on and refits from scratch. Comparing B against C isolates which feature family carries the signal; D and E remove the anchors whose dates rest on literary rather than external grounds. Note that D also strips four late prophetic books and so restricts the within-genre chronological range, which cannot be separated from the circularity it is meant to test.}}{39}{table.caption.73}\protected@file@percent }
+\newlabel{tab:s10}{{18}{39}{{\bf Ablations designed to break the result.} Each variant removes something the result might depend on and refits from scratch. Comparing B against C isolates which feature family carries the signal; D and E remove the anchors whose dates rest on literary rather than external grounds. Note that D also strips four late prophetic books and so restricts the within-genre chronological range, which cannot be separated from the circularity it is meant to test}{table.caption.73}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {19}{\ignorespaces {\bf  Block separations under the genre screen.} Difference in median passage estimate between the conventionally distinguished blocks of each source, recomputed with the most genre-diagnostic features removed. A positive gap places the first-named block earlier. Screening improves the model's genre-controlled ordering of the anchors (third column) while removing the separations entirely, and reversing the Deuteronomic one. Widening intervals reflect the smaller feature set; the sign change in Deuteronomy does not.}}{39}{table.caption.74}\protected@file@percent }
+\newlabel{tab:s11}{{19}{39}{{\bf Block separations under the genre screen.} Difference in median passage estimate between the conventionally distinguished blocks of each source, recomputed with the most genre-diagnostic features removed. A positive gap places the first-named block earlier. Screening improves the model's genre-controlled ordering of the anchors (third column) while removing the separations entirely, and reversing the Deuteronomic one. Widening intervals reflect the smaller feature set; the sign change in Deuteronomy does not}{table.caption.74}{}}
+\newlabel{S11_Table}{{}{39}{S11 Table}{section*.87}{}}
+\bibdata{references}
+\bibcite{Hurvitz1982}{1}
+\def\@LN@column{1}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces {\bf  S1 Fig. Undated units under the reference specification.} Thick bars are 68\% jackknife+ intervals, thin bars 90\%; the dashed line is the exile of 586~BCE. The three poems are extracted at verse precision. No unit shown contributed to training, feature selection, weighting, regularization or calibration. These are the estimates from one configuration among the 48{} reported in Fig~\ref {fig:speccurve}, and carry that configuration's arbitrariness.}}{40}{figure.caption.75}\protected@file@percent }
+\newlabel{fig:targets}{{6}{40}{{\bf S1 Fig. Undated units under the reference specification.} Thick bars are 68\% jackknife+ intervals, thin bars 90\%; the dashed line is the exile of 586~BCE. The three poems are extracted at verse precision. No unit shown contributed to training, feature selection, weighting, regularization or calibration. These are the estimates from one configuration among the \SPtotal {} reported in Fig~\ref {fig:speccurve}, and carry that configuration's arbitrariness}{figure.caption.75}{}}
+\bibcite{Rooker1990}{2}
+\bibcite{Polzin1976}{3}
+\bibcite{Horrocks2010}{4}
+\bibcite{Young2008}{5}
+\bibcite{Rezetko2014}{6}
+\bibcite{Hurvitz1997}{7}
+\bibcite{Young2003}{8}
+\bibcite{Hurvitz2014}{9}
+\bibcite{Robertson1972}{10}
+\bibcite{Schniedewind2004}{11}
+\bibcite{Mosteller1984}{12}
+\bibcite{Holmes1998}{13}
+\bibcite{Burrows2002}{14}
+\bibcite{Faigenbaum2025}{15}
+\bibcite{BHSA2021}{16}
+\bibcite{Roorda2018}{17}
+\bibcite{Wolff1986}{18}
+\bibcite{Dell1996}{19}
+\bibcite{Adler2022}{20}
+\bibcite{Krutchkoff1967}{21}
+\bibcite{Vovk2005}{22}
+\def\@LN@column{1}
+\bibcite{Lei2018}{23}
+\bibcite{Barber2021}{24}
+\bibcite{Albright1968}{25}
+\bibcite{Cross1975}{26}
+\bibcite{Blenkinsopp1996}{27}
+\bibcite{Nihan2007}{28}
+\bibcite{Davies1992}{29}
+\bibcite{Lemche1993}{30}
+\def\@LN@column{1}
+\newlabel{LastPage}{{}{42}{Funding}{page.42}{}}
+\gdef\lastpage@lastpage{42}
+\gdef\lastpage@lastpageHy{42}
+\gdef \@abspage@last{42}

@@ -59,6 +59,11 @@
 \newcommand{\bhsa}{\textsc{bhsa}}
 \newcommand{\cbh}{CBH}
 \newcommand{\lbh}{LBH}
+% The two members of the first-person pronoun pair, spelled one way
+% throughout: fully vocalized, so the vowel that carries the contrast is
+% visible rather than implied.
+\newcommand{\anoki}{\emph{'\={a}n\={o}k\^{\i}}}
+\newcommand{\ani}{\emph{'\u{a}n\^{\i}}}
 
 \input{numbers}
 
@@ -241,10 +246,10 @@ Chronicles, Esther, and Daniel (5th--2nd centuries BCE).
 
 The transition is marked by well-studied lexical, morphological, and syntactic
 changes~\cite{Hurvitz1997,Rooker1990,Polzin1976,Young2003}.  At the lexical
-level, the first-person singular pronoun shifts from \textit{ank\={\i}} to
-\textit{an\={\i}}; the relative pronoun \textit{ašer} gives way to the enclitic
-\textit{š}e-; the negator \textit{l\={o}\textquotesingle} is supplemented by
-and partly replaced by \textit{\textquotesingle \={e}n}.  At the morphological
+level, the first-person singular pronoun shifts from \anoki{} to
+\ani{}; the relative pronoun \textit{ašer} gives way to the enclitic
+\textit{š}e-; the negator \textit{l\={o}'} is supplemented by
+and partly replaced by \textit{' \={e}n}.  At the morphological
 level, the wayyiqtol declines in frequency while the \textit{h\={a}y\={a}h} +
 participle periphrastic increases.  At the syntactic level,
 infinitive-absolute constructions rise, and sentence structure shifts toward
@@ -309,10 +314,9 @@ loop.  The model learns the feature-to-date mapping from the anchored corpus
 alone, no Torah text is used in training, and every Torah estimate is therefore
 a genuine out-of-sample prediction.
 
-With that distinction in place, three safeguards apply.
-
-First, every training date rests on a synchronism or on a datable historical
-referent.  Twelve of the \HBbooks{} units carry an explicit synchronism, a named
+With that distinction in place, there are three safeguards. First, every training 
+date rests on a synchronism or on a datable historical referent.  
+Twelve of the \HBbooks{} units carry an explicit synchronism, a named
 ruler or regnal year checkable against Assyrian, Babylonian, or Persian records;
 twelve more are fixed by a datable event, institution, or language contact.
 One unit, Jonah, is dated principally on typological grounds, and its removal is
@@ -336,8 +340,8 @@ historical anchoring available nowhere else in the Hebrew Bible: their
 superscriptions and internal chronological notices can be cross-checked
 against records entirely external to the biblical tradition.  Ezekiel
 explicitly dates thirteen of his visions to regnal years of the Babylonian
-exile --- ``the fifth year of King Jehoiachin's captivity'' (Ezek~1:2), ``the
-sixth year'' (8:1), and so forth --- which correlate with Babylonian
+exile (e.g., ``the fifth year of King Jehoiachin's captivity'' (Ezek~1:2), ``the
+sixth year'' (8:1)), which correlate with Babylonian
 administrative texts independently dating Jehoiachin's deportation to
 597~BCE.  Other eighth- and seventh-century prophets (Amos, Hosea, Isaiah,
 Micah, Zephaniah, Nahum) are anchored by superscriptions naming Judahite and
@@ -477,7 +481,7 @@ targets with the same sign.
 
 Displacing the whole chronology \ABshift~yr toward the present and re-running
 the estimator moves the three sources by \ABAllJE, \ABAllD{} and \ABAllP~yr:
-pass-through is \ABpass\% and one for one.  Confining the displacement to the
+pass-through is \ABpass\% and one-for-one.  Confining the displacement to the
 six anchors that lack an external synchronism---the case where the securely
 fixed dates are right and only the judgment calls are wrong---moves them by at
 most \ABsoftMax~yr, so the units whose dating is most open to argument carry
@@ -588,9 +592,13 @@ fold, leaving \HBfeat{} in six families:
     clauses per passage, and type--token ratio.
 \end{enumerate}
 
-Two extensions were built and evaluated and neither is used.  A character and
-part-of-speech n-gram extension adding \NGfeat{} further features does not improve
-out-of-sample performance at the selected passage size (S3 Table).  A
+Two extensions to the feature set were evaluated as controls, to test whether
+the result depends on a richer representation than the one reported.  Neither
+improves out-of-sample performance, which is the informative outcome: the
+findings below rest on the reported features and not on the limits of the
+feature set.  A character and part-of-speech n-gram extension adding \NGfeat{}
+further features does not improve performance at the selected passage size (S3
+Table).  A
 clause-type family --- rates and transition rates over the \bhsa{} clause types
 that encode the Hebrew verbal system, including the wayyiqtol narrative clause
 (Way0) and the weqatal clause (WQt0) --- was added after an audit found that an
@@ -647,9 +655,21 @@ density,
 w_i \propto \left[ \sum_j \exp\!\left( -\tfrac{1}{2}
   \left( \frac{d_j - d_i}{h} \right)^{\!2} \right) \right]^{-\alpha} ,
 \end{equation}
-with bandwidth $h = 90$~yr and exponent $\alpha = 1$, normalized to mean one.
-Weighted ridge is implemented as ordinary ridge on rows scaled by
-$\sqrt{w_i}$.
+normalized to mean one.  Weighted ridge is implemented as ordinary ridge on
+rows scaled by $\sqrt{w_i}$.
+
+The two constants are not on the same footing, and the difference should be
+stated rather than left for a reader to assume.  The exponent $\alpha$ is
+selected, not asserted: it is chosen inside each cross-validation fold from
+$\{0, 1\}$---no weighting against full inverse-density weighting---by the same
+nested procedure that selects the ridge penalty, and $\alpha = 1$ is chosen in
+\SELalphaMode{} of the \SELalphaFolds{} folds.  The bandwidth $h = 90$~yr is a
+fixed design choice and was not selected in-fold.  It is a round value on the
+scale of the gaps that separate the clusters of anchor dates, rather than a
+quantity derived from the data, and no claim is made that it is optimal; what
+matters for the results is that whatever the weights are, they are computed from
+the training books of each fold alone, so the choice cannot leak the held-out
+book's date.
 
 \subsection*{Variance Matching and Its Cost}
 
@@ -684,7 +704,7 @@ the predictions span \VARspan~yr and \HBnpreok{} of \HBnpre{} are placed
 correctly.
 
 Because the substantive question in the Pentateuchal debate is which side of
-the exile a text falls on, a model that can hardly ever say ``early'' is
+the exile (586 BCE) a text falls on, a model that can hardly ever say ``early'' is
 useless for that purpose whatever its mean absolute error.  Its inability to
 say ``early'' is a property of the estimator, not evidence that nothing is
 early.  Readers whose interest is point accuracy rather than calibration should
@@ -695,52 +715,16 @@ use the uncalibrated variant, whose figures are in S3 Table.
 The analysis is a single pipeline of \NPipeStages{} stages, run by one script,
 in dependency order: corpus extraction from \bhsa{}, feature construction,
 validation, the permutation nulls, the undated predictions, and every robustness
-analysis reported below.  No number in this article is now produced by hand or
-at an interactive prompt; that this was not always true is the subject of the
-paragraphs below.
-
-Two properties are enforced, not merely claimed.  First, every quantity in the
+analysis reported below.  Two properties are enforced.  First, every quantity in the
 text is a macro read from a result file at build time; a missing result file
 fails the build instead of leaving a stale figure in place, and a mechanical
 check refuses to compile the manuscript if any number appears in the prose that
 did not come from a result file.  Second, the pipeline records a cryptographic
 digest of each of its \NPipeOutputs{} outputs and compares them on the next run,
-so that a change anywhere becomes visible at once, not at the next reading.
+so that a change anywhere becomes visible at once.
 
 Running the pipeline twice from the corpus reproduces all \NPipeOutputs{}
-outputs byte for byte.  Reaching that point required fixing eight defects, none
-of which a casual re-run would have exposed, and several of which had already
-put stale figures into a draft of this article.
-
-Three concerned inputs that no longer matched whatever had produced them: a
-feature matrix that did not match its extractor, three result files generated at
-an interactive prompt and never committed, and a permutation checkpoint that
-survived a corpus rebuild and was silently reused against a model it no longer
-described.
-
-Three concerned the pipeline's reach.  Every script resolved its files through
-an absolute path belonging to the machine the analysis was developed on, so the
-pipeline ran nowhere else; paths are now resolved relative to the repository.
-Several calculations whose results are quoted here were absent from the runner, and
-because nothing rebuilt their inputs, four feature matrices had drifted out of
-step with the current extractor without any visible symptom; regenerating them
-moved the screening-power estimates and the specification curve reported below.
-The n-gram feature matrices were built without the language filter the
-morphosyntactic extractor applies, so they carried the Aramaic of Ezra and
-Jeremiah into a model of Hebrew, and the extra material displaced the passage
-boundaries so that the two feature families could not be aligned.
-
-The last two concerned determinism.  Two result files were written with whatever
-decimal representation their accumulated values happened to take, so their
-contents depended on whether a run had been interrupted rather than on what it
-computed; both now write a fixed precision.  The manuscript build invoked one
-generator before the generator that supplies its input, which succeeded only
-because that input was already on disk and fails on a fresh clone.
-
-Each of these is the kind of error that changes published numbers without
-changing anything a reader can see.  Long-running stages now record a
-fingerprint of their inputs beside their checkpoint and refuse to resume across
-a mismatch.
+outputs byte for byte. 
 
 The verification log is included in the repository.  Readers should note that
 the two permutation nulls take roughly an hour each and the remaining stages
@@ -808,13 +792,15 @@ prior with an otherwise identical pipeline, the same model achieves
 tightest uncertainty ($\sigma \leq 20$~yr), the linguistic evidence supplies
 \leakTightShare\% of posterior precision and the leaky design reports
 \leakTightLeaky~yr against an honest \leakTightHonest~yr
-(Table~\ref{tab:leakage}).  For a model of this kind, a reported accuracy of a
-decade or two is a signature of the design rather than an achievement.
+(Table~\ref{tab:leakage}). 
 
 \input{tables/tab_leakage}
 
-All results below use an agnostic prior; the reported model is not Bayesian
-and has no prior to leak.
+All results below use an agnostic prior.  The reported estimator is a penalized
+regression, and the penalty corresponds to a prior on the coefficients shared by
+every text, not to a prior on the date of the text being predicted.  There is
+therefore no text-specific prior available to leak, which is the quantity the
+design above was leaking.
 
 \subsection*{The Leave-One-Book-Out Protocol}
 
@@ -847,8 +833,8 @@ However, the same corpus was used to choose the passage size and feature set,
 so parametric $p$-values would be optimistic.  Significance is therefore
 established by a permutation null in which book dates are shuffled and the
 \emph{entire} pipeline is re-run --- weighting, $\lambda$ selection, variance
-matching and all --- \HBnperm{} times.  Permutation is at book level, not
-passage level, so the clustering structure is preserved under the null; a
+matching and all --- \HBnperm{} times.  Permutation is at book level, 
+so the clustering structure is preserved under the null; a
 passage-level shuffle would break the correlation between passages of the same
 book and produce a null that is far too easy to beat.  Against this null the
 observed rank correlation of $\HBrho$ has $p = \HBpermrho$ (null median
@@ -884,8 +870,7 @@ is a date-matched contrast.  Among anchors written between \GNwinHi{} and
 \GNwinNar~yr and prophetic residuals \GNwinPro~yr, a difference of
 \GNwinDiff~yr (Welch $t = \GNwinT$, $p = \GNwinP$).  Regressing residual on
 true date across all narrative and prophetic anchors, the narrative indicator
-is \GNregNar~yr ($t = \GNregT$, $p = \GNregP$).  The effect is genre, not the
-endpoint.
+is \GNregNar~yr ($t = \GNregT$, $p = \GNregP$). 
 
 The consequence is that raw rank correlation overstates the chronological
 signal.  Centering both truth and prediction within genre, the correlation
@@ -894,6 +879,21 @@ books alone---a single register spanning \GNprophHi{} to \GNprophLo~BCE, the
 best-controlled comparison this corpus permits---it is $\GNrhoProph$ ($p =
 \GNpProph$).  Both figures are reported throughout in preference to the raw
 one.
+
+One further instrument follows from this, and because it is used repeatedly
+below it is worth defining here rather than in passing.  Call it the
+\emph{genre screen}.  Each feature is scored by how much of its variation across
+the anchor books is explained by genre---the between-genre share of its total
+sum of squares, $\eta^2$, computed on book means over the prophetic and
+narrative anchors only, since those are the two genres with enough books to
+compare.  Features are ranked by that score and the most genre-diagnostic
+fraction is discarded, leaving the rest of the pipeline untouched.  Three levels
+are reported throughout: all features retained, the top quarter discarded, and
+the top half discarded.  The screen is deliberately blunt.  It removes the
+features that best separate prophecy from narrative whether or not they also
+carry chronology, so it will remove real diachronic signal along with the
+confound; a result that survives it has survived a test harsher than the
+confound itself requires.
 
 Whether anything survives the confound is a question a permutation null can
 answer, provided the null is the right one.  A null that shuffles dates freely
@@ -905,7 +905,7 @@ and only the within-genre chronology is destroyed.  Against \GNnullN{} such
 permutations, each a complete re-run of the pipeline, the observed
 genre-controlled correlation of $\GNrhoPartial$ has $p = \GNnullP$ (null median
 $\GNnullMed$).  A chronological signal survives the confound, and it is that
-signal, not the raw correlation, that the results below rest on.
+signal that the results below rest on.
 
 \subsection*{The Signal Is Lexical, Not Morphosyntactic}
 
@@ -934,14 +934,14 @@ lexemes, leverage correlates with genre $\eta^2$ at $\LXrhoEta$, and the fifty
 highest-leverage lexemes average \LXetaTop{} against \LXetaBot{} for the fifty
 lowest.  Topic discrimination is too weak to account for a signal this size.
 
-Second, and more directly: the model recovers the textbook first-person pronoun
+Second, and more directly, the model recovers the textbook first-person pronoun
 shift unprompted.  Of the recognized CBH/LBH diagnostic lexemes, only
 \LXdiagPresent{} of \LXdiagTotal{} are frequent enough to survive the frequency
 filter---the Persian loans and Aramaisms that constitute the strongest evidence
 in the literature are all too rare---and both that do survive rank in the top
 fifth by leverage, at a median rank of \LXdiagRank{} of \LXnlex.  They are the
-two members of one pair.  Classical \emph{'an\=ok\^\i}{} ranks
-\LXanokiRank{} and pushes estimates earlier; late \emph{'\u{a}n\^\i}{}
+two members of one pair.  Classical \anoki{} ranks
+\LXanokiRank{} and pushes estimates earlier; late \ani{}
 ranks \LXaniRank{} and pushes them later.  That is the direction the literature
 predicts, learned from dated books without any encoding of the pair.  A topic
 classifier has no reason to place those two words high and in opposition.
@@ -999,7 +999,7 @@ which is the expected behavior of jackknife+ intervals at this sample size.
 book, dated by a model fitted without it.  The dashed line is exact recovery;
 shaded bands are the 68\% and 90\% jackknife+ intervals.  Books whose estimate
 falls on the wrong side of the exile are marked with diamonds.  Standardization,
-weighting, regularization and interval calibration were all performed inside
+weighting, regularization, and interval calibration were all performed inside
 the fold.}
 \label{fig:calibration}
 \end{figure}
@@ -1037,7 +1037,14 @@ partitions follow the standard critical division at chapter granularity,
 specified in S1 Appendix.  Chapter granularity is exact for the sub-strata,
 whose ranges partition their parent sources without remainder, and nearly so for
 the three sources: Genesis 6 and 25, where the Priestly and JE material is
-interwoven verse by verse, are the only chapters assigned to two sources.  No
+interwoven verse by verse, are the only chapters assigned to two sources.  That
+understates the coarseness in one direction worth naming.  Where a source is
+present only as short fragments inside a chapter dominated by another---the
+Priestly verses in the Joseph novella, Gen 37:1--2, 41:46 and 47:5--11, are the
+standard example---chapter granularity assigns the whole chapter to the
+dominant source, here JE.  The effect is to make each source slightly less pure
+than its critical definition, which works against finding the differences
+between sources reported below rather than for it.  No
 target contributed to training, feature selection, weighting, regularization or
 calibration.
 
@@ -1072,8 +1079,9 @@ ordering is \LYorder.  Bootstrapping over passages, $P(\mathrm{SD}_{JE} >
 \mathrm{SD}_{D}) = \LYpJEgtD$, $P(\mathrm{SD}_{JE} > \mathrm{SD}_{P}) =
 \LYpJEgtP$ and $P(\mathrm{SD}_{D} > \mathrm{SD}_{P}) = \LYpDgtP$.
 
-Only part of that ordering is robust.  Applying the genre screen described in
-the Validation section, D remains the least dispersed of the three at every
+Only part of that ordering is robust.  Applying the genre screen defined in the
+Validation section---discarding the features whose variation is most explained
+by genre--- D remains the least dispersed of the three at every
 screen level, with $P(\mathrm{SD}_{JE} > \mathrm{SD}_{D})$ never falling below
 \DRminJEgtD.  A source usually described as layered is, by this measure, the
 tidiest one in the Pentateuch, and that holds however hard the genre-diagnostic
@@ -1154,7 +1162,7 @@ Deuteronomic reversal is not that---a sign flip significant at $p =
 
 The second is that this is what a genre control is for.  A study that reported
 the unscreened numbers, which are individually significant and align with prior
-expectation, would have produced three publishable claims and three false ones.
+expectation, would have produced three publishable yet false claims.
 The screen that the anchored corpus forces on the dating results turns out to be
 load-bearing here too, and any future attempt to detect compositional strata
 this way will have to clear the same bar.  Detecting internal structure by
@@ -1164,7 +1172,7 @@ a single religious literature are not enough to do it.
 \subsection*{Three Sources of Variance, and Their Sizes}
 
 It is worth stating plainly how the uncertainties in this study compare, since
-they are easily conflated.  The model's own uncertainty is much the largest:
+they are easily conflated.  The model's own uncertainty is much larger:
 the 68\% jackknife+ interval has a half-width of roughly \SPPhalf~yr for each
 source.  Within-source heterogeneity is next, at \LYDsd--\LYJEsd~yr.  The
 instability of the estimate across analytic specifications is the smallest of
@@ -1184,7 +1192,7 @@ Absolute dates are the weaker half of this study, and I report them in the form
 the evidence supports: not as point estimates but as the range a defensible
 analysis can produce.
 
-\subsection*{Every Defensible Specification, at Once}
+\subsection*{The Result Across Every Defensible Analysis}
 
 Four analytic choices in this pipeline have no principled answer---the passage
 size, whether to screen genre-diagnostic features and how hard, whether to
@@ -1219,8 +1227,7 @@ specifications, the share of the 68\% interval falling after the exile is
 \SPJEmass\% for JE, \SPDmass\% for D and \SPPmass\% for P.
 
 The conclusion the evidence supports is therefore that D and P are
-post-exilic, and that JE is very probably so but not securely: three
-specifications place it before the exile.  The central estimates fall in the
+post-exilic, and that JE is very probably so but not securely.  The central estimates fall in the
 Persian period.  The Hellenistic era is not excluded---\SPPhell{} of \SPpass{}
 specifications place P after 332~BCE---but it is not where the estimates point,
 and no validated specification places JE or D that late.
@@ -1251,16 +1258,6 @@ separation between point estimates.
 The three poems traditionally regarded as the oldest Hebrew
 verse~\cite{Albright1968,Cross1975,Robertson1972} needed a correction before
 they could be dated at all.
-
-Poems in this corpus are conventionally identified by chapter, but the chapters
-containing them also contain prose.  Exodus~15 is \poemSeaProseFrac\% prose by
-word count, and Deuteronomy~32 is \poemMosesProseFrac\%.  Because narrative is
-systematically placed late by this model, including the prose frame drags the
-poem's estimate later.  The effect is not small.  The Song of the Sea moves from
-\poemSeaChap{} BCE when extracted as a whole chapter to \poemSea{} BCE when
-extracted at verse precision (Exod~15:1--18).  The verse-precise figures are the
-ones reported here; the chapter-level ones are an artifact, and the convention
-that produces them is widespread.
 
 At verse precision the Song of the Sea is placed at \poemSea{} BCE
 (\poemSealo--\poemSeahi, $P(\text{post-exilic}) = \poemSeapost$), and the Song
@@ -1340,7 +1337,8 @@ whose authors performed it themselves.
 
 \subsection*{Synthetic Archaizing in Hebrew}
 
-Take a securely dated \emph{late} book, replace its \lbh{} forms with their
+The strategy of testing sensitity to archaizing is doable in the following conntrolled manner: 
+take a securely dated \emph{late} book, replace its \lbh{} forms with their
 \cbh{} counterparts at a controlled rate $r$, re-extract all \HBfeat{} features
 from the modified text, and re-date it with a model trained on the other 24
 books.  Since I performed the substitution myself, the ground
@@ -1349,9 +1347,9 @@ truth is known exactly.
 The substitutions are the classical diagnostics of the \cbh{}/\lbh{}
 literature, applied in the \lbh{} $\rightarrow$ \cbh{} direction: the relative
 particle \textit{še-} $\rightarrow$ \textit{ašer}; the first-person pronoun
-\textit{an\={\i}} $\rightarrow$ \textit{ank\={\i}}; \textit{malk\={u}t}
+\ani{} $\rightarrow$ \anoki{}; \textit{malk\={u}t}
 $\rightarrow$ \textit{maml\={a}k\={a}h}; and the negator
-\textit{\textquotesingle \={e}n} $\rightarrow$ \textit{l\={o}\textquotesingle},
+\textit{' \={e}n} $\rightarrow$ \textit{l\={o}'},
 which changes part of speech as well as lexeme.  Substitution is applied at
 the token level before feature extraction, so every downstream feature ---
 lexeme rates, part-of-speech transitions, phrase types, clause relations ---
@@ -1448,11 +1446,7 @@ prose spanning the Classical and Koine periods, partitioned into \GKchunks{}
 passages, with \GKfeat{} features.  The texts were collected from the Perseus
 and First1KGreek repositories, where an author's corpus is stored one work per
 file, so that the orators, the Lives of Plutarch and the dialogues of Lucian
-each occupy dozens of separate files.  Collecting only the complete corpus of
-each author matters: an earlier version of this corpus resolved a single work
-per author and thereby represented Lysias by one speech and Plutarch by one
-Life, which left the Classical end of the scale, the part the model most needs,
-severely under-sampled.  Greek lacks a morphological annotation
+each occupy dozens of separate files.  Greek lacks a morphological annotation
 comparable to \bhsa{}, so hand-built morphosyntactic rates (optative, infinitive
 and participle rates, particle and negation rates, the $\tau\tau$ versus
 $\sigma\sigma$ contrast, sentence length) are supplemented by word-form,
@@ -1476,13 +1470,17 @@ and professionally trained archaizing displaces a text by more than a full
 error width, and in the worst cases by half a millennium.
 
 The displacement also tracks how programmatic an author's Atticism was, which is
-the pattern one would expect if it measures imitation rather than noise.  The
-strict Atticists are displaced furthest: Libanius by \GKattmaxearly~yr, Arrian
-by \GKaArr, Cassius Dio by \GKaDio, Aelius Aristides by \GKaAris,
-Philostratus by \GKaPhil, Dio Chrysostom by \GKaChrys, and Lucian by \GKaLuc.  The authors who wrote a literary Koine
-rather than a reconstructed Attic are barely moved at all: Plutarch's
-\textit{Lives} by \GKaPlut~yr, Strabo by \GKaStrab, and Dionysius' critical
-essays by \GKaDionEss.
+the pattern one would expect if it measures imitation rather than noise.
+Displacements are signed throughout: a negative value means the model dates a
+text earlier than its true date, which is the direction archaizing predicts.
+The strict Atticists are displaced furthest, and all in that direction:
+Libanius by \GKattmaxearly~yr, Arrian by \GKaArr, Cassius Dio by \GKaDio,
+Aelius Aristides by \GKaAris, Philostratus by \GKaPhil, Dio Chrysostom by
+\GKaChrys, and Lucian by \GKaLuc.  The authors who wrote a literary Koine
+rather than a reconstructed Attic are barely moved, and not consistently in the
+archaizing direction at all: Plutarch's \textit{Lives} by \GKaPlut~yr, while
+Strabo (\GKaStrab) and Dionysius' critical essays (\GKaDionEss) are if
+anything dated slightly late.
 A dose-response relation of this kind across authors whose Atticizing intensity
 is independently described in the literary histories is difficult to obtain from
 a model that is merely noisy.
@@ -1559,13 +1557,7 @@ comparison is within genre: Atticizing texts are dated \GKwithinAbs~yr
 earlier than non-archaizing texts of the same genre (95\% CI \GKwithinAbsLo{}
 to \GKwithinAbsHi~yr earlier, bootstrap $p < 0.001$), and \GKwithinNeg{} of the \GKwithinN{}
 genres point the same way.  The single exception is scientific prose, which
-contributes one Atticizing text.
-
-The archaizing measurement is therefore not a genre effect in disguise.  This
-matters more than a routine robustness check would, because the Hebrew half of
-the paper argues that genre confounding is severe enough to halve a reported
-correlation; a Greek result that had not been put through the same test would
-not deserve to be believed.
+contributes one Atticizing text. The archaizing measurement is therefore not a genre effect in disguise.
 
 \subsection*{What the Two Experiments Establish}
 
@@ -1618,8 +1610,16 @@ results, but it carries a specific and demanding burden.  It must posit
 sustained morphosyntactic imitation, of the kind that took the Second Sophistic
 a formal curriculum to achieve, rather than the lexical substitution that the
 \cbh{}/\lbh{} literature describes and that is measured above at \arcMeanAbs~yr.
-No comparable institution is attested for Second Temple Judaism.  The burden is
-therefore a heavy one, and it now has a number attached to it.
+Whether a comparable practice existed in Second Temple Judah is not something
+this study can settle, and neither is it something the surviving evidence
+settles: the Greek case is documented because its institutions, curricula and
+practitioners are described in a literature that happens to survive, and for
+Hebrew scribal training in the same centuries almost nothing of that kind is
+available.  The asymmetry is in what is known, not in what is shown to have
+existed, and no weight should be put on it in either direction.  What has
+changed is narrower and firmer: the burden now has a number attached to it, and
+it is a burden about sustained grammatical imitation rather than about
+vocabulary.
 
 % =====================================================================
 \section*{Discussion}
@@ -1668,8 +1668,12 @@ $\rho$ of $\RTBgenre$ and a within-prophecy $\rho$ of $\RTBproph$.  Whatever
 grammatical change occurred over this period is not detectable at this sample
 size, so the results speak to lexical diachrony and to nothing else.  A reader
 who takes \cbh{}/\lbh{} to be centrally a grammatical distinction will find no
-support for it here, in either direction: absence of detection across
-\HBbooks{} books is not absence of the phenomenon.
+support for it here.  That is not the same as finding nothing.  A non-detection
+at a measured noise floor bounds the effect rather than leaving it open: across
+\HBbooks{} books, whatever grammatical change occurred is small enough to be
+invisible against a residual scale of the size reported above, which is itself a
+constraint on how large the effect can be.  What the design cannot do is
+distinguish a small effect from none.
 
 \textbf{Anchor dates that are partly linguistic.}  Six of the \HBbooks{}
 anchors rest on literary rather than external grounds, and two of those
@@ -1677,13 +1681,12 @@ anchors rest on literary rather than external grounds, and two of those
 measures.  Refitting on externally anchored books alone drops genre-controlled
 $\rho$ to $\RTDgenre$.  That test is confounded---four of the six dropped
 books are late prophetic, so it also strips the late end of the within-genre
-range---and the two effects cannot be separated with this corpus.  The
-circularity is reduced relative to conventional practice but not eliminated.
+range---and the two effects cannot be separated with this corpus.
 
 \textbf{Corpus asymmetry.}  The anchored corpus is skewed post-exilic, because
 that is where external synchronisms are dense.  Inverse-density weighting
 mitigates but does not remove the skew, and the pre-exilic end of the scale
-rests on \HBnpre{} books.  Still, extending the anchored corpus at the early end would do more for this
+rests on \HBnpre{} books.  Extending the anchored corpus at the early end would do more for this
 model than any change of estimator.
 
 \textbf{The two archaizing measurements bound different things.}  Four
@@ -1707,7 +1710,7 @@ Second Temple Judaism lacked the institutional apparatus is a historical one,
 asserted here rather than demonstrated.
 
 \textbf{One database, one text tradition.}  All Hebrew results depend on the
-\bhsa{} annotation of the Masoretic text.  Consonantal variants in the
+\bhsa{} annotation of the Masoretic text.  Variants in the
 Qumran and Septuagint traditions are not represented, and the Masoretic
 vocalization reflects a much later stage of the language than any composition
 date discussed here.  The features used are drawn from the consonantal text
@@ -1790,8 +1793,7 @@ be needed.  An exilic Song of the Sea is not excluded by these results---it
 requires a register-plus-archaizing displacement of roughly twice what an
 unremarkable poetic book already shows, in a model demonstrably unable to detect
 archaizing at all.  Whether the poem's language, imagery and theology support
-that reading is a question for philology rather than for this model, and one I
-intend to take up separately.
+that reading is a question for philology rather than for this model.
 
 \subsection*{Which Analyses Were Planned, and Which Were Not}
 
@@ -1834,14 +1836,36 @@ there~\cite{Davies1992,Lemche1993}.  Against this, Hurvitz's linguistic
 argument for a pre-exilic P~\cite{Hurvitz1982,Hurvitz2014} and the broader
 neo-documentary position maintain earlier dates.
 
-What is offered here is not the direction of the result but its arrival with a
-calibrated uncertainty, an explicit genre control, and a stated limit on what
-can be said about archaizing.  The linguistic argument for a pre-exilic P has
-always had to assume that the post-exilic appearance of a text cannot be
-manufactured, while the argument for a post-exilic P has assumed the converse.
-This study constrains the second assumption and, in Greek, the first; in Hebrew
-it establishes only that the question is beyond the resolution of a model of
-this kind, which is itself worth knowing before the assumption is made again.
+What this study adds is not the direction of the estimate but a width for it.
+Both sides of the dispute have argued from the presence or absence of diagnostic
+forms, a procedure that returns a verdict but never an interval.  The interval
+returned here is wide: the 68\% half-width is roughly \SPPhalf~yr for each
+source, which is larger than the distance between the positions being defended.
+An argument that separates a monarchic P from a Persian-period one is claiming a
+resolution the linguistic evidence does not appear to carry, and that holds
+against the late dating as much as the early.
+
+The second point is methodological, and it is the one this literature may find
+more uncomfortable.  \GNbetween\% of the variance in this model's predictions
+lies between genres rather than within them, and holding genre fixed drops the
+correlation with date from $\GNrhoRaw$ to $\GNrhoPartial$.  The diagnostic
+inventories the field relies on were assembled largely by comparing narrative
+prose with narrative prose; applied across registers---a legal corpus against a
+prophetic one, a poem against a chronicle---some part of what they register is
+register.  That is a criticism the present study is entitled to make only
+because it pays the cost of it, which is why the genre-controlled figure is
+reported throughout in preference to the raw one.
+
+Two further asymmetries are worth stating plainly, because they cut in opposite
+directions.  Errors in the anchor dates propagate to the targets with the same
+sign and at \ABpass\% pass-through, and a century of critical work has moved
+dates later rather than earlier; if the anchors used here are systematically
+wrong, the post-exilic conclusion is conservative.  Against that, the Greek
+experiment shows that deliberate imitation can displace a linguistic date by
+centuries, and the Hebrew experiment cannot exclude it at this resolution.  A
+reader who wants the dates later than reported and a reader who wants them
+earlier can each find support here, and neither can find it in the linguistic
+evidence alone.
 
 \subsection*{Feature Encoding, and a Better Way to Build the Features}
 
@@ -1863,8 +1887,8 @@ measures how often an author reaches for a form at all, which is substantially a
 matter of genre, mixed together with which of the competing forms he chooses
 when he does, which is the diachronic signal.  Variationist linguistics
 separates them by dividing within the set of alternants: the share of
-\emph{'an\=ok\^\i}{} among first-person singular pronouns, rather than
-\emph{'an\=ok\^\i}{} per \HBtarget{} words.  Encoded as a share, that single
+\anoki{} among first-person singular pronouns, rather than
+\anoki{} per \HBtarget{} words.  Encoded as a share, that single
 variable's genre-controlled correlation with date rises from \FSanokiGenre{} to
 \FSshareGenre.
 
@@ -1954,7 +1978,7 @@ without exception and the JE composite in \SPJEpost, in the classical sequence
 JE $\rightarrow$ D $\rightarrow$ P, with central estimates in the Persian
 period.  The Song of the Sea and the Song of Deborah remain the earliest of the
 \NTargets{} undated units.  No individual date in this study should be quoted
-to a century, and the intervals say so.
+to a century.
 
 Two findings about method matter more than the dates, and both cut against
 current practice.  Genre, not chronology, is the dominant axis of variation in a
@@ -1965,15 +1989,16 @@ structure and agreement gives nothing.  That is a quantitative datum in a debate
 conducted largely by example, and it favors the lexical emphasis of Hurvitz's
 method over accounts appealing to grammatical change.
 
-The paper also reports a claim it could not sustain, and I think that is the
-most instructive part of it.  Splitting each source at the division its critical
+The most instructive result in the paper is one the analysis retracted on its
+own evidence.  Splitting each source at the division its critical
 literature already draws produces three significant separations, all in the
 expected direction, from a model that was told nothing about those divisions.
 Under the genre control the separations disappear and the Deuteronomic one
 reverses.  Legal prose and hortatory narrative differ in vocabulary, and that
 difference was doing the work.  The unscreened result is precisely what a study
 would publish if it stopped one step short of its own control, and it would have
-been wrong.  Detecting compositional strata by linguistic date remains a
+been wrong; reporting it alongside the control is what makes the retraction
+evidence rather than an anecdote.  Detecting compositional strata by linguistic date remains a
 reasonable ambition; \HBbooks{} anchor books spanning a single religious
 literature are not enough to do it, and any future attempt will have to clear
 the same bar.
@@ -2011,10 +2036,10 @@ resembles the cheap mechanism rather than the expensive one.
 \input{tables/tab_s5_greek}
 \input{tables/tab_s6_registers}
 \input{tables/tab_s7_stopping}
+\input{tables/tab_targets}
 \input{tables/tab_s9_speccurve}
 \input{tables/tab_s10_redteam}
 \input{tables/tab_s11_blocks}
-\input{tables/tab_targets}
 
 \begin{figure}[!ht]
 \centering
@@ -2088,17 +2113,17 @@ passage counts and the probability of post-exilic composition
 size, feature screen, weighting and calibration, with per-source estimates and
 the validation statistic for each (Table~\ref{tab:s9}).
 
-\paragraph*{S11 Table.}
-\label{S11_Table}
-{\bf Block separations under the genre screen.}  Each within-source block
-comparison recomputed at three levels of the genre-diagnostic feature screen,
-showing that the separations do not survive it (Table~\ref{tab:s11}).
-
 \paragraph*{S10 Table.}
 \label{S10_Table}
 {\bf Ablations designed to break the result.}  Refits with the lexical or
 morphosyntactic feature family removed, and with the six anchors lacking an
 external synchronism dropped (Table~\ref{tab:s10}).
+
+\paragraph*{S11 Table.}
+\label{S11_Table}
+{\bf Block separations under the genre screen.}  Each within-source block
+comparison recomputed at three levels of the genre-diagnostic feature screen,
+showing that the separations do not survive it (Table~\ref{tab:s11}).
 
 \section*{Data Availability}
 % =====================================================================

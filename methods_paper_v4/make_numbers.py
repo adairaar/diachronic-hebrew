@@ -386,6 +386,9 @@ put("CTYPsecRho", CL["second_rho"], "{:.2f}")
 put("CTYPnHalf", CL["n_above_half"])
 put("CTYPnAll", CL["n_ctyp"])
 
+_sel = pd.read_csv(need(DH.f("nested_selection_var.csv")))
+put("SELalphaMode", int((_sel.alpha == 1.0).sum()))
+put("SELalphaFolds", len(_sel))
 put("SELinflate", float(hb["rho"]) - NS["rho"], "{:.2f}")
 put("SELinflatePair", 100 * (float(hb["pair"]) - NS["pair"]), "{:.1f}")
 
@@ -416,7 +419,10 @@ for tid, mac in [("arrian_anabasis", "Arr"), ("cassius_dio_roman", "Dio"),
                  ("plutarch_lives", "Plut"), ("strabo_geography", "Strab"),
                  ("dionysius_thucydides", "DionEss")]:
     if tid in GA2.index:
-        put(f"GKa{mac}", abs(GA2.loc[tid, "shift"]), "{:.0f}")
+        # signed, not absolute: Strabo and the Dionysius essays are displaced
+        # the OTHER way, and taking the magnitude hid that a Koine writer is
+        # dated slightly late while every Atticist is dated early
+        put(f"GKa{mac}", GA2.loc[tid, "shift"], "{:+.0f}")
 
 # ── the block separations under the genre screen ─────────────────────
 BR = pd.read_csv(need(DH.f("block_robustness.csv")))
