@@ -1,0 +1,101 @@
+[
+ {
+  "text": "andocides_orations",
+  "truth": -400.0,
+  "est": -290.67456599405847,
+  "sd": 21.612221784287147,
+  "err": 109.32543400594153,
+  "genre": "prose_oratory",
+  "register": "ancient_Attic",
+  "atticizing": false,
+  "fold": 2
+ },
+ {
+  "text": "demosthenes_philippics",
+  "truth": -350.0,
+  "est": -47.14300972383487,
+  "sd": 35.15715652762176,
+  "err": 302.8569902761651,
+  "genre": "prose_oratory",
+  "register": "ancient_Attic",
+  "atticizing": false,
+  "fold": 2
+ },
+ {
+  "text": "theophrastus_historia_plantarum",
+  "truth": -310.0,
+  "est": -82.64957624439455,
+  "sd": 24.936399496029573,
+  "err": 227.35042375560545,
+  "genre": "prose_science",
+  "register": "ancient_Attic",
+  "atticizing": false,
+  "fold": 2
+ },
+ {
+  "text": "lxx_2maccabees",
+  "truth": -110.0,
+  "est": 15.939581926132789,
+  "sd": 13.358520091208034,
+  "err": 125.93958192613279,
+  "genre": "prose_history",
+  "register": "LXX",
+  "atticizing": false,
+  "fold": 2
+ },
+ {
+  "text": "philo_de_vita_mosis",
+  "truth": 40.0,
+  "est": 248.17934989180515,
+  "sd": 20.381443922784122,
+  "err": 208.17934989180515,
+  "genre": "prose_history",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 2
+ },
+ {
+  "text": "john_gospel",
+  "truth": 100.0,
+  "est": 68.8879197839015,
+  "sd": 14.42672331681366,
+  "err": -31.112080216098505,
+  "genre": "prose_narrative",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 2
+ },
+ {
+  "text": "luke_gospel",
+  "truth": 120.0,
+  "est": -71.19081633604355,
+  "sd": 17.65994475882719,
+  "err": -191.19081633604355,
+  "genre": "prose_narrative",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 2
+ },
+ {
+  "text": "maximus_tyrius_orations",
+  "truth": 180.0,
+  "est": -234.59802022324862,
+  "sd": 21.612221784287147,
+  "err": -414.5980202232486,
+  "genre": "prose_philosophy",
+  "register": "Atticizing",
+  "atticizing": true,
+  "fold": 2
+ },
+ {
+  "text": "plotinus_enneads",
+  "truth": 265.0,
+  "est": -97.37110052232448,
+  "sd": 4.9049943981028,
+  "err": -362.37110052232447,
+  "genre": "prose_philosophy",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 2
+ }
+]

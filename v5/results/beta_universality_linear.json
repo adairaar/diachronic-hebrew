@@ -1,0 +1,33 @@
+{
+ "registers": {
+  "Atticizing": {
+   "n": 14,
+   "rho_pooled_fit": -0.19978799190382712,
+   "rho_own_fit": 0.44619318191854723,
+   "cosine": 0.18131625747313992
+  },
+  "Koine": {
+   "n": 25,
+   "rho_pooled_fit": 0.3040216015484919,
+   "rho_own_fit": 0.4290937794007195,
+   "cosine": 0.3544124190685649
+  },
+  "LXX": {
+   "n": 7,
+   "rho_pooled_fit": 0.10714285714285716,
+   "rho_own_fit": -0.4642857142857144,
+   "cosine": 0.16195068716223773
+  },
+  "ancient_Attic": {
+   "n": 17,
+   "rho_pooled_fit": 0.21402359733885637,
+   "rho_own_fit": 0.7318623012449399,
+   "cosine": 0.05461282814922104
+  }
+ },
+ "mean_rho_pooled": 0.10635001603159458,
+ "mean_rho_own": 0.28571588706962303,
+ "mean_cosine": 0.1880730479632909,
+ "lambda_pooled": 0.1,
+ "note": "linear arm of the beta-universality check; HBayes version is in Fig. 2b"
+}

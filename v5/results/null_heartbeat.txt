@@ -1,0 +1,37 @@
+02:25:54 launched perm 6
+02:25:54 launched perm 7
+02:25:54 launched perm 8
+02:25:54 launched perm 9
+02:46:59 launched perm 10
+02:47:39 launched perm 11
+02:47:39 launched perm 12
+02:47:49 launched perm 13
+03:27:54 pass 1 start 10
+03:34:22 pass 1  done 10
+03:34:22 pass 1 start 11
+03:41:12 pass 1  done 11
+03:41:12 pass 1 start 12
+03:47:50 pass 1  done 12
+03:47:50 pass 1 start 13
+03:54:31 pass 1 start 100
+04:00:39 pass 1  done 100
+04:00:39 pass 1 start 101
+04:07:22 pass 1  done 101
+04:07:22 pass 1 start 102
+04:29:27 chain start 102 (link 1)
+04:32:44 chain done  102
+04:32:44 chain start 103 (link 2)
+04:35:41 chain done  103
+04:35:41 chain start 104 (link 3)
+12:35:01 chain start 104 (link 1)
+12:38:41 chain done  104
+12:38:41 chain start 105 (link 2)
+12:42:20 chain done  105
+12:42:20 chain start 106 (link 3)
+16:39:58 chain start 106 (link 1)
+16:48:12 chain done  106
+16:48:12 chain start 107 (link 2)
+16:55:40 chain done  107
+16:55:40 chain start 108 (link 3)
+17:03:10 chain done  108
+17:03:10 chain start 109 (link 4)

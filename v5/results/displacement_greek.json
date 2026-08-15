@@ -1,0 +1,100 @@
+{
+ "shrink_intercept": -32.80729925990736,
+ "shrink_slope": 0.4872829228826619,
+ "texts": [
+  {
+   "text": "dionysius_roman_antiquities",
+   "true": -20.0,
+   "pred": -83.99596134983734,
+   "displacement": -41.44300363227674
+  },
+  {
+   "text": "dionysius_thucydides",
+   "true": -20.0,
+   "pred": 37.8373579723778,
+   "displacement": 80.3903156899384
+  },
+  {
+   "text": "strabo_geography",
+   "true": -20.0,
+   "pred": 84.50889419044931,
+   "displacement": 127.06185190800991
+  },
+  {
+   "text": "plutarch_lives",
+   "true": 100.0,
+   "pred": 209.40397760827676,
+   "displacement": 193.48298457991794
+  },
+  {
+   "text": "plutarch_moralia",
+   "true": 100.0,
+   "pred": 187.39196222783931,
+   "displacement": 171.4709691994805
+  },
+  {
+   "text": "dio_chrysostom_orations",
+   "true": 100.0,
+   "pred": -35.627105937561055,
+   "displacement": -51.548098965919884
+  },
+  {
+   "text": "arrian_anabasis",
+   "true": 145.0,
+   "pred": -187.46985863482016,
+   "displacement": -225.31858319289876
+  },
+  {
+   "text": "pausanias_description",
+   "true": 160.0,
+   "pred": -29.60352498179431,
+   "displacement": -74.76149338311285
+  },
+  {
+   "text": "lucian_true_history",
+   "true": 165.0,
+   "pred": -62.095832966970875,
+   "displacement": -109.69021598270274
+  },
+  {
+   "text": "aelius_aristides_sacred",
+   "true": 170.0,
+   "pred": 7.219287157139291,
+   "displacement": -42.811510473005875
+  },
+  {
+   "text": "maximus_tyrius_orations",
+   "true": 180.0,
+   "pred": 25.062762491693277,
+   "displacement": -29.840864367278506
+  },
+  {
+   "text": "philostratus_lives_sophists",
+   "true": 220.0,
+   "pred": -105.74008913442145,
+   "displacement": -180.1350329086997
+  },
+  {
+   "text": "cassius_dio_roman",
+   "true": 220.0,
+   "pred": -104.61237490051883,
+   "displacement": -179.0073186747971
+  },
+  {
+   "text": "libanius_orations",
+   "true": 360.0,
+   "pred": -88.07933622820812,
+   "displacement": -230.69388920605905
+  }
+ ],
+ "median": -47.17980471946288,
+ "ci": [
+  -284.3450238710005,
+  21.88402332720176
+ ],
+ "control_median": -22.300511797165477,
+ "control_iqr": [
+  -110.16524572570498,
+  129.36239780482308
+ ]
+}

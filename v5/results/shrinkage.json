@@ -1,0 +1,34 @@
+{
+ "ridge_loto": {
+  "slope": 0.4064880415810527,
+  "intercept": -12.634300757937652,
+  "range_ratio": 0.6849360209619294,
+  "mean_err_earliest_fifth": 202.31414406245298,
+  "mean_err_latest_fifth": -164.37118040900648,
+  "n": 63
+ },
+ "ridge_folds": {
+  "slope": 0.3511316969725586,
+  "intercept": -15.304686677040923,
+  "range_ratio": 0.6850071646648143,
+  "mean_err_earliest_fifth": 216.08776472886777,
+  "mean_err_latest_fifth": -175.28171462933364,
+  "n": 63
+ },
+ "hbayes_folds": {
+  "slope": 0.21326627715085184,
+  "intercept": 25.874295080431565,
+  "range_ratio": 0.9359535677995948,
+  "mean_err_earliest_fifth": 362.40210761763217,
+  "mean_err_latest_fifth": -84.61967966127432,
+  "n": 63
+ },
+ "corpus_mean": {
+  "slope": 1.3456686721232611e-17,
+  "intercept": -37.23809523809527,
+  "range_ratio": 0.0,
+  "mean_err_earliest_fifth": 335.8388278388278,
+  "mean_err_latest_fifth": -279.930402930403,
+  "n": 63
+ }
+}

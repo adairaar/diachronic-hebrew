@@ -1,0 +1,56 @@
+[
+ {
+  "a": "Isaiah_2",
+  "b": "Ezekiel",
+  "n": 62,
+  "acc": 1.0,
+  "baseline": 0.8225806451612904,
+  "note": "35 years apart",
+  "n_features": 555
+ },
+ {
+  "a": "Jer_oracle",
+  "b": "Ezekiel",
+  "n": 79,
+  "acc": 0.9873417721518988,
+  "baseline": 0.6455696202531646,
+  "note": "same era",
+  "n_features": 559
+ },
+ {
+  "a": "Isaiah_1",
+  "b": "Isaiah_2",
+  "n": 37,
+  "acc": 1.0,
+  "baseline": 0.7027027027027027,
+  "note": "different authors by consensus",
+  "n_features": 547
+ },
+ {
+  "a": "Chronicles",
+  "b": "Nehemiah",
+  "n": 84,
+  "acc": 0.9166666666666666,
+  "baseline": 0.8214285714285714,
+  "note": "same era",
+  "n_features": 547
+ },
+ {
+  "a": "Isaiah_1",
+  "b": "Micah",
+  "n": 30,
+  "acc": 0.8666666666666667,
+  "baseline": 0.8666666666666667,
+  "note": "contemporaries",
+  "n_features": 542
+ },
+ {
+  "a": "Ezra",
+  "b": "Nehemiah",
+  "n": 22,
+  "acc": 0.6818181818181818,
+  "baseline": 0.6818181818181818,
+  "note": "same topic",
+  "n_features": 511
+ }
+]

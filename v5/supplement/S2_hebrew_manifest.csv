@@ -1,0 +1,26 @@
+id,date_bce,sigma,genre,register,tier,tier_name,role,anchor
+Isaiah_1,720,30,prophecy,SBH,1a,in-book dated setting,training,Ahaz (ch. 7); Hezekiah and Sennacherib (chs. 36-39)
+Jer_oracle,605,30,prophecy,SBH,1a,in-book dated setting,held out,"regnal years of Josiah, Jehoiakim, Zedekiah"
+Ezekiel,580,20,prophecy,Transitional,1a,in-book dated setting,training,13 dated oracles vs the Babylonian chronicle
+Isaiah_2,545,20,prophecy,Transitional,1a,in-book dated setting,training,"Cyrus named (44:28, 45:1)"
+Haggai,520,10,prophecy,Transitional,1a,in-book dated setting,held out,explicit Darius year-2 date
+Zechariah_1,518,10,prophecy,Transitional,1a,in-book dated setting,training,explicit Darius regnal dates
+Daniel,167,10,apocalyptic,LBH,1a,in-book dated setting,training,"Maccabean crisis, externally dated"
+Amos,760,20,prophecy,SBH,1b,superscription,training,"Uzziah/Jeroboam II synchronism, superscription"
+Hosea,745,25,prophecy,SBH,1b,superscription,training,"Judahite and Israelite kings, superscription"
+Micah,725,25,prophecy,SBH,1b,superscription,training,"Jotham/Ahaz/Hezekiah, superscription"
+Zephaniah,630,20,prophecy,SBH,1b,superscription,training,"Josiah, superscription"
+Nahum,650,25,prophecy,SBH,2,presupposed event,training,presupposes Nineveh still standing (pre-612)
+Habakkuk,605,20,prophecy,SBH,2,presupposed event,training,Neo-Babylonian rise presupposed
+Obadiah,585,80,prophecy,Transitional,2,presupposed event,training,Edom oracle presupposes the 586 sack
+Lamentations,570,50,poetry,Transitional,2,presupposed event,training,post-586 destruction lament
+Malachi,460,25,prophecy,Transitional,2,presupposed event,training,second-temple cult presupposed
+Joel,400,150,prophecy,Transitional,3,literary judgment,training,no king; Greeks named
+Jonah,400,60,narrative,Transitional,3,literary judgment,training,Aramaisms; late didactic narrative
+Isaiah_3,400,100,prophecy,Transitional,3,literary judgment,training,post-460 on redactional argument
+Ezra,380,60,narrative,LBH,3,literary judgment,training,late-Persian to early-Hellenistic final form
+Nehemiah,380,60,narrative,LBH,3,literary judgment,training,late-Persian to early-Hellenistic final form
+Zechariah_2,350,150,prophecy,LBH,3,literary judgment,training,Greek-period allusions
+Chronicles,330,40,narrative,LBH,3,literary judgment,training,genealogy depth
+Esther,300,60,narrative,LBH,3,literary judgment,training,Persian loanwords
+Ecclesiastes,250,120,wisdom,LBH,3,literary judgment,training,"Persian loanwords, Grecisms"

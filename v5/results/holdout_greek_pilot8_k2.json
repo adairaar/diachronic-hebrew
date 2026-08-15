@@ -1,0 +1,82 @@
+[
+ {
+  "text": "herodotus_histories",
+  "truth": -440.0,
+  "est": -228.16809039388838,
+  "err": 211.83190960611162,
+  "genre": "prose_history",
+  "register": "ancient_Attic",
+  "atticizing": false,
+  "sd_vi": 1.8013832540884964
+ },
+ {
+  "text": "plato_laws",
+  "truth": -350.0,
+  "est": 25.55735585071936,
+  "err": 375.5573558507194,
+  "genre": "prose_philosophy",
+  "register": "ancient_Attic",
+  "atticizing": false,
+  "sd_vi": 2.7639427149634237
+ },
+ {
+  "text": "lxx_genesis",
+  "truth": -270.0,
+  "est": 194.95653573097636,
+  "err": 464.9565357309764,
+  "genre": "prose_narrative",
+  "register": "LXX",
+  "atticizing": false,
+  "sd_vi": 3.0165080794004755
+ },
+ {
+  "text": "dionysius_thucydides",
+  "truth": -20.0,
+  "est": -71.581902278565,
+  "err": -51.581902278564996,
+  "genre": "prose_philosophy",
+  "register": "Atticizing",
+  "atticizing": true,
+  "sd_vi": 16.214194416886667
+ },
+ {
+  "text": "josephus_antiquities",
+  "truth": 93.0,
+  "est": 129.23833748237303,
+  "err": 36.238337482373026,
+  "genre": "prose_history",
+  "register": "Koine",
+  "atticizing": false,
+  "sd_vi": 1.3811682900761981
+ },
+ {
+  "text": "luke_gospel",
+  "truth": 120.0,
+  "est": -46.11044541951136,
+  "err": -166.11044541951136,
+  "genre": "prose_narrative",
+  "register": "Koine",
+  "atticizing": false,
+  "sd_vi": 9.263649127377601
+ },
+ {
+  "text": "clement_stromateis",
+  "truth": 200.0,
+  "est": -159.54540893767376,
+  "err": -359.54540893767376,
+  "genre": "prose_philosophy",
+  "register": "Koine",
+  "atticizing": false,
+  "sd_vi": 4.769743960253069
+ },
+ {
+  "text": "libanius_orations",
+  "truth": 360.0,
+  "est": -148.74094982313284,
+  "err": -508.74094982313284,
+  "genre": "prose_oratory",
+  "register": "Atticizing",
+  "atticizing": true,
+  "sd_vi": 2.1339656870004506
+ }
+]

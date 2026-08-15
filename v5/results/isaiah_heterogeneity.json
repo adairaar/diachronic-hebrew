@@ -1,0 +1,161 @@
+{
+ "stats": {
+  "Chronicles": {
+   "median": 0.923305055650691,
+   "p90": 1.160028462212382,
+   "mx": 1.6354633068956301,
+   "n": 69
+  },
+  "Ecclesiastes": {
+   "median": 1.1008239991241797,
+   "p90": 1.382246752725997,
+   "mx": 1.402848847309542,
+   "n": 8
+  },
+  "Esther": {
+   "median": 0.818138710454121,
+   "p90": 0.9986264233175743,
+   "mx": 1.0069677082210573,
+   "n": 9
+  },
+  "Ezekiel": {
+   "median": 1.0142637851102154,
+   "p90": 1.3567043414789632,
+   "mx": 1.5498067785065097,
+   "n": 51,
+   "flagged_frac": 0.13725490196078433
+  },
+  "Isaiah_1": {
+   "median": 0.8901971997733991,
+   "p90": 1.1021288577123685,
+   "mx": 1.3274243468651632,
+   "n": 26,
+   "flagged_frac": 0.11538461538461539
+  },
+  "Isaiah_2": {
+   "median": 1.1015762127988686,
+   "p90": 1.2369999051381442,
+   "mx": 1.255278017015185,
+   "n": 11
+  },
+  "Jer_oracle": {
+   "median": 0.9058035523001531,
+   "p90": 1.2345487460234155,
+   "mx": 1.403720109751841,
+   "n": 28,
+   "flagged_frac": 0.10714285714285714
+  },
+  "Nehemiah": {
+   "median": 1.0117355557978456,
+   "p90": 1.282691213157922,
+   "mx": 1.715328186893356,
+   "n": 15
+  }
+ },
+ "flagged": [
+  {
+   "book": "Isaiah_1",
+   "chunk": "Isaiah_1_c023",
+   "pos": "ch 36-37",
+   "nearest": "Jer_oracle",
+   "d_own": 28.83468135567283,
+   "d_near": 27.226356194478566
+  },
+  {
+   "book": "Isaiah_1",
+   "chunk": "Isaiah_1_c024",
+   "pos": "ch 37-38",
+   "nearest": "Jer_oracle",
+   "d_own": 21.501766524984422,
+   "d_near": 20.7964925773799
+  },
+  {
+   "book": "Isaiah_1",
+   "chunk": "Isaiah_1_c025",
+   "pos": "ch 38-40",
+   "nearest": "Jer_oracle",
+   "d_own": 17.928551902004745,
+   "d_near": 17.672828359537693
+  },
+  {
+   "book": "Jer_oracle",
+   "chunk": "Jer_oracle_c020",
+   "pos": "",
+   "nearest": "Isaiah_1",
+   "d_own": 19.60339216729015,
+   "d_near": 19.0277940380144
+  },
+  {
+   "book": "Jer_oracle",
+   "chunk": "Jer_oracle_c022",
+   "pos": "",
+   "nearest": "Isaiah_1",
+   "d_own": 21.56420485519097,
+   "d_near": 21.388406331513664
+  },
+  {
+   "book": "Jer_oracle",
+   "chunk": "Jer_oracle_c026",
+   "pos": "",
+   "nearest": "Isaiah_1",
+   "d_own": 21.01125380655497,
+   "d_near": 20.791331650531948
+  },
+  {
+   "book": "Ezekiel",
+   "chunk": "Ezekiel_c010",
+   "pos": "",
+   "nearest": "Jer_oracle",
+   "d_own": 23.798943650901958,
+   "d_near": 23.65123650314505
+  },
+  {
+   "book": "Ezekiel",
+   "chunk": "Ezekiel_c016",
+   "pos": "",
+   "nearest": "Jer_oracle",
+   "d_own": 32.67551008468115,
+   "d_near": 31.712194773591815
+  },
+  {
+   "book": "Ezekiel",
+   "chunk": "Ezekiel_c040",
+   "pos": "",
+   "nearest": "Nehemiah",
+   "d_own": 31.089020073430675,
+   "d_near": 30.636093571634074
+  },
+  {
+   "book": "Ezekiel",
+   "chunk": "Ezekiel_c041",
+   "pos": "",
+   "nearest": "Nehemiah",
+   "d_own": 30.423703454865816,
+   "d_near": 29.523032602729028
+  },
+  {
+   "book": "Ezekiel",
+   "chunk": "Ezekiel_c042",
+   "pos": "",
+   "nearest": "Ezra",
+   "d_own": 32.4981324901757,
+   "d_near": 32.26420600333541
+  },
+  {
+   "book": "Ezekiel",
+   "chunk": "Ezekiel_c047",
+   "pos": "",
+   "nearest": "Nehemiah",
+   "d_own": 27.527358168899163,
+   "d_near": 26.70007825163571
+  },
+  {
+   "book": "Ezekiel",
+   "chunk": "Ezekiel_c050",
+   "pos": "",
+   "nearest": "Ezra",
+   "d_own": 34.75396989606676,
+   "d_near": 32.9190534631818
+  }
+ ]
+}

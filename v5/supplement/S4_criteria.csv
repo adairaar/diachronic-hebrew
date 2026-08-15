@@ -1,0 +1,24 @@
+key,name,op,src,direction,nz,defined,rho
+rate_ani,\emph{'\u{a}n\=i} rate,occurrences per 1000 words,P,1,148,281,0.46323529411764713
+rate_asher,\emph{'\u{a}\v{s}er} rate,occurrences per 1000 words,S,-1,270,281,0.4460784313725491
+rate_ut_nouns,\emph{-\^ut} abstract nouns,lexemes ending \texttt{WT} per 1000 words,H,1,187,281,-0.36764705882352944
+frac_cpen,casus pendens,fraction of clauses tagged as casus pendens,S,0,194,281,-0.24264705882352944
+rate_anochi,\emph{'\=an\=ok\^i} rate,occurrences per 1000 words,P,-1,41,281,-0.2377450980392157
+frac_qahal,\emph{q\=ah\=al} / \emph{`\=ed\=ah},\emph{q\=ah\=al} over the two nouns together,H,1,35,37,0.22303921568627455
+rate_cpen_1k,casus pendens rate,casus pendens clauses per 1000 words,S,0,194,281,-0.2058823529411765
+rate_inf_abs,infinitive absolute rate,verbs tagged \texttt{infa} per 1000 words,P,-1,144,281,-0.1936274509803922
+frac_ani,\emph{'\u{a}n\=i} / \emph{'\=an\=ok\^i},count of \emph{'\u{a}n\=i} over the two pronouns together,P,1,148,164,0.1593137254901961
+rate_const,construct-state nouns,nouns in the construct state per 1000 words,P,-1,281,281,-0.12009803921568628
+frac_wqtl_wayq,weqatal / wayyiqtol,weqatal clauses over waw-narrative clauses; undefined below 5 such clauses,S,1,265,269,-0.11274509803921569
+rate_prs,pronominal suffixes,words carrying a pronominal suffix per 1000 words,P,-1,281,281,-0.09803921568627452
+frac_nmcl,nominal clauses,fraction of clauses that are nominal,S,0,281,281,-0.08578431372549021
+frac_baqash,\emph{biqq\=e\v{s}} / \emph{\v{s}\=a'al},\emph{biqq\=e\v{s}} over the two verbs together,H,1,64,84,-0.07598039215686275
+frac_niphal,niphal for qal passive,niphal verbs over all finite verbs,S,0,266,281,0.056372549019607844
+rate_wayyiqtol,wayyiqtol rate,verbs tagged \texttt{wayq} per 1000 words,S,-1,253,281,0.007352941176470588
+rate_terem,\emph{\d{t}erem},occurrences per 1000 words,S,0,13,281,0.36764705882352944
+frac_ysf_qal,\emph{y\=asap} in qal,qal forms over all forms of the root,S,0,4,42,0.36274509803921573
+frac_she,relative \emph{\v{s}e-} / \emph{'\u{a}\v{s}er},\emph{\v{s}e-} over the two relatives together,S,1,15,271,0.303921568627451
+frac_yld_nif,\emph{y\=alad} in niphal,niphal forms over all forms of the root,S,1,11,67,0.11274509803921569
+frac_anachnu,\emph{'\u{a}na\d{h}n\^u} / \emph{na\d{h}n\^u},\emph{'\u{a}na\d{h}n\^u} over the two forms together,S,1,29,30,0.02450980392156863
+frac_halak_piel,\emph{h\=alak} in piel,piel forms over all forms of the root,S,1,7,169,0.002450980392156863
+frac_zaqaq,\emph{zqq},"never computed: the extractor returns undefined unconditionally, the root having 7 attestations in the whole Hebrew Bible",S,1,0,0,-0.12500000000000003

@@ -1,0 +1,27 @@
+{
+ "particles": [
+  "an_rate",
+  "de_rate",
+  "gar_rate",
+  "goun_toinun_rate",
+  "men_de_ratio",
+  "men_rate",
+  "oun_rate",
+  "part_rate",
+  "w_\u03b1\u03bd",
+  "w_\u03b1\u03c1\u03b1",
+  "w_\u03b3\u03b1\u03c1",
+  "w_\u03b3\u03b5",
+  "w_\u03b4\u03b5",
+  "w_\u03b4\u03b7",
+  "w_\u03bc\u03b5\u03bd",
+  "w_\u03bc\u03b5\u03bd\u03c4\u03bf\u03b9",
+  "w_\u03bc\u03b7\u03bd",
+  "w_\u03bd\u03c5\u03bd",
+  "w_\u03bf\u03c5\u03bd",
+  "w_\u03c0\u03bf\u03c5",
+  "w_\u03c4\u03b5"
+ ],
+ "beta_corr_all": 0.24879459236844223,
+ "beta_corr_koine": -0.03719111401319927
+}

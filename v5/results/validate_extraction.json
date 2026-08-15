@@ -1,0 +1,1911 @@
+{
+ "structural_and_external": {
+  "n_word": 426590,
+  "n_clause": 88131,
+  ">NKJ": {
+   "counted": 359,
+   "published": 359
+  },
+  ">NJ": {
+   "counted": 874,
+   "published": 874
+  },
+  "VRM/": 56
+ },
+ "all_external_ok": true,
+ "n_comparisons": 270,
+ "n_outside_5pct": 1,
+ "worst_relative_difference": 0.05116588386882251,
+ "comparisons": [
+  {
+   "book": "Amos",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 10.431654676258994,
+   "here": 10.431654676258994,
+   "rel": 0.0
+  },
+  {
+   "book": "Amos",
+   "feature": "rate_qatal",
+   "pipeline": 68.34532374100719,
+   "here": 68.34532374100719,
+   "rel": 0.0
+  },
+  {
+   "book": "Amos",
+   "feature": "rate_yiqtol",
+   "pipeline": 48.201438848920866,
+   "here": 48.201438848920866,
+   "rel": 0.0
+  },
+  {
+   "book": "Amos",
+   "feature": "rate_ptca",
+   "pipeline": 28.776978417266186,
+   "here": 28.776978417266186,
+   "rel": 0.0
+  },
+  {
+   "book": "Amos",
+   "feature": "rate_inf_con",
+   "pipeline": 15.107913669064748,
+   "here": 15.107913669064748,
+   "rel": 0.0
+  },
+  {
+   "book": "Amos",
+   "feature": "rate_impv",
+   "pipeline": 15.467625899280575,
+   "here": 15.467625899280575,
+   "rel": 0.0
+  },
+  {
+   "book": "Amos",
+   "feature": "rate_qal",
+   "pipeline": 125.89928057553956,
+   "here": 125.89928057553956,
+   "rel": 0.0
+  },
+  {
+   "book": "Amos",
+   "feature": "rate_hiphil",
+   "pipeline": 35.97122302158273,
+   "here": 35.97122302158273,
+   "rel": 0.0
+  },
+  {
+   "book": "Amos",
+   "feature": "rate_piel",
+   "pipeline": 12.23021582733813,
+   "here": 12.23021582733813,
+   "rel": 0.0
+  },
+  {
+   "book": "Amos",
+   "feature": "rate_niphal",
+   "pipeline": 13.309352517985612,
+   "here": 13.309352517985612,
+   "rel": 0.0
+  },
+  {
+   "book": "Amos",
+   "feature": "rate_hithpael",
+   "pipeline": 1.079136690647482,
+   "here": 1.079136690647482,
+   "rel": 0.0
+  },
+  {
+   "book": "Amos",
+   "feature": "rate_ani",
+   "pipeline": 0.3597122302158273,
+   "here": 0.3597122302158273,
+   "rel": 0.0
+  },
+  {
+   "book": "Amos",
+   "feature": "rate_anochi",
+   "pipeline": 3.597122302158273,
+   "here": 3.597122302158273,
+   "rel": 0.0
+  },
+  {
+   "book": "Amos",
+   "feature": "rate_asher",
+   "pipeline": 6.474820143884892,
+   "here": 6.474820143884892,
+   "rel": 0.0
+  },
+  {
+   "book": "Amos",
+   "feature": "rate_ki",
+   "pipeline": 9.352517985611511,
+   "here": 9.352517985611511,
+   "rel": 0.0
+  },
+  {
+   "book": "Daniel",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 26.476578411405296,
+   "here": 27.904328018223236,
+   "rel": 0.05116588386882251
+  },
+  {
+   "book": "Daniel",
+   "feature": "rate_qatal",
+   "pipeline": 54.69886528949665,
+   "here": 54.38496583143508,
+   "rel": 0.005771805741948871
+  },
+  {
+   "book": "Daniel",
+   "feature": "rate_yiqtol",
+   "pipeline": 39.278440500436425,
+   "here": 38.43963553530752,
+   "rel": 0.02182135583357574
+  },
+  {
+   "book": "Daniel",
+   "feature": "rate_ptca",
+   "pipeline": 25.603724178062265,
+   "here": 25.341685649202734,
+   "rel": 0.010340217003985082
+  },
+  {
+   "book": "Daniel",
+   "feature": "rate_inf_con",
+   "pipeline": 17.457084666860634,
+   "here": 17.938496583143507,
+   "rel": 0.026836803968023026
+  },
+  {
+   "book": "Daniel",
+   "feature": "rate_impv",
+   "pipeline": 7.273785277858598,
+   "here": 7.118451025056948,
+   "rel": 0.021821355833575747
+  },
+  {
+   "book": "Daniel",
+   "feature": "rate_qal",
+   "pipeline": 100.08728542333431,
+   "here": 100.22779043280183,
+   "rel": 0.001401856799005459
+  },
+  {
+   "book": "Daniel",
+   "feature": "rate_hiphil",
+   "pipeline": 30.54989816700611,
+   "here": 30.18223234624146,
+   "rel": 0.012181531721938204
+  },
+  {
+   "book": "Daniel",
+   "feature": "rate_piel",
+   "pipeline": 14.83852196683154,
+   "here": 15.09111617312073,
+   "rel": 0.016737940612974275
+  },
+  {
+   "book": "Daniel",
+   "feature": "rate_niphal",
+   "pipeline": 20.07564736688973,
+   "here": 20.21640091116173,
+   "rel": 0.006962344330750287
+  },
+  {
+   "book": "Daniel",
+   "feature": "rate_hithpael",
+   "pipeline": 7.564736688972942,
+   "here": 7.687927107061504,
+   "rel": 0.016023879567667782
+  },
+  {
+   "book": "Daniel",
+   "feature": "rate_ani",
+   "pipeline": 6.6918824556299095,
+   "here": 6.548974943052392,
+   "rel": 0.021821355833575706
+  },
+  {
+   "book": "Daniel",
+   "feature": "rate_anochi",
+   "pipeline": 0.2909514111143439,
+   "here": 0.2847380410022779,
+   "rel": 0.021821355833575858
+  },
+  {
+   "book": "Daniel",
+   "feature": "rate_asher",
+   "pipeline": 13.674716322374163,
+   "here": 13.382687927107062,
+   "rel": 0.021821355833575716
+  },
+  {
+   "book": "Daniel",
+   "feature": "rate_ki",
+   "pipeline": 6.9828338667442535,
+   "here": 6.83371298405467,
+   "rel": 0.021821355833575726
+  },
+  {
+   "book": "Ecclesiastes",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 0.7087172218284904,
+   "here": 0.7087172218284904,
+   "rel": 0.0
+  },
+  {
+   "book": "Ecclesiastes",
+   "feature": "rate_qatal",
+   "pipeline": 48.42901015828018,
+   "here": 48.42901015828018,
+   "rel": 0.0
+  },
+  {
+   "book": "Ecclesiastes",
+   "feature": "rate_yiqtol",
+   "pipeline": 51.97259626742263,
+   "here": 51.97259626742263,
+   "rel": 0.0
+  },
+  {
+   "book": "Ecclesiastes",
+   "feature": "rate_ptca",
+   "pipeline": 27.403732577368295,
+   "here": 27.403732577368295,
+   "rel": 0.0
+  },
+  {
+   "book": "Ecclesiastes",
+   "feature": "rate_inf_con",
+   "pipeline": 25.041341837939996,
+   "here": 25.041341837939996,
+   "rel": 0.0
+  },
+  {
+   "book": "Ecclesiastes",
+   "feature": "rate_impv",
+   "pipeline": 6.850933144342074,
+   "here": 6.850933144342074,
+   "rel": 0.0
+  },
+  {
+   "book": "Ecclesiastes",
+   "feature": "rate_qal",
+   "pipeline": 124.26175289392866,
+   "here": 124.26175289392866,
+   "rel": 0.0
+  },
+  {
+   "book": "Ecclesiastes",
+   "feature": "rate_hiphil",
+   "pipeline": 16.30049610205528,
+   "here": 16.30049610205528,
+   "rel": 0.0
+  },
+  {
+   "book": "Ecclesiastes",
+   "feature": "rate_piel",
+   "pipeline": 13.465627214741318,
+   "here": 13.465627214741318,
+   "rel": 0.0
+  },
+  {
+   "book": "Ecclesiastes",
+   "feature": "rate_niphal",
+   "pipeline": 11.339475549255846,
+   "here": 11.339475549255846,
+   "rel": 0.0
+  },
+  {
+   "book": "Ecclesiastes",
+   "feature": "rate_hithpael",
+   "pipeline": 1.4174344436569808,
+   "here": 1.4174344436569808,
+   "rel": 0.0
+  },
+  {
+   "book": "Ecclesiastes",
+   "feature": "rate_ani",
+   "pipeline": 6.850933144342074,
+   "here": 6.850933144342074,
+   "rel": 0.0
+  },
+  {
+   "book": "Ecclesiastes",
+   "feature": "rate_anochi",
+   "pipeline": 0.0,
+   "here": 0.0,
+   "rel": 0.0
+  },
+  {
+   "book": "Ecclesiastes",
+   "feature": "rate_asher",
+   "pipeline": 21.025277580911883,
+   "here": 21.025277580911883,
+   "rel": 0.0
+  },
+  {
+   "book": "Ecclesiastes",
+   "feature": "rate_ki",
+   "pipeline": 20.552799433026223,
+   "here": 20.552799433026223,
+   "rel": 0.0
+  },
+  {
+   "book": "Esther",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 34.408136766933566,
+   "here": 34.408136766933566,
+   "rel": 0.0
+  },
+  {
+   "book": "Esther",
+   "feature": "rate_qatal",
+   "pipeline": 35.706557022289545,
+   "here": 35.706557022289545,
+   "rel": 0.0
+  },
+  {
+   "book": "Esther",
+   "feature": "rate_yiqtol",
+   "pipeline": 15.364639688379139,
+   "here": 15.364639688379139,
+   "rel": 0.0
+  },
+  {
+   "book": "Esther",
+   "feature": "rate_ptca",
+   "pipeline": 21.207530837481066,
+   "here": 21.207530837481066,
+   "rel": 0.0
+  },
+  {
+   "book": "Esther",
+   "feature": "rate_inf_con",
+   "pipeline": 24.020774724085697,
+   "here": 24.020774724085697,
+   "rel": 0.0
+  },
+  {
+   "book": "Esther",
+   "feature": "rate_impv",
+   "pipeline": 2.596840510711967,
+   "here": 2.596840510711967,
+   "rel": 0.0
+  },
+  {
+   "book": "Esther",
+   "feature": "rate_qal",
+   "pipeline": 90.67301449902618,
+   "here": 90.67301449902618,
+   "rel": 0.0
+  },
+  {
+   "book": "Esther",
+   "feature": "rate_hiphil",
+   "pipeline": 16.44665656784246,
+   "here": 16.44665656784246,
+   "rel": 0.0
+  },
+  {
+   "book": "Esther",
+   "feature": "rate_piel",
+   "pipeline": 13.417009305345163,
+   "here": 13.417009305345163,
+   "rel": 0.0
+  },
+  {
+   "book": "Esther",
+   "feature": "rate_niphal",
+   "pipeline": 16.230253191949796,
+   "here": 16.230253191949796,
+   "rel": 0.0
+  },
+  {
+   "book": "Esther",
+   "feature": "rate_hithpael",
+   "pipeline": 1.2984202553559836,
+   "here": 1.2984202553559836,
+   "rel": 0.0
+  },
+  {
+   "book": "Esther",
+   "feature": "rate_ani",
+   "pipeline": 1.2984202553559836,
+   "here": 1.2984202553559836,
+   "rel": 0.0
+  },
+  {
+   "book": "Esther",
+   "feature": "rate_anochi",
+   "pipeline": 0.0,
+   "here": 0.0,
+   "rel": 0.0
+  },
+  {
+   "book": "Esther",
+   "feature": "rate_asher",
+   "pipeline": 21.42393421337373,
+   "here": 21.42393421337373,
+   "rel": 0.0
+  },
+  {
+   "book": "Esther",
+   "feature": "rate_ki",
+   "pipeline": 7.14131140445791,
+   "here": 7.14131140445791,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezekiel",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 19.593613933236576,
+   "here": 19.593613933236576,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezekiel",
+   "feature": "rate_qatal",
+   "pipeline": 65.31204644412192,
+   "here": 65.31204644412192,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezekiel",
+   "feature": "rate_yiqtol",
+   "pipeline": 33.1907417309602,
+   "here": 33.1907417309602,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezekiel",
+   "feature": "rate_ptca",
+   "pipeline": 17.225574822397068,
+   "here": 17.225574822397068,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezekiel",
+   "feature": "rate_inf_con",
+   "pipeline": 16.843633030326178,
+   "here": 16.843633030326178,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezekiel",
+   "feature": "rate_impv",
+   "pipeline": 8.784661217630433,
+   "here": 8.784661217630433,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezekiel",
+   "feature": "rate_qal",
+   "pipeline": 116.07211061034299,
+   "here": 116.07211061034299,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezekiel",
+   "feature": "rate_hiphil",
+   "pipeline": 18.676953632266443,
+   "here": 18.676953632266443,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezekiel",
+   "feature": "rate_piel",
+   "pipeline": 14.17004048582996,
+   "here": 14.17004048582996,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezekiel",
+   "feature": "rate_niphal",
+   "pipeline": 12.718661675960584,
+   "here": 12.718661675960584,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezekiel",
+   "feature": "rate_hithpael",
+   "pipeline": 0.9930486593843099,
+   "here": 0.9930486593843099,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezekiel",
+   "feature": "rate_ani",
+   "pipeline": 6.454816285998014,
+   "here": 6.454816285998014,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezekiel",
+   "feature": "rate_anochi",
+   "pipeline": 0.038194179207088834,
+   "here": 0.03819417920708884,
+   "rel": 1.8167412019209904e-16
+  },
+  {
+   "book": "Ezekiel",
+   "feature": "rate_asher",
+   "pipeline": 13.024215109617295,
+   "here": 13.024215109617295,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezekiel",
+   "feature": "rate_ki",
+   "pipeline": 7.715224199831946,
+   "here": 7.715224199831946,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezra",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 22.96395193591455,
+   "here": 22.96395193591455,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezra",
+   "feature": "rate_qatal",
+   "pipeline": 22.696929238985312,
+   "here": 22.696929238985312,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezra",
+   "feature": "rate_yiqtol",
+   "pipeline": 6.408544726301735,
+   "here": 6.408544726301735,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezra",
+   "feature": "rate_ptca",
+   "pipeline": 14.686248331108144,
+   "here": 14.686248331108144,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezra",
+   "feature": "rate_inf_con",
+   "pipeline": 19.492656875834445,
+   "here": 19.492656875834445,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezra",
+   "feature": "rate_impv",
+   "pipeline": 2.136181575433912,
+   "here": 2.1361815754339117,
+   "rel": 2.0788926136106057e-16
+  },
+  {
+   "book": "Ezra",
+   "feature": "rate_qal",
+   "pipeline": 51.802403204272366,
+   "here": 51.802403204272366,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezra",
+   "feature": "rate_hiphil",
+   "pipeline": 15.48731642189586,
+   "here": 15.48731642189586,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezra",
+   "feature": "rate_piel",
+   "pipeline": 10.146862483311082,
+   "here": 10.146862483311082,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezra",
+   "feature": "rate_niphal",
+   "pipeline": 7.4766355140186915,
+   "here": 7.4766355140186915,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezra",
+   "feature": "rate_hithpael",
+   "pipeline": 4.005340453938585,
+   "here": 4.005340453938585,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezra",
+   "feature": "rate_ani",
+   "pipeline": 0.5340453938584779,
+   "here": 0.5340453938584779,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezra",
+   "feature": "rate_anochi",
+   "pipeline": 0.0,
+   "here": 0.0,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezra",
+   "feature": "rate_asher",
+   "pipeline": 6.408544726301735,
+   "here": 6.408544726301735,
+   "rel": 0.0
+  },
+  {
+   "book": "Ezra",
+   "feature": "rate_ki",
+   "pipeline": 6.408544726301735,
+   "here": 6.408544726301735,
+   "rel": 0.0
+  },
+  {
+   "book": "Habakkuk",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 16.722408026755854,
+   "here": 16.722408026755854,
+   "rel": 0.0
+  },
+  {
+   "book": "Habakkuk",
+   "feature": "rate_qatal",
+   "pipeline": 49.05239687848383,
+   "here": 49.05239687848383,
+   "rel": 0.0
+  },
+  {
+   "book": "Habakkuk",
+   "feature": "rate_yiqtol",
+   "pipeline": 90.3010033444816,
+   "here": 90.3010033444816,
+   "rel": 0.0
+  },
+  {
+   "book": "Habakkuk",
+   "feature": "rate_ptca",
+   "pipeline": 31.21516164994426,
+   "here": 31.21516164994426,
+   "rel": 0.0
+  },
+  {
+   "book": "Habakkuk",
+   "feature": "rate_inf_con",
+   "pipeline": 20.066889632107024,
+   "here": 20.066889632107024,
+   "rel": 0.0
+  },
+  {
+   "book": "Habakkuk",
+   "feature": "rate_impv",
+   "pipeline": 14.492753623188406,
+   "here": 14.492753623188406,
+   "rel": 0.0
+  },
+  {
+   "book": "Habakkuk",
+   "feature": "rate_qal",
+   "pipeline": 151.6164994425864,
+   "here": 151.6164994425864,
+   "rel": 0.0
+  },
+  {
+   "book": "Habakkuk",
+   "feature": "rate_hiphil",
+   "pipeline": 31.21516164994426,
+   "here": 31.21516164994426,
+   "rel": 0.0
+  },
+  {
+   "book": "Habakkuk",
+   "feature": "rate_piel",
+   "pipeline": 28.985507246376812,
+   "here": 28.985507246376812,
+   "rel": 0.0
+  },
+  {
+   "book": "Habakkuk",
+   "feature": "rate_niphal",
+   "pipeline": 6.688963210702341,
+   "here": 6.688963210702341,
+   "rel": 0.0
+  },
+  {
+   "book": "Habakkuk",
+   "feature": "rate_hithpael",
+   "pipeline": 5.574136008918618,
+   "here": 5.574136008918618,
+   "rel": 0.0
+  },
+  {
+   "book": "Habakkuk",
+   "feature": "rate_ani",
+   "pipeline": 1.1148272017837233,
+   "here": 1.1148272017837235,
+   "rel": 1.991740106177531e-16
+  },
+  {
+   "book": "Habakkuk",
+   "feature": "rate_anochi",
+   "pipeline": 0.0,
+   "here": 0.0,
+   "rel": 0.0
+  },
+  {
+   "book": "Habakkuk",
+   "feature": "rate_asher",
+   "pipeline": 3.3444816053511706,
+   "here": 3.3444816053511706,
+   "rel": 0.0
+  },
+  {
+   "book": "Habakkuk",
+   "feature": "rate_ki",
+   "pipeline": 17.837235228539576,
+   "here": 17.837235228539576,
+   "rel": 0.0
+  },
+  {
+   "book": "Haggai",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 18.244013683010262,
+   "here": 18.244013683010262,
+   "rel": 0.0
+  },
+  {
+   "book": "Haggai",
+   "feature": "rate_qatal",
+   "pipeline": 43.32953249714938,
+   "here": 43.32953249714937,
+   "rel": 1.639857840162126e-16
+  },
+  {
+   "book": "Haggai",
+   "feature": "rate_yiqtol",
+   "pipeline": 15.963511972633977,
+   "here": 15.96351197263398,
+   "rel": 1.112760677252871e-16
+  },
+  {
+   "book": "Haggai",
+   "feature": "rate_ptca",
+   "pipeline": 11.402508551881414,
+   "here": 11.402508551881414,
+   "rel": 0.0
+  },
+  {
+   "book": "Haggai",
+   "feature": "rate_inf_con",
+   "pipeline": 21.664766248574686,
+   "here": 21.664766248574686,
+   "rel": 0.0
+  },
+  {
+   "book": "Haggai",
+   "feature": "rate_impv",
+   "pipeline": 15.96351197263398,
+   "here": 15.96351197263398,
+   "rel": 0.0
+  },
+  {
+   "book": "Haggai",
+   "feature": "rate_qal",
+   "pipeline": 112.884834663626,
+   "here": 112.884834663626,
+   "rel": 0.0
+  },
+  {
+   "book": "Haggai",
+   "feature": "rate_hiphil",
+   "pipeline": 14.823261117445838,
+   "here": 14.823261117445838,
+   "rel": 0.0
+  },
+  {
+   "book": "Haggai",
+   "feature": "rate_piel",
+   "pipeline": 2.280501710376283,
+   "here": 2.280501710376283,
+   "rel": 0.0
+  },
+  {
+   "book": "Haggai",
+   "feature": "rate_niphal",
+   "pipeline": 3.420752565564424,
+   "here": 3.420752565564424,
+   "rel": 0.0
+  },
+  {
+   "book": "Haggai",
+   "feature": "rate_hithpael",
+   "pipeline": 2.280501710376283,
+   "here": 2.280501710376283,
+   "rel": 0.0
+  },
+  {
+   "book": "Haggai",
+   "feature": "rate_ani",
+   "pipeline": 4.561003420752566,
+   "here": 4.561003420752566,
+   "rel": 0.0
+  },
+  {
+   "book": "Haggai",
+   "feature": "rate_anochi",
+   "pipeline": 0.0,
+   "here": 0.0,
+   "rel": 0.0
+  },
+  {
+   "book": "Haggai",
+   "feature": "rate_asher",
+   "pipeline": 7.98175598631699,
+   "here": 7.98175598631699,
+   "rel": 0.0
+  },
+  {
+   "book": "Haggai",
+   "feature": "rate_ki",
+   "pipeline": 3.420752565564424,
+   "here": 3.420752565564424,
+   "rel": 0.0
+  },
+  {
+   "book": "Hosea",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 13.986013986013987,
+   "here": 13.986013986013987,
+   "rel": 0.0
+  },
+  {
+   "book": "Hosea",
+   "feature": "rate_qatal",
+   "pipeline": 74.06230133502861,
+   "here": 74.06230133502861,
+   "rel": 0.0
+  },
+  {
+   "book": "Hosea",
+   "feature": "rate_yiqtol",
+   "pipeline": 82.96249205340115,
+   "here": 82.96249205340115,
+   "rel": 0.0
+  },
+  {
+   "book": "Hosea",
+   "feature": "rate_ptca",
+   "pipeline": 20.025429116338206,
+   "here": 20.025429116338206,
+   "rel": 0.0
+  },
+  {
+   "book": "Hosea",
+   "feature": "rate_inf_con",
+   "pipeline": 9.853782581055308,
+   "here": 9.853782581055308,
+   "rel": 0.0
+  },
+  {
+   "book": "Hosea",
+   "feature": "rate_impv",
+   "pipeline": 10.80737444373808,
+   "here": 10.80737444373808,
+   "rel": 0.0
+  },
+  {
+   "book": "Hosea",
+   "feature": "rate_qal",
+   "pipeline": 152.57469802924348,
+   "here": 152.57469802924348,
+   "rel": 0.0
+  },
+  {
+   "book": "Hosea",
+   "feature": "rate_hiphil",
+   "pipeline": 25.746980292434838,
+   "here": 25.746980292434838,
+   "rel": 0.0
+  },
+  {
+   "book": "Hosea",
+   "feature": "rate_piel",
+   "pipeline": 23.839796567069293,
+   "here": 23.839796567069293,
+   "rel": 0.0
+  },
+  {
+   "book": "Hosea",
+   "feature": "rate_niphal",
+   "pipeline": 10.80737444373808,
+   "here": 10.80737444373808,
+   "rel": 0.0
+  },
+  {
+   "book": "Hosea",
+   "feature": "rate_hithpael",
+   "pipeline": 1.589319771137953,
+   "here": 1.589319771137953,
+   "rel": 0.0
+  },
+  {
+   "book": "Hosea",
+   "feature": "rate_ani",
+   "pipeline": 3.814367450731087,
+   "here": 3.814367450731087,
+   "rel": 0.0
+  },
+  {
+   "book": "Hosea",
+   "feature": "rate_anochi",
+   "pipeline": 3.4965034965034967,
+   "here": 3.4965034965034967,
+   "rel": 0.0
+  },
+  {
+   "book": "Hosea",
+   "feature": "rate_asher",
+   "pipeline": 3.8143674507310865,
+   "here": 3.814367450731087,
+   "rel": 1.1642538784902475e-16
+  },
+  {
+   "book": "Hosea",
+   "feature": "rate_ki",
+   "pipeline": 21.93261284170375,
+   "here": 21.93261284170375,
+   "rel": 0.0
+  },
+  {
+   "book": "Joel",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 5.311077389984826,
+   "here": 5.311077389984826,
+   "rel": 0.0
+  },
+  {
+   "book": "Joel",
+   "feature": "rate_qatal",
+   "pipeline": 76.63125948406677,
+   "here": 76.63125948406677,
+   "rel": 0.0
+  },
+  {
+   "book": "Joel",
+   "feature": "rate_yiqtol",
+   "pipeline": 46.28224582701062,
+   "here": 46.28224582701062,
+   "rel": 0.0
+  },
+  {
+   "book": "Joel",
+   "feature": "rate_ptca",
+   "pipeline": 18.20940819423369,
+   "here": 18.20940819423369,
+   "rel": 0.0
+  },
+  {
+   "book": "Joel",
+   "feature": "rate_inf_con",
+   "pipeline": 5.311077389984826,
+   "here": 5.311077389984826,
+   "rel": 0.0
+  },
+  {
+   "book": "Joel",
+   "feature": "rate_impv",
+   "pipeline": 32.62518968133536,
+   "here": 32.62518968133536,
+   "rel": 0.0
+  },
+  {
+   "book": "Joel",
+   "feature": "rate_qal",
+   "pipeline": 127.4658573596358,
+   "here": 127.4658573596358,
+   "rel": 0.0
+  },
+  {
+   "book": "Joel",
+   "feature": "rate_hiphil",
+   "pipeline": 25.796661608497725,
+   "here": 25.796661608497725,
+   "rel": 0.0
+  },
+  {
+   "book": "Joel",
+   "feature": "rate_piel",
+   "pipeline": 18.96813353566009,
+   "here": 18.96813353566009,
+   "rel": 0.0
+  },
+  {
+   "book": "Joel",
+   "feature": "rate_niphal",
+   "pipeline": 14.41578148710167,
+   "here": 14.41578148710167,
+   "rel": 0.0
+  },
+  {
+   "book": "Joel",
+   "feature": "rate_hithpael",
+   "pipeline": 0.0,
+   "here": 0.0,
+   "rel": 0.0
+  },
+  {
+   "book": "Joel",
+   "feature": "rate_ani",
+   "pipeline": 3.0349013657056148,
+   "here": 3.0349013657056148,
+   "rel": 0.0
+  },
+  {
+   "book": "Joel",
+   "feature": "rate_anochi",
+   "pipeline": 0.0,
+   "here": 0.0,
+   "rel": 0.0
+  },
+  {
+   "book": "Joel",
+   "feature": "rate_asher",
+   "pipeline": 9.104704097116844,
+   "here": 9.104704097116844,
+   "rel": 0.0
+  },
+  {
+   "book": "Joel",
+   "feature": "rate_ki",
+   "pipeline": 24.279210925644918,
+   "here": 24.279210925644918,
+   "rel": 0.0
+  },
+  {
+   "book": "Jonah",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 85.27918781725889,
+   "here": 85.27918781725889,
+   "rel": 0.0
+  },
+  {
+   "book": "Jonah",
+   "feature": "rate_qatal",
+   "pipeline": 38.57868020304569,
+   "here": 38.578680203045685,
+   "rel": 1.841801565062365e-16
+  },
+  {
+   "book": "Jonah",
+   "feature": "rate_yiqtol",
+   "pipeline": 27.411167512690355,
+   "here": 27.411167512690355,
+   "rel": 0.0
+  },
+  {
+   "book": "Jonah",
+   "feature": "rate_ptca",
+   "pipeline": 14.213197969543149,
+   "here": 14.213197969543147,
+   "rel": 1.249793919149462e-16
+  },
+  {
+   "book": "Jonah",
+   "feature": "rate_inf_con",
+   "pipeline": 20.304568527918782,
+   "here": 20.304568527918782,
+   "rel": 0.0
+  },
+  {
+   "book": "Jonah",
+   "feature": "rate_impv",
+   "pipeline": 13.197969543147208,
+   "here": 13.197969543147208,
+   "rel": 0.0
+  },
+  {
+   "book": "Jonah",
+   "feature": "rate_qal",
+   "pipeline": 148.22335025380713,
+   "here": 148.2233502538071,
+   "rel": 1.9174920403389007e-16
+  },
+  {
+   "book": "Jonah",
+   "feature": "rate_hiphil",
+   "pipeline": 27.411167512690355,
+   "here": 27.411167512690355,
+   "rel": 0.0
+  },
+  {
+   "book": "Jonah",
+   "feature": "rate_piel",
+   "pipeline": 14.213197969543147,
+   "here": 14.213197969543147,
+   "rel": 0.0
+  },
+  {
+   "book": "Jonah",
+   "feature": "rate_niphal",
+   "pipeline": 8.121827411167512,
+   "here": 8.121827411167512,
+   "rel": 0.0
+  },
+  {
+   "book": "Jonah",
+   "feature": "rate_hithpael",
+   "pipeline": 6.091370558375634,
+   "here": 6.091370558375634,
+   "rel": 0.0
+  },
+  {
+   "book": "Jonah",
+   "feature": "rate_ani",
+   "pipeline": 5.0761421319796955,
+   "here": 5.0761421319796955,
+   "rel": 0.0
+  },
+  {
+   "book": "Jonah",
+   "feature": "rate_anochi",
+   "pipeline": 2.030456852791878,
+   "here": 2.030456852791878,
+   "rel": 0.0
+  },
+  {
+   "book": "Jonah",
+   "feature": "rate_asher",
+   "pipeline": 12.182741116751268,
+   "here": 12.182741116751268,
+   "rel": 0.0
+  },
+  {
+   "book": "Jonah",
+   "feature": "rate_ki",
+   "pipeline": 13.197969543147208,
+   "here": 13.197969543147208,
+   "rel": 0.0
+  },
+  {
+   "book": "Lamentations",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 14.910025706940875,
+   "here": 14.910025706940875,
+   "rel": 0.0
+  },
+  {
+   "book": "Lamentations",
+   "feature": "rate_qatal",
+   "pipeline": 134.19023136246787,
+   "here": 134.19023136246787,
+   "rel": 0.0
+  },
+  {
+   "book": "Lamentations",
+   "feature": "rate_yiqtol",
+   "pipeline": 41.645244215938305,
+   "here": 41.645244215938305,
+   "rel": 0.0
+  },
+  {
+   "book": "Lamentations",
+   "feature": "rate_ptca",
+   "pipeline": 29.30591259640103,
+   "here": 29.30591259640103,
+   "rel": 0.0
+  },
+  {
+   "book": "Lamentations",
+   "feature": "rate_inf_con",
+   "pipeline": 10.282776349614396,
+   "here": 10.282776349614396,
+   "rel": 0.0
+  },
+  {
+   "book": "Lamentations",
+   "feature": "rate_impv",
+   "pipeline": 14.910025706940875,
+   "here": 14.910025706940875,
+   "rel": 0.0
+  },
+  {
+   "book": "Lamentations",
+   "feature": "rate_qal",
+   "pipeline": 165.55269922879177,
+   "here": 165.55269922879177,
+   "rel": 0.0
+  },
+  {
+   "book": "Lamentations",
+   "feature": "rate_hiphil",
+   "pipeline": 32.904884318766065,
+   "here": 32.904884318766065,
+   "rel": 0.0
+  },
+  {
+   "book": "Lamentations",
+   "feature": "rate_piel",
+   "pipeline": 33.419023136246786,
+   "here": 33.419023136246786,
+   "rel": 0.0
+  },
+  {
+   "book": "Lamentations",
+   "feature": "rate_niphal",
+   "pipeline": 12.339331619537274,
+   "here": 12.339331619537274,
+   "rel": 0.0
+  },
+  {
+   "book": "Lamentations",
+   "feature": "rate_hithpael",
+   "pipeline": 3.0848329048843186,
+   "here": 3.0848329048843186,
+   "rel": 0.0
+  },
+  {
+   "book": "Lamentations",
+   "feature": "rate_ani",
+   "pipeline": 2.056555269922879,
+   "here": 2.056555269922879,
+   "rel": 0.0
+  },
+  {
+   "book": "Lamentations",
+   "feature": "rate_anochi",
+   "pipeline": 0.0,
+   "here": 0.0,
+   "rel": 0.0
+  },
+  {
+   "book": "Lamentations",
+   "feature": "rate_asher",
+   "pipeline": 4.627249357326479,
+   "here": 4.627249357326479,
+   "rel": 0.0
+  },
+  {
+   "book": "Lamentations",
+   "feature": "rate_ki",
+   "pipeline": 14.395886889460154,
+   "here": 14.395886889460154,
+   "rel": 0.0
+  },
+  {
+   "book": "Malachi",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 6.739679865206402,
+   "here": 6.739679865206402,
+   "rel": 0.0
+  },
+  {
+   "book": "Malachi",
+   "feature": "rate_qatal",
+   "pipeline": 99.41027801179445,
+   "here": 99.41027801179445,
+   "rel": 0.0
+  },
+  {
+   "book": "Malachi",
+   "feature": "rate_yiqtol",
+   "pipeline": 35.38331929233362,
+   "here": 35.38331929233362,
+   "rel": 0.0
+  },
+  {
+   "book": "Malachi",
+   "feature": "rate_ptca",
+   "pipeline": 45.49283909014322,
+   "here": 45.49283909014322,
+   "rel": 0.0
+  },
+  {
+   "book": "Malachi",
+   "feature": "rate_inf_con",
+   "pipeline": 12.636899747262007,
+   "here": 12.636899747262005,
+   "rel": 1.4056903789120649e-16
+  },
+  {
+   "book": "Malachi",
+   "feature": "rate_impv",
+   "pipeline": 5.054759898904802,
+   "here": 5.054759898904802,
+   "rel": 0.0
+  },
+  {
+   "book": "Malachi",
+   "feature": "rate_qal",
+   "pipeline": 144.06065711878685,
+   "here": 144.06065711878685,
+   "rel": 0.0
+  },
+  {
+   "book": "Malachi",
+   "feature": "rate_hiphil",
+   "pipeline": 19.376579612468408,
+   "here": 19.376579612468408,
+   "rel": 0.0
+  },
+  {
+   "book": "Malachi",
+   "feature": "rate_piel",
+   "pipeline": 26.95871946082561,
+   "here": 26.95871946082561,
+   "rel": 0.0
+  },
+  {
+   "book": "Malachi",
+   "feature": "rate_niphal",
+   "pipeline": 15.164279696714406,
+   "here": 15.164279696714406,
+   "rel": 0.0
+  },
+  {
+   "book": "Malachi",
+   "feature": "rate_hithpael",
+   "pipeline": 0.0,
+   "here": 0.0,
+   "rel": 0.0
+  },
+  {
+   "book": "Malachi",
+   "feature": "rate_ani",
+   "pipeline": 6.739679865206402,
+   "here": 6.739679865206402,
+   "rel": 0.0
+  },
+  {
+   "book": "Malachi",
+   "feature": "rate_anochi",
+   "pipeline": 0.8424599831508004,
+   "here": 0.8424599831508003,
+   "rel": 1.3178347302300609e-16
+  },
+  {
+   "book": "Malachi",
+   "feature": "rate_asher",
+   "pipeline": 10.951979780960404,
+   "here": 10.951979780960404,
+   "rel": 0.0
+  },
+  {
+   "book": "Malachi",
+   "feature": "rate_ki",
+   "pipeline": 17.69165964616681,
+   "here": 17.69165964616681,
+   "rel": 0.0
+  },
+  {
+   "book": "Micah",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 3.6939313984168867,
+   "here": 3.6939313984168867,
+   "rel": 0.0
+  },
+  {
+   "book": "Micah",
+   "feature": "rate_qatal",
+   "pipeline": 60.15831134564644,
+   "here": 60.15831134564644,
+   "rel": 0.0
+  },
+  {
+   "book": "Micah",
+   "feature": "rate_yiqtol",
+   "pipeline": 77.04485488126649,
+   "here": 77.04485488126649,
+   "rel": 0.0
+  },
+  {
+   "book": "Micah",
+   "feature": "rate_ptca",
+   "pipeline": 37.46701846965699,
+   "here": 37.46701846965699,
+   "rel": 0.0
+  },
+  {
+   "book": "Micah",
+   "feature": "rate_inf_con",
+   "pipeline": 7.915567282321899,
+   "here": 7.915567282321899,
+   "rel": 0.0
+  },
+  {
+   "book": "Micah",
+   "feature": "rate_impv",
+   "pipeline": 13.720316622691293,
+   "here": 13.720316622691293,
+   "rel": 0.0
+  },
+  {
+   "book": "Micah",
+   "feature": "rate_qal",
+   "pipeline": 142.4802110817942,
+   "here": 142.4802110817942,
+   "rel": 0.0
+  },
+  {
+   "book": "Micah",
+   "feature": "rate_hiphil",
+   "pipeline": 31.13456464379947,
+   "here": 31.13456464379947,
+   "rel": 0.0
+  },
+  {
+   "book": "Micah",
+   "feature": "rate_piel",
+   "pipeline": 16.886543535620053,
+   "here": 16.886543535620053,
+   "rel": 0.0
+  },
+  {
+   "book": "Micah",
+   "feature": "rate_niphal",
+   "pipeline": 10.026385224274406,
+   "here": 10.026385224274406,
+   "rel": 0.0
+  },
+  {
+   "book": "Micah",
+   "feature": "rate_hithpael",
+   "pipeline": 2.638522427440633,
+   "here": 2.638522427440633,
+   "rel": 0.0
+  },
+  {
+   "book": "Micah",
+   "feature": "rate_ani",
+   "pipeline": 1.0554089709762533,
+   "here": 1.0554089709762533,
+   "rel": 0.0
+  },
+  {
+   "book": "Micah",
+   "feature": "rate_anochi",
+   "pipeline": 0.5277044854881265,
+   "here": 0.5277044854881267,
+   "rel": 2.1038726316646717e-16
+  },
+  {
+   "book": "Micah",
+   "feature": "rate_asher",
+   "pipeline": 8.443271767810025,
+   "here": 8.443271767810026,
+   "rel": 2.1038726316646717e-16
+  },
+  {
+   "book": "Micah",
+   "feature": "rate_ki",
+   "pipeline": 17.41424802110818,
+   "here": 17.41424802110818,
+   "rel": 0.0
+  },
+  {
+   "book": "Nahum",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 5.361930294906166,
+   "here": 5.361930294906166,
+   "rel": 0.0
+  },
+  {
+   "book": "Nahum",
+   "feature": "rate_qatal",
+   "pipeline": 76.40750670241286,
+   "here": 76.40750670241287,
+   "rel": 1.8598767750071393e-16
+  },
+  {
+   "book": "Nahum",
+   "feature": "rate_yiqtol",
+   "pipeline": 48.257372654155496,
+   "here": 48.257372654155496,
+   "rel": 0.0
+  },
+  {
+   "book": "Nahum",
+   "feature": "rate_ptca",
+   "pipeline": 60.32171581769437,
+   "here": 60.32171581769437,
+   "rel": 0.0
+  },
+  {
+   "book": "Nahum",
+   "feature": "rate_inf_con",
+   "pipeline": 2.680965147453083,
+   "here": 2.680965147453083,
+   "rel": 0.0
+  },
+  {
+   "book": "Nahum",
+   "feature": "rate_impv",
+   "pipeline": 17.426273458445042,
+   "here": 17.42627345844504,
+   "rel": 2.0387110802962876e-16
+  },
+  {
+   "book": "Nahum",
+   "feature": "rate_qal",
+   "pipeline": 113.94101876675605,
+   "here": 113.94101876675603,
+   "rel": 1.2472114844165522e-16
+  },
+  {
+   "book": "Nahum",
+   "feature": "rate_hiphil",
+   "pipeline": 21.447721179624665,
+   "here": 21.447721179624665,
+   "rel": 0.0
+  },
+  {
+   "book": "Nahum",
+   "feature": "rate_piel",
+   "pipeline": 41.55495978552279,
+   "here": 41.55495978552279,
+   "rel": 0.0
+  },
+  {
+   "book": "Nahum",
+   "feature": "rate_niphal",
+   "pipeline": 22.788203753351205,
+   "here": 22.788203753351205,
+   "rel": 0.0
+  },
+  {
+   "book": "Nahum",
+   "feature": "rate_hithpael",
+   "pipeline": 6.702412868632708,
+   "here": 6.702412868632708,
+   "rel": 0.0
+  },
+  {
+   "book": "Nahum",
+   "feature": "rate_ani",
+   "pipeline": 0.0,
+   "here": 0.0,
+   "rel": 0.0
+  },
+  {
+   "book": "Nahum",
+   "feature": "rate_anochi",
+   "pipeline": 0.0,
+   "here": 0.0,
+   "rel": 0.0
+  },
+  {
+   "book": "Nahum",
+   "feature": "rate_asher",
+   "pipeline": 2.680965147453083,
+   "here": 2.680965147453083,
+   "rel": 0.0
+  },
+  {
+   "book": "Nahum",
+   "feature": "rate_ki",
+   "pipeline": 8.04289544235925,
+   "here": 8.04289544235925,
+   "rel": 0.0
+  },
+  {
+   "book": "Nehemiah",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 33.66488140780413,
+   "here": 33.66488140780413,
+   "rel": 0.0
+  },
+  {
+   "book": "Nehemiah",
+   "feature": "rate_qatal",
+   "pipeline": 32.517214996174445,
+   "here": 32.517214996174445,
+   "rel": 0.0
+  },
+  {
+   "book": "Nehemiah",
+   "feature": "rate_yiqtol",
+   "pipeline": 14.537107880642694,
+   "here": 14.537107880642694,
+   "rel": 0.0
+  },
+  {
+   "book": "Nehemiah",
+   "feature": "rate_ptca",
+   "pipeline": 23.20836521295588,
+   "here": 23.20836521295588,
+   "rel": 0.0
+  },
+  {
+   "book": "Nehemiah",
+   "feature": "rate_inf_con",
+   "pipeline": 12.496812037745473,
+   "here": 12.496812037745473,
+   "rel": 0.0
+  },
+  {
+   "book": "Nehemiah",
+   "feature": "rate_impv",
+   "pipeline": 3.8255547054322876,
+   "here": 3.8255547054322876,
+   "rel": 0.0
+  },
+  {
+   "book": "Nehemiah",
+   "feature": "rate_qal",
+   "pipeline": 80.20913032389697,
+   "here": 80.20913032389697,
+   "rel": 0.0
+  },
+  {
+   "book": "Nehemiah",
+   "feature": "rate_hiphil",
+   "pipeline": 24.100994644223412,
+   "here": 24.100994644223412,
+   "rel": 0.0
+  },
+  {
+   "book": "Nehemiah",
+   "feature": "rate_piel",
+   "pipeline": 10.2014792144861,
+   "here": 10.2014792144861,
+   "rel": 0.0
+  },
+  {
+   "book": "Nehemiah",
+   "feature": "rate_niphal",
+   "pipeline": 7.906146391226728,
+   "here": 7.906146391226728,
+   "rel": 0.0
+  },
+  {
+   "book": "Nehemiah",
+   "feature": "rate_hithpael",
+   "pipeline": 1.7852588625350678,
+   "here": 1.7852588625350676,
+   "rel": 1.2437669941586397e-16
+  },
+  {
+   "book": "Nehemiah",
+   "feature": "rate_ani",
+   "pipeline": 1.9127773527161438,
+   "here": 1.9127773527161438,
+   "rel": 0.0
+  },
+  {
+   "book": "Nehemiah",
+   "feature": "rate_anochi",
+   "pipeline": 0.12751849018107625,
+   "here": 0.12751849018107625,
+   "rel": 0.0
+  },
+  {
+   "book": "Nehemiah",
+   "feature": "rate_asher",
+   "pipeline": 12.24177505738332,
+   "here": 12.24177505738332,
+   "rel": 0.0
+  },
+  {
+   "book": "Nehemiah",
+   "feature": "rate_ki",
+   "pipeline": 5.228258097424127,
+   "here": 5.228258097424127,
+   "rel": 0.0
+  },
+  {
+   "book": "Obadiah",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 0.0,
+   "here": 0.0,
+   "rel": 0.0
+  },
+  {
+   "book": "Obadiah",
+   "feature": "rate_qatal",
+   "pipeline": 86.73469387755102,
+   "here": 86.73469387755102,
+   "rel": 0.0
+  },
+  {
+   "book": "Obadiah",
+   "feature": "rate_yiqtol",
+   "pipeline": 58.67346938775511,
+   "here": 58.673469387755105,
+   "rel": 1.2110119670346054e-16
+  },
+  {
+   "book": "Obadiah",
+   "feature": "rate_ptca",
+   "pipeline": 12.755102040816327,
+   "here": 12.755102040816327,
+   "rel": 0.0
+  },
+  {
+   "book": "Obadiah",
+   "feature": "rate_inf_con",
+   "pipeline": 15.306122448979592,
+   "here": 15.306122448979592,
+   "rel": 0.0
+  },
+  {
+   "book": "Obadiah",
+   "feature": "rate_impv",
+   "pipeline": 2.5510204081632653,
+   "here": 2.5510204081632653,
+   "rel": 0.0
+  },
+  {
+   "book": "Obadiah",
+   "feature": "rate_qal",
+   "pipeline": 127.55102040816328,
+   "here": 127.55102040816327,
+   "rel": 1.114131009671837e-16
+  },
+  {
+   "book": "Obadiah",
+   "feature": "rate_hiphil",
+   "pipeline": 28.06122448979592,
+   "here": 28.06122448979592,
+   "rel": 0.0
+  },
+  {
+   "book": "Obadiah",
+   "feature": "rate_piel",
+   "pipeline": 7.653061224489796,
+   "here": 7.653061224489796,
+   "rel": 0.0
+  },
+  {
+   "book": "Obadiah",
+   "feature": "rate_niphal",
+   "pipeline": 15.306122448979592,
+   "here": 15.306122448979592,
+   "rel": 0.0
+  },
+  {
+   "book": "Obadiah",
+   "feature": "rate_hithpael",
+   "pipeline": 0.0,
+   "here": 0.0,
+   "rel": 0.0
+  },
+  {
+   "book": "Obadiah",
+   "feature": "rate_ani",
+   "pipeline": 0.0,
+   "here": 0.0,
+   "rel": 0.0
+  },
+  {
+   "book": "Obadiah",
+   "feature": "rate_anochi",
+   "pipeline": 0.0,
+   "here": 0.0,
+   "rel": 0.0
+  },
+  {
+   "book": "Obadiah",
+   "feature": "rate_asher",
+   "pipeline": 10.20408163265306,
+   "here": 10.204081632653061,
+   "rel": 1.7408297026122455e-16
+  },
+  {
+   "book": "Obadiah",
+   "feature": "rate_ki",
+   "pipeline": 7.653061224489796,
+   "here": 7.653061224489796,
+   "rel": 0.0
+  },
+  {
+   "book": "Zephaniah",
+   "feature": "rate_wayyiqtol",
+   "pipeline": 1.9286403085824493,
+   "here": 1.9286403085824493,
+   "rel": 0.0
+  },
+  {
+   "book": "Zephaniah",
+   "feature": "rate_qatal",
+   "pipeline": 61.71648987463838,
+   "here": 61.71648987463838,
+   "rel": 0.0
+  },
+  {
+   "book": "Zephaniah",
+   "feature": "rate_yiqtol",
+   "pipeline": 52.073288331726125,
+   "here": 52.07328833172613,
+   "rel": 1.3645052166356e-16
+  },
+  {
+   "book": "Zephaniah",
+   "feature": "rate_ptca",
+   "pipeline": 39.53712632594022,
+   "here": 39.537126325940214,
+   "rel": 1.7971532121542045e-16
+  },
+  {
+   "book": "Zephaniah",
+   "feature": "rate_inf_con",
+   "pipeline": 10.60752169720347,
+   "here": 10.607521697203472,
+   "rel": 1.674620038598236e-16
+  },
+  {
+   "book": "Zephaniah",
+   "feature": "rate_impv",
+   "pipeline": 11.571841851494696,
+   "here": 11.571841851494696,
+   "rel": 0.0
+  },
+  {
+   "book": "Zephaniah",
+   "feature": "rate_qal",
+   "pipeline": 109.93249758919961,
+   "here": 109.93249758919961,
+   "rel": 0.0
+  },
+  {
+   "book": "Zephaniah",
+   "feature": "rate_hiphil",
+   "pipeline": 27.000964320154285,
+   "here": 27.000964320154292,
+   "rel": 2.631545774940085e-16
+  },
+  {
+   "book": "Zephaniah",
+   "feature": "rate_piel",
+   "pipeline": 20.25072324011572,
+   "here": 20.25072324011572,
+   "rel": 0.0
+  },
+  {
+   "book": "Zephaniah",
+   "feature": "rate_niphal",
+   "pipeline": 20.25072324011571,
+   "here": 20.25072324011572,
+   "rel": 3.5087276999201137e-16
+  },
+  {
+   "book": "Zephaniah",
+   "feature": "rate_hithpael",
+   "pipeline": 0.9643201542912244,
+   "here": 0.9643201542912246,
+   "rel": 2.302602553072575e-16
+  },
+  {
+   "book": "Zephaniah",
+   "feature": "rate_ani",
+   "pipeline": 1.9286403085824493,
+   "here": 1.9286403085824493,
+   "rel": 0.0
+  },
+  {
+   "book": "Zephaniah",
+   "feature": "rate_anochi",
+   "pipeline": 0.0,
+   "here": 0.0,
+   "rel": 0.0
+  },
+  {
+   "book": "Zephaniah",
+   "feature": "rate_asher",
+   "pipeline": 5.785920925747348,
+   "here": 5.785920925747348,
+   "rel": 0.0
+  },
+  {
+   "book": "Zephaniah",
+   "feature": "rate_ki",
+   "pipeline": 16.39344262295082,
+   "here": 16.39344262295082,
+   "rel": 0.0
+  }
+ ]
+}

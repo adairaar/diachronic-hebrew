@@ -1,0 +1,101 @@
+[
+ {
+  "text": "lysias_orations",
+  "truth": -390.0,
+  "est": -20.70324804330952,
+  "sd": 32.411201655660236,
+  "err": 369.29675195669046,
+  "genre": "prose_oratory",
+  "register": "ancient_Attic",
+  "atticizing": false,
+  "fold": 3
+ },
+ {
+  "text": "aeneas_tacticus",
+  "truth": -350.0,
+  "est": -416.87346215484166,
+  "sd": 12.530804369301682,
+  "err": -66.87346215484166,
+  "genre": "prose_science",
+  "register": "ancient_Attic",
+  "atticizing": false,
+  "fold": 3
+ },
+ {
+  "text": "lxx_genesis",
+  "truth": -270.0,
+  "est": 107.68608705081604,
+  "sd": 10.297712495856027,
+  "err": 377.686087050816,
+  "genre": "prose_narrative",
+  "register": "LXX",
+  "atticizing": false,
+  "fold": 3
+ },
+ {
+  "text": "lxx_1maccabees",
+  "truth": -100.0,
+  "est": -341.9685666193477,
+  "sd": 11.69563002459605,
+  "err": -241.9685666193477,
+  "genre": "prose_history",
+  "register": "LXX",
+  "atticizing": false,
+  "fold": 3
+ },
+ {
+  "text": "vita_aesopi",
+  "truth": 50.0,
+  "est": 350.9611919772451,
+  "sd": 17.389337854413533,
+  "err": 300.9611919772451,
+  "genre": "prose_narrative",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 3
+ },
+ {
+  "text": "chariton_callirhoe",
+  "truth": 100.0,
+  "est": 98.75605473520814,
+  "sd": 13.289631736474576,
+  "err": -1.2439452647918614,
+  "genre": "prose_narrative",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 3
+ },
+ {
+  "text": "arrian_anabasis",
+  "truth": 145.0,
+  "est": -62.71414358170398,
+  "sd": 5.50642743409548,
+  "err": -207.71414358170398,
+  "genre": "prose_history",
+  "register": "Atticizing",
+  "atticizing": true,
+  "fold": 3
+ },
+ {
+  "text": "galen_natural_faculties",
+  "truth": 180.0,
+  "est": 268.61242370596506,
+  "sd": 3.4294171441750434,
+  "err": 88.61242370596506,
+  "genre": "prose_science",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 3
+ },
+ {
+  "text": "porphyry_life_plotinus",
+  "truth": 290.0,
+  "est": -40.215604810461215,
+  "sd": 12.530804369301682,
+  "err": -330.21560481046123,
+  "genre": "prose_history",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 3
+ }
+]

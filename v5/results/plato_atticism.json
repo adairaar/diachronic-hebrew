@@ -1,0 +1,124 @@
+{
+ "cosine": -0.08990052963958653,
+ "rows": [
+  {
+   "text": "herodotus_histories",
+   "date": -440.0,
+   "score": 1.5047105241568586,
+   "error": 325.8659002504851,
+   "rank": 1
+  },
+  {
+   "text": "plato_laws",
+   "date": -350.0,
+   "score": 1.1291398571153248,
+   "error": 509.71750504384806,
+   "rank": 2
+  },
+  {
+   "text": "thucydides_history",
+   "date": -410.0,
+   "score": 0.8304417594785601,
+   "error": 1.0608787888748452,
+   "rank": 3
+  },
+  {
+   "text": "plato_republic",
+   "date": -375.0,
+   "score": 0.800156430674866,
+   "error": 438.6367858042263,
+   "rank": 4
+  },
+  {
+   "text": "isocrates_panegyricus",
+   "date": -375.0,
+   "score": 0.7375100068122923,
+   "error": 206.49933937579308,
+   "rank": 5
+  },
+  {
+   "text": "demosthenes_philippics",
+   "date": -350.0,
+   "score": 0.7306460445146811,
+   "error": 302.8569902761651,
+   "rank": 6
+  },
+  {
+   "text": "theophrastus_characters",
+   "date": -315.0,
+   "score": 0.6417198261555436,
+   "error": 161.10266094072952,
+   "rank": 7
+  },
+  {
+   "text": "aristotle_nicomachean",
+   "date": -335.0,
+   "score": 0.1415078765260051,
+   "error": 135.89396662523447,
+   "rank": 8
+  },
+  {
+   "text": "andocides_orations",
+   "date": -400.0,
+   "score": 0.05836834409515873,
+   "error": 109.32543400594153,
+   "rank": 9
+  },
+  {
+   "text": "aristotle_politics",
+   "date": -335.0,
+   "score": -0.0822176844313047,
+   "error": 193.0947497493818,
+   "rank": 10
+  },
+  {
+   "text": "aeschines_orations",
+   "date": -345.0,
+   "score": -0.16989875280300815,
+   "error": 307.9137259219928,
+   "rank": 11
+  },
+  {
+   "text": "aeneas_tacticus",
+   "date": -350.0,
+   "score": -0.698156672155612,
+   "error": -66.87346215484166,
+   "rank": 12
+  },
+  {
+   "text": "lysias_orations",
+   "date": -390.0,
+   "score": -1.0209532764479206,
+   "error": 369.29675195669046,
+   "rank": 13
+  },
+  {
+   "text": "hyperides_orations",
+   "date": -340.0,
+   "score": -1.0382014602905938,
+   "error": 365.804025571309,
+   "rank": 14
+  },
+  {
+   "text": "theophrastus_historia_plantarum",
+   "date": -310.0,
+   "score": -1.0655836442685718,
+   "error": 227.35042375560545,
+   "rank": 15
+  },
+  {
+   "text": "xenophon_anabasis",
+   "date": -370.0,
+   "score": -1.1643432039043562,
+   "error": -31.03950497334307,
+   "rank": 16
+  },
+  {
+   "text": "xenophon_hellenica",
+   "date": -355.0,
+   "score": -1.3348459752279234,
+   "error": -124.22918826861303,
+   "rank": 17
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+[
+ {
+  "target": "Koine",
+  "donor": "ancient_Attic",
+  "n_target": 25,
+  "n_donor": 17,
+  "span_target": 475.0,
+  "span_extended": 755.0,
+  "baseline": 90.7712,
+  "conditions": {
+   "target_only": {
+    "mae": 88.7516059105076,
+    "pearson": 0.4802756622182095,
+    "spearman": 0.4290937794007195
+   },
+   "extended": {
+    "mae": 169.3767888439835,
+    "pearson": -0.021926138439484016,
+    "spearman": -0.1277660401444295
+   },
+   "extended_centred": {
+    "mae": 80.95952163865098,
+    "pearson": 0.5376997725199429,
+    "spearman": 0.43217247916323587
+   },
+   "donor_only": {
+    "mae": 95.25278138598338,
+    "pearson": -0.3044031852567608,
+    "spearman": -0.32942087458925196
+   }
+  },
+  "pooled_apparent": {
+   "n": 42,
+   "baseline": 238.42517006802726,
+   "mae": 161.03534797318065,
+   "pearson": 0.6717473872907201
+  }
+ },
+ {
+  "target": "ancient_Attic",
+  "donor": "Koine",
+  "n_target": 17,
+  "n_donor": 25,
+  "span_target": 130.0,
+  "span_extended": 755.0,
+  "baseline": 27.0242214532872,
+  "conditions": {
+   "target_only": {
+    "mae": 17.556424406517703,
+    "pearson": 0.7293161398230594,
+    "spearman": 0.7318623012449399
+   },
+   "extended": {
+    "mae": 148.7685231631763,
+    "pearson": 0.4631765310499573,
+    "spearman": 0.555969344811282
+   },
+   "extended_centred": {
+    "mae": 41.226722405670834,
+    "pearson": 0.22259476929827401,
+    "spearman": 0.23370392812863625
+   },
+   "donor_only": {
+    "mae": 47.31213988129278,
+    "pearson": -0.024699737400297742,
+    "spearman": 0.002460041348722487
+   }
+  },
+  "pooled_apparent": {
+   "n": 42,
+   "baseline": 238.42517006802726,
+   "mae": 161.03534797318065,
+   "pearson": 0.6717473872907201
+  }
+ },
+ {
+  "target": "Koine",
+  "donor": "Atticizing",
+  "n_target": 25,
+  "n_donor": 14,
+  "span_target": 475.0,
+  "span_extended": 520.0,
+  "baseline": 90.7712,
+  "conditions": {
+   "target_only": {
+    "mae": 88.7516059105076,
+    "pearson": 0.4802756622182095,
+    "spearman": 0.4290937794007195
+   },
+   "extended": {
+    "mae": 92.0022898666672,
+    "pearson": 0.4635527737544526,
+    "spearman": 0.32634217482673555
+   },
+   "extended_centred": {
+    "mae": 88.20420889360899,
+    "pearson": 0.5287453501098769,
+    "spearman": 0.4160093054100249
+   },
+   "donor_only": {
+    "mae": 106.33385028386648,
+    "pearson": 0.24060428722358412,
+    "spearman": 0.11275737880216216
+   }
+  },
+  "pooled_apparent": {
+   "n": 39,
+   "baseline": 87.83431952662723,
+   "mae": 83.68698150669879,
+   "pearson": 0.5042647461033167
+  }
+ },
+ {
+  "target": "Atticizing",
+  "donor": "Koine",
+  "n_target": 14,
+  "n_donor": 25,
+  "span_target": 380.0,
+  "span_extended": 520.0,
+  "baseline": 79.59183673469387,
+  "conditions": {
+   "target_only": {
+    "mae": 82.27264887621729,
+    "pearson": 0.3107011698843096,
+    "spearman": 0.44619318191854723
+   },
+   "extended": {
+    "mae": 68.83821657818372,
+    "pearson": 0.6321761706368784,
+    "spearman": 0.641541440668956
+   },
+   "extended_centred": {
+    "mae": 71.04577234364199,
+    "pearson": 0.5455253154912774,
+    "spearman": 0.5505269110238791
+   },
+   "donor_only": {
+    "mae": 71.68840226629878,
+    "pearson": 0.41973391976193275,
+    "spearman": 0.455072648225384
+   }
+  },
+  "pooled_apparent": {
+   "n": 39,
+   "baseline": 87.83431952662723,
+   "mae": 83.68698150669879,
+   "pearson": 0.5042647461033167
+  }
+ },
+ {
+  "target": "Atticizing",
+  "donor": "ancient_Attic",
+  "n_target": 14,
+  "n_donor": 17,
+  "span_target": 380.0,
+  "span_extended": 800.0,
+  "baseline": 79.59183673469387,
+  "conditions": {
+   "target_only": {
+    "mae": 82.27264887621729,
+    "pearson": 0.3107011698843096,
+    "spearman": 0.44619318191854723
+   },
+   "extended": {
+    "mae": 193.3654682660675,
+    "pearson": -0.32452021304388634,
+    "spearman": -0.42399451615145534
+   },
+   "extended_centred": {
+    "mae": 82.59569945371582,
+    "pearson": 0.3512904163291238,
+    "spearman": 0.49059051345273097
+   },
+   "donor_only": {
+    "mae": 94.30447458169998,
+    "pearson": -0.532392338415607,
+    "spearman": -0.5061295794896954
+   }
+  },
+  "pooled_apparent": {
+   "n": 31,
+   "baseline": 244.84911550468257,
+   "mae": 194.19989281841978,
+   "pearson": 0.4436668762997817
+  }
+ },
+ {
+  "target": "ancient_Attic",
+  "donor": "Atticizing",
+  "n_target": 17,
+  "n_donor": 14,
+  "span_target": 130.0,
+  "span_extended": 800.0,
+  "baseline": 27.0242214532872,
+  "conditions": {
+   "target_only": {
+    "mae": 17.556424406517703,
+    "pearson": 0.7293161398230594,
+    "spearman": 0.7318623012449399
+   },
+   "extended": {
+    "mae": 194.8870659791805,
+    "pearson": -0.010084343025812506,
+    "spearman": 0.028290475510308603
+   },
+   "extended_centred": {
+    "mae": 39.914596957918455,
+    "pearson": 0.12384156608218679,
+    "spearman": 0.13776231552845927
+   },
+   "donor_only": {
+    "mae": 52.258479620558454,
+    "pearson": -0.04903736322321539,
+    "spearman": 0.039360661579559794
+   }
+  },
+  "pooled_apparent": {
+   "n": 31,
+   "baseline": 244.84911550468257,
+   "mae": 194.19989281841978,
+   "pearson": 0.4436668762997817
+  }
+ }
+]

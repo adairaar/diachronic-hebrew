@@ -1,0 +1,101 @@
+[
+ {
+  "text": "herodotus_histories",
+  "truth": -440.0,
+  "est": -114.13409974951495,
+  "sd": 4.245101285785425,
+  "err": 325.8659002504851,
+  "genre": "prose_history",
+  "register": "ancient_Attic",
+  "atticizing": false,
+  "fold": 0
+ },
+ {
+  "text": "xenophon_hellenica",
+  "truth": -355.0,
+  "est": -479.22918826861303,
+  "sd": 7.060622710096073,
+  "err": -124.22918826861303,
+  "genre": "prose_history",
+  "register": "ancient_Attic",
+  "atticizing": false,
+  "fold": 0
+ },
+ {
+  "text": "aristotle_politics",
+  "truth": -335.0,
+  "est": -141.9052502506182,
+  "sd": 6.47365532181925,
+  "err": 193.0947497493818,
+  "genre": "prose_philosophy",
+  "register": "ancient_Attic",
+  "atticizing": false,
+  "fold": 0
+ },
+ {
+  "text": "apollodorus_library",
+  "truth": -150.0,
+  "est": 349.0095373969808,
+  "sd": 11.208042624237248,
+  "err": 499.0095373969808,
+  "genre": "prose_history",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 0
+ },
+ {
+  "text": "strabo_geography",
+  "truth": -20.0,
+  "est": -174.9375803647649,
+  "sd": 4.645853397223714,
+  "err": -154.9375803647649,
+  "genre": "prose_science",
+  "register": "Atticizing",
+  "atticizing": true,
+  "fold": 0
+ },
+ {
+  "text": "josephus_antiquities",
+  "truth": 93.0,
+  "est": 433.1839171704972,
+  "sd": 4.744214834066367,
+  "err": 340.1839171704972,
+  "genre": "prose_history",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 0
+ },
+ {
+  "text": "epictetus_discourses",
+  "truth": 108.0,
+  "est": 78.79134015465253,
+  "sd": 6.7747807989470274,
+  "err": -29.20865984534747,
+  "genre": "prose_philosophy",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 0
+ },
+ {
+  "text": "lucian_true_history",
+  "truth": 165.0,
+  "est": -100.21344053424143,
+  "sd": 33.82335041121575,
+  "err": -265.21344053424144,
+  "genre": "prose_narrative",
+  "register": "Atticizing",
+  "atticizing": true,
+  "fold": 0
+ },
+ {
+  "text": "cassius_dio_roman",
+  "truth": 220.0,
+  "est": 341.86220011939787,
+  "sd": 4.698737551583061,
+  "err": 121.86220011939787,
+  "genre": "prose_history",
+  "register": "Atticizing",
+  "atticizing": true,
+  "fold": 0
+ }
+]

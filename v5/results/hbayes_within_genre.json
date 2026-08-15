@@ -1,0 +1,95 @@
+{
+ "within": {
+  "genre": {
+   "prose_history": {
+    "n": 24,
+    "mae": 250.61702455130865,
+    "baseline": 195.18402777777774,
+    "pearson": 0.2772626915130454,
+    "spearman": 0.2828547633484662
+   },
+   "prose_narrative": {
+    "n": 14,
+    "mae": 190.160708812057,
+    "baseline": 110.80612244897955,
+    "pearson": 0.2159640837248998,
+    "spearman": 0.2936010954931436
+   },
+   "prose_oratory": {
+    "n": 8,
+    "mae": 373.3887455092893,
+    "baseline": 223.75,
+    "pearson": 0.6675728843259173,
+    "spearman": 0.4761904761904762
+   },
+   "prose_philosophy": {
+    "n": 13,
+    "mae": 335.2220619907709,
+    "baseline": 231.59763313609471,
+    "pearson": -0.1304941648859476,
+    "spearman": -0.3191199717708231
+   },
+   "prose_science": {
+    "n": 4,
+    "mae": 88.39464585710773,
+    "baseline": 205.0,
+    "pearson": 0.9524456922152217,
+    "spearman": 1.0
+   }
+  },
+  "register": {
+   "Atticizing": {
+    "n": 14,
+    "mae": 248.47607545467994,
+    "baseline": 79.59183673469387,
+    "pearson": 0.54331029927416,
+    "spearman": 0.49281038002944016
+   },
+   "Koine": {
+    "n": 25,
+    "mae": 227.02117670937795,
+    "baseline": 90.7712,
+    "pearson": -0.16524253967382613,
+    "spearman": -0.10467579192555669
+   },
+   "LXX": {
+    "n": 7,
+    "mae": 179.73195355222066,
+    "baseline": 96.93877551020407,
+    "pearson": 0.2747880240799276,
+    "spearman": -0.03571428571428572
+   },
+   "ancient_Attic": {
+    "n": 17,
+    "mae": 350.78327747161535,
+    "baseline": 27.0242214532872,
+    "pearson": 0.04294694882491635,
+    "spearman": 0.03444057888211482
+   }
+  }
+ },
+ "displacement": {
+  "median_atticizing": -64.99398819272952,
+  "median_other": -10.62492777986432,
+  "n_atticizing": 14,
+  "n_earlier": 8,
+  "reference_slope": 0.13979973671486223,
+  "reference_intercept": 20.324376836594293,
+  "per_text": {
+   "dionysius_roman_antiquities": -281.4564090406676,
+   "dionysius_thucydides": 193.5156966161132,
+   "strabo_geography": -60.42134568454536,
+   "plutarch_lives": -509.16188691113445,
+   "plutarch_moralia": 31.753459955701757,
+   "dio_chrysostom_orations": -116.21385501745259,
+   "arrian_anabasis": -148.16948413077304,
+   "pausanias_description": -279.45975641744,
+   "lucian_true_history": -69.56663070091369,
+   "aelius_aristides_sacred": 410.3434195726284,
+   "maximus_tyrius_orations": -228.92394486874156,
+   "philostratus_lives_sophists": 122.00041952991032,
+   "cassius_dio_roman": 511.1099433999561,
+   "libanius_orations": 601.9427191962761
+  }
+ }
+}

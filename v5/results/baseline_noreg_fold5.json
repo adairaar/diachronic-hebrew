@@ -1,0 +1,101 @@
+[
+ {
+  "text": "plato_republic",
+  "truth": -375.0,
+  "est": 63.63678580422631,
+  "sd": 6.29757093879473,
+  "err": 438.6367858042263,
+  "genre": "prose_philosophy",
+  "register": "ancient_Attic",
+  "atticizing": false,
+  "fold": 5
+ },
+ {
+  "text": "hyperides_orations",
+  "truth": -340.0,
+  "est": 25.804025571309023,
+  "sd": 45.38523793194098,
+  "err": 365.804025571309,
+  "genre": "prose_oratory",
+  "register": "ancient_Attic",
+  "atticizing": false,
+  "fold": 5
+ },
+ {
+  "text": "lxx_1kingdoms",
+  "truth": -240.0,
+  "est": -76.0172666991799,
+  "sd": 13.22600756558305,
+  "err": 163.9827333008201,
+  "genre": "prose_history",
+  "register": "LXX",
+  "atticizing": false,
+  "fold": 5
+ },
+ {
+  "text": "dionysius_thucydides",
+  "truth": -20.0,
+  "est": 255.8046204756746,
+  "sd": 32.25737043760743,
+  "err": 275.8046204756746,
+  "genre": "prose_philosophy",
+  "register": "Atticizing",
+  "atticizing": true,
+  "fold": 5
+ },
+ {
+  "text": "josephus_jewish_war",
+  "truth": 80.0,
+  "est": -1.7242377046993043,
+  "sd": 4.266445793047532,
+  "err": -81.7242377046993,
+  "genre": "prose_history",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 5
+ },
+ {
+  "text": "dio_chrysostom_orations",
+  "truth": 100.0,
+  "est": -131.53140099114734,
+  "sd": 3.694933818349591,
+  "err": -231.53140099114734,
+  "genre": "prose_oratory",
+  "register": "Atticizing",
+  "atticizing": true,
+  "fold": 5
+ },
+ {
+  "text": "appian_roman_history",
+  "truth": 155.0,
+  "est": 97.96792313373244,
+  "sd": 4.4746457097362695,
+  "err": -57.03207686626756,
+  "genre": "prose_history",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 5
+ },
+ {
+  "text": "philostratus_lives_sophists",
+  "truth": 220.0,
+  "est": 137.7772049721037,
+  "sd": 10.001640723137683,
+  "err": -82.2227950278963,
+  "genre": "prose_history",
+  "register": "Atticizing",
+  "atticizing": true,
+  "fold": 5
+ },
+ {
+  "text": "eusebius_church_history",
+  "truth": 315.0,
+  "est": 256.0896664321994,
+  "sd": 9.771907537633606,
+  "err": -58.91033356780059,
+  "genre": "prose_history",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 5
+ }
+]

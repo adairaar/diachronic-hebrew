@@ -50,3 +50,6 @@ methods_paper/*.blg
 # archived gitignored material (not for distribution)
 archive/_gitignored_cache/
 archive/_latex_artifacts/
+
+# transfer archive, not part of the repo
+_v5_transfer.tar.gz

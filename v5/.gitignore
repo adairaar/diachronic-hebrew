@@ -1,0 +1,44 @@
+# ---------------------------------------------------------------------------
+# What is deliberately NOT in this repository.
+#
+# Two categories, for two different reasons.  Licensing comes first, because
+# getting it wrong is not recoverable by a later commit.
+# ---------------------------------------------------------------------------
+
+# Licensing: the ETCBC/BHSA Hebrew corpus is CC BY-NC 4.0, and a feature table
+# derived from its annotation layer inherits the non-commercial clause.  This
+# repository is public and MIT-licensed, so that table cannot live here.  It is
+# regenerated exactly by hebrew_reextract.py from a copy of BHSA obtained
+# directly from the ETCBC.  These patterns are belt and braces: the file is
+# generated outside the repository tree in the first place.
+chunk_features*.csv
+*hebrew_features*.csv
+*bhsa*.csv
+
+# Size: the Greek passage table is 62 MB, over GitHub's 50 MB advisory limit and
+# useless in a diff.  It is CC BY-SA 4.0 and freely redistributable, so it lives
+# in the Zenodo deposit rather than being withheld for any licensing reason.
+data/greek_chunks_500.csv
+
+# The manuscript and its supporting-information documents are kept out of this
+# repository by request; the scripts that BUILD the SI tables are kept in.
+paper/
+submission/
+supplement/*.tex
+supplement/si_files/
+RELATED_WORK.md
+PAPER_DRAFT_*.md
+draft_variance_paragraph.md
+
+# Build and run detritus
+__pycache__/
+*.pyc
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.out
+*.synctex.gz
+.DS_Store
+supplement/*.pdf
+supplement/*.png

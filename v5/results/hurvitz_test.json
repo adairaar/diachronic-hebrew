@@ -1,0 +1,159 @@
+{
+ "circular_acc": 0.5333333333333333,
+ "n_passages": 281,
+ "empty": [
+  "frac_zaqaq"
+ ],
+ "rare": {
+  "frac_ysf_qal": 4,
+  "frac_halak_piel": 7,
+  "frac_yld_nif": 11,
+  "rate_terem": 13,
+  "frac_she": 15,
+  "frac_anachnu": 29
+ },
+ "usable": [
+  "frac_ani",
+  "rate_anochi",
+  "rate_ani",
+  "rate_asher",
+  "rate_wayyiqtol",
+  "rate_inf_abs",
+  "frac_baqash",
+  "frac_qahal",
+  "rate_const",
+  "rate_prs",
+  "frac_niphal",
+  "rate_ut_nouns",
+  "frac_nmcl",
+  "frac_cpen",
+  "frac_wqtl_wayq",
+  "rate_cpen_1k"
+ ],
+ "mean_rho_criteria_all": 0.19106990622335898,
+ "mean_rho_criteria_usable": 0.19347426470588236,
+ "mean_rho_other": 0.18294817927170873,
+ "perm_p_all": 0.4079,
+ "perm_p_usable": 0.39325,
+ "agree": 11,
+ "n_signed": 17,
+ "agree_usable": 7,
+ "n_signed_usable": 12,
+ "per_criterion": {
+  "rate_ani": {
+   "direction": 1,
+   "rho_all": 0.3484615384615385,
+   "rho_in_genre": 0.46323529411764713
+  },
+  "rate_asher": {
+   "direction": -1,
+   "rho_all": 0.6107692307692307,
+   "rho_in_genre": 0.4460784313725491
+  },
+  "rate_terem": {
+   "direction": 0,
+   "rho_all": -0.2976923076923077,
+   "rho_in_genre": 0.36764705882352944
+  },
+  "rate_ut_nouns": {
+   "direction": 1,
+   "rho_all": 0.31076923076923074,
+   "rho_in_genre": -0.36764705882352944
+  },
+  "frac_ysf_qal": {
+   "direction": 0,
+   "rho_all": -0.12230769230769231,
+   "rho_in_genre": 0.36274509803921573
+  },
+  "frac_she": {
+   "direction": 1,
+   "rho_all": 0.28076923076923077,
+   "rho_in_genre": 0.303921568627451
+  },
+  "frac_cpen": {
+   "direction": 0,
+   "rho_all": -0.2323076923076923,
+   "rho_in_genre": -0.24264705882352944
+  },
+  "rate_anochi": {
+   "direction": -1,
+   "rho_all": -0.30538461538461537,
+   "rho_in_genre": -0.2377450980392157
+  },
+  "frac_qahal": {
+   "direction": 1,
+   "rho_all": 0.31153846153846154,
+   "rho_in_genre": 0.22303921568627455
+  },
+  "rate_cpen_1k": {
+   "direction": 0,
+   "rho_all": -0.19999999999999998,
+   "rho_in_genre": -0.2058823529411765
+  },
+  "rate_inf_abs": {
+   "direction": -1,
+   "rho_all": -0.19,
+   "rho_in_genre": -0.1936274509803922
+  },
+  "frac_ani": {
+   "direction": 1,
+   "rho_all": 0.17076923076923078,
+   "rho_in_genre": 0.1593137254901961
+  },
+  "frac_zaqaq": {
+   "direction": 1,
+   "rho_all": 0.2684615384615385,
+   "rho_in_genre": -0.12500000000000003
+  },
+  "rate_const": {
+   "direction": -1,
+   "rho_all": 0.04923076923076923,
+   "rho_in_genre": -0.12009803921568628
+  },
+  "frac_yld_nif": {
+   "direction": 1,
+   "rho_all": -0.008461538461538461,
+   "rho_in_genre": 0.11274509803921569
+  },
+  "frac_wqtl_wayq": {
+   "direction": 1,
+   "rho_all": -0.3515384615384615,
+   "rho_in_genre": -0.11274509803921569
+  },
+  "rate_prs": {
+   "direction": -1,
+   "rho_all": -0.45230769230769236,
+   "rho_in_genre": -0.09803921568627452
+  },
+  "frac_nmcl": {
+   "direction": 0,
+   "rho_all": 0.24384615384615385,
+   "rho_in_genre": -0.08578431372549021
+  },
+  "frac_baqash": {
+   "direction": 1,
+   "rho_all": 0.016153846153846154,
+   "rho_in_genre": -0.07598039215686275
+  },
+  "frac_niphal": {
+   "direction": 0,
+   "rho_all": 0.1623076923076923,
+   "rho_in_genre": 0.056372549019607844
+  },
+  "frac_anachnu": {
+   "direction": 1,
+   "rho_all": -0.057692307692307696,
+   "rho_in_genre": 0.02450980392156863
+  },
+  "rate_wayyiqtol": {
+   "direction": -1,
+   "rho_all": 0.3707692307692308,
+   "rho_in_genre": 0.007352941176470588
+  },
+  "frac_halak_piel": {
+   "direction": 1,
+   "rho_all": -0.06538461538461539,
+   "rho_in_genre": 0.002450980392156863
+  }
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "refs": [
+  "D_source",
+  "P_source",
+  "JE_source",
+  "Jer_oracle",
+  "Ezekiel",
+  "Isaiah_1",
+  "Chronicles",
+  "Nehemiah",
+  "Esther",
+  "Ezra"
+ ],
+ "results": {
+  "Jer_DTR": {
+   "n": 30,
+   "shares": {
+    "D_source": 0.3,
+    "Jer_oracle": 0.26666666666666666,
+    "JE_source": 0.23333333333333334,
+    "Ezekiel": 0.06666666666666667,
+    "Chronicles": 0.06666666666666667,
+    "Esther": 0.03333333333333333,
+    "P_source": 0.03333333333333333
+   },
+   "top": "D_source",
+   "top_share": 0.3,
+   "perm_p": 0.935,
+   "d_source": 0.3,
+   "d_frame": 0.0,
+   "chance": 0.1
+  },
+  "DtrH": {
+   "n": 194,
+   "shares": {
+    "JE_source": 0.6134020618556701,
+    "Chronicles": 0.25773195876288657,
+    "P_source": 0.06701030927835051,
+    "D_source": 0.041237113402061855,
+    "Isaiah_1": 0.015463917525773196,
+    "Nehemiah": 0.005154639175257732
+   },
+   "top": "JE_source",
+   "top_share": 0.6134020618556701,
+   "perm_p": 0.035,
+   "d_source": 0.041237113402061855,
+   "d_frame": 0.0,
+   "chance": 0.1
+  },
+  "Joshua": {
+   "n": 28,
+   "shares": {
+    "JE_source": 0.32142857142857145,
+    "P_source": 0.2857142857142857,
+    "Chronicles": 0.2857142857142857,
+    "D_source": 0.07142857142857142,
+    "Nehemiah": 0.03571428571428571
+   },
+   "top": "JE_source",
+   "top_share": 0.32142857142857145,
+   "perm_p": 0.665,
+   "d_source": 0.07142857142857142,
+   "d_frame": 0.0,
+   "chance": 0.1
+  },
+  "Judges": {
+   "n": 28,
+   "shares": {
+    "JE_source": 0.8571428571428571,
+    "D_source": 0.07142857142857142,
+    "Isaiah_1": 0.03571428571428571,
+    "Chronicles": 0.03571428571428571
+   },
+   "top": "JE_source",
+   "top_share": 0.8571428571428571,
+   "perm_p": 0.0,
+   "d_source": 0.07142857142857142,
+   "d_frame": 0.0,
+   "chance": 0.1
+  },
+  "Samuel": {
+   "n": 67,
+   "shares": {
+    "JE_source": 0.7910447761194029,
+    "Chronicles": 0.16417910447761194,
+    "Isaiah_1": 0.029850746268656716,
+    "D_source": 0.014925373134328358
+   },
+   "top": "JE_source",
+   "top_share": 0.7910447761194029,
+   "perm_p": 0.04,
+   "d_source": 0.014925373134328358,
+   "d_frame": 0.0,
+   "chance": 0.1
+  },
+  "Kings": {
+   "n": 70,
+   "shares": {
+    "JE_source": 0.5285714285714286,
+    "Chronicles": 0.3,
+    "P_source": 0.1,
+    "D_source": 0.07142857142857142
+   },
+   "top": "JE_source",
+   "top_share": 0.5285714285714286,
+   "perm_p": 0.05,
+   "d_source": 0.07142857142857142,
+   "d_frame": 0.0,
+   "chance": 0.1
+  }
+ },
+ "refs_form": [
+  "D_Frame",
+  "D_Code",
+  "JE_source",
+  "P_source",
+  "Chronicles",
+  "Esther",
+  "Ezra",
+  "Nehemiah",
+  "Jer_oracle",
+  "Ezekiel"
+ ],
+ "results_form": {
+  "Jer_DTR": {
+   "n": 30,
+   "shares": {
+    "D_Frame": 0.3,
+    "Jer_oracle": 0.26666666666666666,
+    "JE_source": 0.2,
+    "Chronicles": 0.1,
+    "Ezekiel": 0.06666666666666667,
+    "Esther": 0.03333333333333333,
+    "P_source": 0.03333333333333333
+   },
+   "top": "D_Frame",
+   "top_share": 0.3,
+   "perm_p": 0.94,
+   "d_source": 0.0,
+   "d_frame": 0.3,
+   "chance": 0.1
+  },
+  "DtrH": {
+   "n": 194,
+   "shares": {
+    "JE_source": 0.6185567010309279,
+    "Chronicles": 0.25257731958762886,
+    "D_Frame": 0.07216494845360824,
+    "P_source": 0.05154639175257732,
+    "Jer_oracle": 0.005154639175257732
+   },
+   "top": "JE_source",
+   "top_share": 0.6185567010309279,
+   "perm_p": 0.085,
+   "d_source": 0.0,
+   "d_frame": 0.07216494845360824,
+   "chance": 0.1
+  },
+  "Joshua": {
+   "n": 28,
+   "shares": {
+    "JE_source": 0.2857142857142857,
+    "Chronicles": 0.2857142857142857,
+    "D_Frame": 0.25,
+    "P_source": 0.17857142857142858
+   },
+   "top": "JE_source",
+   "top_share": 0.2857142857142857,
+   "perm_p": 0.915,
+   "d_source": 0.0,
+   "d_frame": 0.25,
+   "chance": 0.1
+  },
+  "Judges": {
+   "n": 28,
+   "shares": {
+    "JE_source": 0.8571428571428571,
+    "D_Frame": 0.07142857142857142,
+    "Jer_oracle": 0.03571428571428571,
+    "Chronicles": 0.03571428571428571
+   },
+   "top": "JE_source",
+   "top_share": 0.8571428571428571,
+   "perm_p": 0.01,
+   "d_source": 0.0,
+   "d_frame": 0.07142857142857142,
+   "chance": 0.1
+  },
+  "Samuel": {
+   "n": 67,
+   "shares": {
+    "JE_source": 0.8059701492537313,
+    "Chronicles": 0.16417910447761194,
+    "D_Frame": 0.014925373134328358,
+    "Jer_oracle": 0.014925373134328358
+   },
+   "top": "JE_source",
+   "top_share": 0.8059701492537313,
+   "perm_p": 0.055,
+   "d_source": 0.0,
+   "d_frame": 0.014925373134328358,
+   "chance": 0.1
+  },
+  "Kings": {
+   "n": 70,
+   "shares": {
+    "JE_source": 0.5285714285714286,
+    "Chronicles": 0.3,
+    "P_source": 0.1,
+    "D_Frame": 0.07142857142857142
+   },
+   "top": "JE_source",
+   "top_share": 0.5285714285714286,
+   "perm_p": 0.085,
+   "d_source": 0.0,
+   "d_frame": 0.07142857142857142,
+   "chance": 0.1
+  }
+ }
+}

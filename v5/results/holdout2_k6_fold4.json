@@ -1,0 +1,101 @@
+[
+ {
+  "text": "isocrates_panegyricus",
+  "truth": -375.0,
+  "est": 28.89613916492032,
+  "sd": 44.994860873798025,
+  "err": 403.8961391649203,
+  "genre": "prose_oratory",
+  "register": "ancient_Attic",
+  "atticizing": false,
+  "fold": 4
+ },
+ {
+  "text": "aeschines_orations",
+  "truth": -345.0,
+  "est": 69.84719770092697,
+  "sd": 24.225103920481033,
+  "err": 414.847197700927,
+  "genre": "prose_oratory",
+  "register": "ancient_Attic",
+  "atticizing": false,
+  "fold": 4
+ },
+ {
+  "text": "lxx_exodus",
+  "truth": -260.0,
+  "est": -62.404582523817105,
+  "sd": 10.561873029045001,
+  "err": 197.5954174761829,
+  "genre": "prose_narrative",
+  "register": "LXX",
+  "atticizing": false,
+  "fold": 4
+ },
+ {
+  "text": "diodorus_siculus",
+  "truth": -50.0,
+  "est": -277.093149756937,
+  "sd": 3.470636808494133,
+  "err": -227.093149756937,
+  "genre": "prose_history",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 4
+ },
+ {
+  "text": "mark_gospel",
+  "truth": 70.0,
+  "est": -127.04948177067742,
+  "sd": 17.154713791717967,
+  "err": -197.0494817706774,
+  "genre": "prose_narrative",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 4
+ },
+ {
+  "text": "testament_abraham",
+  "truth": 100.0,
+  "est": 226.72216794850306,
+  "sd": 22.66875709755258,
+  "err": 126.72216794850306,
+  "genre": "prose_narrative",
+  "register": "LXX",
+  "atticizing": false,
+  "fold": 4
+ },
+ {
+  "text": "achilles_tatius",
+  "truth": 150.0,
+  "est": 241.75600425563866,
+  "sd": 7.6807930970567115,
+  "err": 91.75600425563866,
+  "genre": "prose_narrative",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 4
+ },
+ {
+  "text": "clement_stromateis",
+  "truth": 200.0,
+  "est": 79.90128729904204,
+  "sd": 8.826253661637361,
+  "err": -120.09871270095796,
+  "genre": "prose_philosophy",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 4
+ },
+ {
+  "text": "iamblichus_pythagorean",
+  "truth": 305.0,
+  "est": 87.83421304062632,
+  "sd": 13.6919949604477,
+  "err": -217.1657869593737,
+  "genre": "prose_philosophy",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 4
+ }
+]

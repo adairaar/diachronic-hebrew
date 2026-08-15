@@ -1,0 +1,17 @@
+Cross-era vs same-era prophetic book pairs (>=4 chunks), excess centroid
+separation over the shuffled-label null:
+
+  cross-era  n=25  mean 5.22
+  same-era   n=20  mean 5.21
+  corr(separation, elapsed gap) over 45 pairs = -0.302
+
+  Amos vs Micah            35 yr apart   1.3
+  Micah vs Isaiah 1-39      5 yr apart   2.9
+  Hosea vs Micah           20 yr apart   3.2
+  Isaiah 1-39 vs Zech 9-14 370 yr apart  2.3
+  Amos vs Zech 9-14        410 yr apart  3.3
+  Hosea vs Zech 9-14       395 yr apart  4.0
+
+Pooled era centroids sit 10.22 (pre-exilic) and 8.79 (exilic) from the global
+centroid, against 10.3-19.9 for individual books, so pooling does centralize --
+but symmetrically, and the book-level comparison is unaffected.

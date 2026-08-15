@@ -1,0 +1,84 @@
+{
+ "spearman": -0.7274725274725276,
+ "perm_p": 0.03675,
+ "n": 14,
+ "by_strictness": {
+  "3": {
+   "n": 4,
+   "median": -202.72680805079924,
+   "lo": -230.69388920605905,
+   "hi": -42.811510473005875
+  },
+  "2": {
+   "n": 7,
+   "median": -51.548098965919884,
+   "lo": -179.0073186747971,
+   "hi": 80.3903156899384
+  },
+  "1": {
+   "n": 3,
+   "median": 171.4709691994805,
+   "lo": 127.06185190800991,
+   "hi": 193.48298457991794
+  }
+ },
+ "per_text": {
+  "libanius_orations": {
+   "strictness": 3,
+   "displacement": -230.69388920605905
+  },
+  "arrian_anabasis": {
+   "strictness": 3,
+   "displacement": -225.31858319289876
+  },
+  "philostratus_lives_sophists": {
+   "strictness": 3,
+   "displacement": -180.1350329086997
+  },
+  "aelius_aristides_sacred": {
+   "strictness": 3,
+   "displacement": -42.811510473005875
+  },
+  "cassius_dio_roman": {
+   "strictness": 2,
+   "displacement": -179.0073186747971
+  },
+  "lucian_true_history": {
+   "strictness": 2,
+   "displacement": -109.69021598270274
+  },
+  "pausanias_description": {
+   "strictness": 2,
+   "displacement": -74.76149338311285
+  },
+  "dio_chrysostom_orations": {
+   "strictness": 2,
+   "displacement": -51.548098965919884
+  },
+  "dionysius_roman_antiquities": {
+   "strictness": 2,
+   "displacement": -41.44300363227674
+  },
+  "maximus_tyrius_orations": {
+   "strictness": 2,
+   "displacement": -29.840864367278506
+  },
+  "dionysius_thucydides": {
+   "strictness": 2,
+   "displacement": 80.3903156899384
+  },
+  "strabo_geography": {
+   "strictness": 1,
+   "displacement": 127.06185190800991
+  },
+  "plutarch_moralia": {
+   "strictness": 1,
+   "displacement": 171.4709691994805
+  },
+  "plutarch_lives": {
+   "strictness": 1,
+   "displacement": 193.48298457991794
+  }
+ },
+ "exploratory": true
+}

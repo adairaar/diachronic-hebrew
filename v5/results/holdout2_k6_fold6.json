@@ -1,0 +1,101 @@
+[
+ {
+  "text": "xenophon_anabasis",
+  "truth": -370.0,
+  "est": -76.39129998653742,
+  "sd": 8.109956210558234,
+  "err": 293.60870001346257,
+  "genre": "prose_history",
+  "register": "ancient_Attic",
+  "atticizing": false,
+  "fold": 6
+ },
+ {
+  "text": "aristotle_nicomachean",
+  "truth": -335.0,
+  "est": -68.98897556085088,
+  "sd": 7.865530862322033,
+  "err": 266.01102443914914,
+  "genre": "prose_philosophy",
+  "register": "ancient_Attic",
+  "atticizing": false,
+  "fold": 6
+ },
+ {
+  "text": "polybius_histories",
+  "truth": -160.0,
+  "est": -12.668508817647984,
+  "sd": 3.3532071779719725,
+  "err": 147.331491182352,
+  "genre": "prose_history",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 6
+ },
+ {
+  "text": "dionysius_roman_antiquities",
+  "truth": -20.0,
+  "est": -263.9280269383706,
+  "sd": 3.5359821891765466,
+  "err": -243.92802693837058,
+  "genre": "prose_history",
+  "register": "Atticizing",
+  "atticizing": true,
+  "fold": 6
+ },
+ {
+  "text": "matthew_gospel",
+  "truth": 85.0,
+  "est": -97.21245552978277,
+  "sd": 19.729773282940915,
+  "err": -182.21245552978277,
+  "genre": "prose_narrative",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 6
+ },
+ {
+  "text": "plutarch_lives",
+  "truth": 100.0,
+  "est": -474.8575364030539,
+  "sd": 39.23301382144373,
+  "err": -574.8575364030539,
+  "genre": "prose_history",
+  "register": "Atticizing",
+  "atticizing": true,
+  "fold": 6
+ },
+ {
+  "text": "pausanias_description",
+  "truth": 160.0,
+  "est": -236.7674217064678,
+  "sd": 5.294307912888093,
+  "err": -396.76742170646776,
+  "genre": "prose_history",
+  "register": "Atticizing",
+  "atticizing": true,
+  "fold": 6
+ },
+ {
+  "text": "aelian_various_history",
+  "truth": 220.0,
+  "est": 30.973916061744912,
+  "sd": 9.957220045587555,
+  "err": -189.02608393825508,
+  "genre": "prose_history",
+  "register": "Koine",
+  "atticizing": false,
+  "fold": 6
+ },
+ {
+  "text": "libanius_orations",
+  "truth": 360.0,
+  "est": 672.5950012502209,
+  "sd": 5.379387081568075,
+  "err": 312.5950012502209,
+  "genre": "prose_oratory",
+  "register": "Atticizing",
+  "atticizing": true,
+  "fold": 6
+ }
+]
