@@ -1,12 +1,12 @@
 {
  "criteria12": {
   "n": 17,
-  "spearman": 0.07975466126289381,
-  "p_one_sided": 0.38213089345532725,
-  "slope_per_century": 0.04787242516647388,
+  "spearman": 0.1018405674587721,
+  "p_one_sided": 0.34773261336933153,
+  "slope_per_century": 0.04832809781258993,
   "slope_ci95": [
-   -0.050041593959012094,
-   0.16351590886105874
+   -0.04862561101092618,
+   0.16086377501630103
   ],
   "agree": 7,
   "items": {
@@ -52,7 +52,7 @@
    },
    "weqatal_share": {
     "n": 17,
-    "spearman": -0.08466264041753342,
+    "spearman": -0.03558284887113724,
     "sign": 1.0
    },
    "suffix_rate": {
@@ -74,12 +74,12 @@
  },
  "criteria12_core": {
   "n": 17,
-  "spearman": 0.13619642154124942,
-  "p_one_sided": 0.3070846457677116,
-  "slope_per_century": 0.05153681988198493,
+  "spearman": 0.23680999421136162,
+  "p_one_sided": 0.1870906454677266,
+  "slope_per_century": 0.052244404191863124,
   "slope_ci95": [
-   -0.04152284362589869,
-   0.164139382102625
+   -0.04081385871231823,
+   0.1630766012576607
   ],
   "agree": 7,
   "items": {
@@ -125,7 +125,7 @@
    },
    "weqatal_share": {
     "n": 17,
-    "spearman": -0.1018405674587721,
+    "spearman": -0.01840492182989857,
     "sign": 1.0
    },
    "suffix_rate": {
@@ -303,12 +303,12 @@
  },
  "criteria12_all25_within_genre": {
   "n": 25,
-  "spearman": 0.34578382717117856,
-  "p_one_sided": 0.08569571521423928,
-  "slope_per_century": 0.05223488166479555,
+  "spearman": 0.34616888711234917,
+  "p_one_sided": 0.07649617519124044,
+  "slope_per_century": 0.051765704970194455,
   "slope_ci95": [
-   -0.026623879179735858,
-   0.10161460137371135
+   -0.026109926589503254,
+   0.10143309729686012
   ],
   "agree": 8,
   "items": {
@@ -354,7 +354,7 @@
    },
    "weqatal_share": {
     "n": 25,
-    "spearman": -0.355410325700443,
+    "spearman": -0.32691589005382027,
     "sign": 1.0
    },
    "suffix_rate": {
@@ -458,44 +458,66 @@
   }
  },
  "criteria12_common_scale": {
-  "narrative_difference": 0.667340977384864,
+  "expected_prophecy_slope": {
+   "change from 760 BCE, histories 700 BCE": 0.18314449460157484,
+   "change from 760 BCE, histories 620 BCE": 0.23691168567726645,
+   "change from 760 BCE, histories 560 BCE": 0.30380439692731825,
+   "change from 660 BCE, histories 700 BCE": 0.1643694259978816,
+   "change from 660 BCE, histories 620 BCE": 0.18849704816270807,
+   "change from 660 BCE, histories 560 BCE": 0.24171974411453162,
+   "change from 560 BCE, histories 700 BCE": 0.14708411363450566,
+   "change from 560 BCE, histories 620 BCE": 0.14708411363450566,
+   "change from 560 BCE, histories 560 BCE": 0.14708411363450566
+  },
+  "narrative_difference": 0.645584343470551,
   "centuries": 2.125,
-  "narrative_per_century": 0.3140428128869948,
+  "narrative_per_century": 0.30380439692731814,
   "p_exact": 0.014285714285714285,
-  "prophecy_slope": 0.07059922460350945,
+  "prophecy_slope": 0.070949806262733,
   "prophecy_slope_ci95": [
-   -0.030746094179211418,
-   0.20222845898213657
+   -0.03078093178301261,
+   0.2012940581484467
   ],
   "units": {
-   "Joshua": -0.7121618243259253,
-   "Judges": -0.7247019225108954,
-   "Samuel": -0.40983979597687226,
-   "Kings": -0.42359343767762336,
-   "Ezra": 0.17087927841419095,
-   "Nehemiah": 0.01269165094632325,
-   "Esther": 0.19504390150230505,
-   "Chronicles": 0.02045209818532036,
-   "Amos": -0.09593489376766193,
-   "Hosea": -0.1950502621761284,
-   "Micah": -0.06898070479013067,
-   "Zephaniah": 0.42530967538851105,
-   "Nahum": -0.03789503079905748,
-   "Habakkuk": 0.13346846132061058,
-   "Ezekiel": 0.38441184116921523,
-   "Obadiah": 0.41655652569980517,
-   "Joel": 0.4818392787336728,
-   "Malachi": 0.5872299513880924,
-   "Haggai": -0.05520900085734481,
-   "Isaiah_1": -0.07561710128676026,
-   "Isaiah_2": 0.30931824336972147,
-   "Isaiah_3": -0.05754545055679033,
-   "Zechariah_1": 0.20601027070166245,
-   "Zechariah_2": -0.13590186363242104,
-   "Jer_oracle": -0.08199993436802659
+   "Joshua": -0.7103720317128831,
+   "Judges": -0.7131154666460059,
+   "Samuel": -0.3979964881350074,
+   "Kings": -0.4151220848419936,
+   "Ezra": 0.15966358571633607,
+   "Nehemiah": -0.013624736124206116,
+   "Esther": 0.18375909626828948,
+   "Chronicles": 0.015933356685894906,
+   "Amos": -0.09478735139355508,
+   "Hosea": -0.19628239633510836,
+   "Micah": -0.06848144511005283,
+   "Zephaniah": 0.4268858380758301,
+   "Nahum": -0.04275029730035479,
+   "Habakkuk": 0.14909342084450428,
+   "Ezekiel": 0.3878313655124479,
+   "Obadiah": 0.4174383762865921,
+   "Joel": 0.479109846055335,
+   "Malachi": 0.5867633891708105,
+   "Haggai": -0.03685344058004692,
+   "Isaiah_1": -0.07274135003691598,
+   "Isaiah_2": 0.2790559767252599,
+   "Isaiah_3": -0.05799996665271648,
+   "Zechariah_1": 0.21917128695821084,
+   "Zechariah_2": -0.13027884694009403,
+   "Jer_oracle": -0.08370914869069601
   }
  },
  "shares14_common_scale": {
+  "expected_prophecy_slope": {
+   "change from 760 BCE, histories 700 BCE": 0.36242704103533074,
+   "change from 760 BCE, histories 620 BCE": 0.4688276402383639,
+   "change from 760 BCE, histories 560 BCE": 0.6012025033644903,
+   "change from 660 BCE, histories 700 BCE": 0.3252728116708333,
+   "change from 660 BCE, histories 620 BCE": 0.3730192794390288,
+   "change from 660 BCE, histories 560 BCE": 0.4783423701041663,
+   "change from 560 BCE, histories 700 BCE": 0.2910666804581079,
+   "change from 560 BCE, histories 620 BCE": 0.2910666804581079,
+   "change from 560 BCE, histories 560 BCE": 0.2910666804581079
+  },
   "narrative_difference": 1.2775553196495408,
   "centuries": 2.125,
   "narrative_per_century": 0.6012025033644898,

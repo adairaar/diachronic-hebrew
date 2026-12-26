@@ -1,8 +1,15 @@
-# What can linguistic dating detect?
+# Superseded: use `../v6`
+
+**The Greek corpus analysed here contains at least 16 mislabelled texts, and several headline numbers below do not
+hold.** See `../v6/CHANGES.md`. Kept as a record.
+
+---
+
+# What can linguistic dating detect? (version 5)
 
 Analysis code and result files for *"What can linguistic dating detect? A
 control-corpus validation, with an application to Biblical Hebrew"* (Aaron
-Adair, Department of Physics, MIT).
+Adair).
 
 The manuscript itself is not in this repository. The archival deposit, which
 contains the code, the results, and the redistributable data together, is at

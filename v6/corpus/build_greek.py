@@ -17,20 +17,31 @@ APO="’ʼ᾽'‘´΄ʹ᾿"
 FULL={"δ":"δε","τ":"τε","θ":"τε","γ":"γε","αλλ":"αλλα","επ":"επι","εφ":"επι","κατ":"κατα","καθ":"κατα","παρ":"παρα","υπ":"υπο","υφ":"υπο",
       "μετ":"μετα","μεθ":"μετα","απ":"απο","αφ":"απο","δι":"δια","ουδ":"ουδε","μηδ":"μηδε","ουτ":"ουτε","μητ":"μητε","αντ":"αντι","ανθ":"αντι",
       "αν":"ανα","αρ":"αρα","ινα":"ινα","ταυτ":"ταυτα","τουτ":"τουτο","ποτ":"ποτε","ετ":"ετι","οτ":"οτε","ωστ":"ωστε","ουθ":"ουτε","μηθ":"μητε","εξ":"εκ","ουκ":"ου","ουχ":"ου"}
-ELIDED_ONLY={"δ","τ","θ","γ","απ","επ","κατ","παρ","υπ","μετ","δι","αντ","αν","αρ","ταυτ","τουτ","ποτ","ετ","οτ","αλλ","ουδ","μηδ","ουτ","μητ"}
-ASSIM={"εφ","καθ","υφ","μεθ","αφ","ανθ","εξ","ουκ","ουχ"}       # also written without an apostrophe
-def text_of(path):
+# restored even where the edition prints no apostrophe (υπ, γ, δ, θ, τ are not: they also occur as abbreviations and numerals)
+ASSIM={"εφ","καθ","υφ","μεθ","αφ","ανθ","εξ","ουκ","ουχ","παρ","δι","κατ","επ","απ","μετ","αλλ","αρ"}
+def skip(n,tag,cut,ctx):
+    """Entry-specific removals, each listed in greek_corpus.json under "drop"."""
+    N,sub_=n.get('n'),n.get('subtype')
+    if 'q' in cut and tag=='q': return True
+    if tag!='div': return 'sigla' in cut and tag=='p' and re.search(r'= ?cod|scripsi|\bedd?\b|\bom\b',''.join((n.text or '',*((c.tail or '')+('' if not isinstance(c.tag,str) or E.QName(c).localname in DROP else ''.join(c.itertext())) for c in n)))) is not None
+    if N in('arg',) and 'arg' in cut or N=='0' and 'chapter0' in cut or N=='fragments' and 'fragments' in cut: return True
+    if sub_=='book' and f'book{N}' in cut or sub_=='speech' and f'speech{N}' in cut: return True
+    if 'epicurus' in cut and sub_=='section' and ctx.get('book')=='10': m=int(re.match(r'\d+',N or '0')[0]); return 35<=m<=116 or 122<=m<=135 or 139<=m<=154
+    return False
+def text_of(path,cut=()):
     root=E.parse(path,E.XMLParser(recover=True,huge_tree=True)).getroot(); body=root.find('.//{*}body'); out=[]
-    def walk(n):
-        tag=E.QName(n).localname if isinstance(n.tag,str) else None
-        if tag is not None and tag not in DROP and not(tag=='div' and n.get('type') in('commentary','translation')):
+    def walk(n,ctx={}):
+        tag=E.QName(n).localname if isinstance(n.tag,str) else None; lang=n.get('{http://www.w3.org/XML/1998/namespace}lang') if tag else None
+        if tag=='div' and n.get('subtype'): ctx={**ctx,n.get('subtype'):n.get('n')}
+        if tag is not None and tag not in DROP and not(tag=='div' and n.get('type') in('commentary','translation')) and (lang is None or lang.startswith('grc')) and not skip(n,tag,cut,ctx):
             if n.text: out.append(n.text)
             if tag in('lb','pb','cb','milestone','gb'): out.append('\u0001' if n.get('break')=='no' else '')
-            for c in n: walk(c)
+            for c in n: walk(c,ctx)
             if tag in BLOCK: out.append(' \u0002 ')
         if n.tail and n is not body: out.append(n.tail)                       # ALWAYS keep the running text after an element
     walk(body); t=unicodedata.normalize('NFC',''.join(out))
     t=re.sub(r'[-‐\u00ad]\s*\u0001?\s*\n?\s*(?=[α-ωἀ-ῼ])','',t) if '-' in t or '‐' in t or '\u00ad' in t else t   # rejoin words split at line ends
+    if 'bracketed' in cut: t=re.sub(r'⟦.*?⟧|\[\[.*?\]\]',' ',t,flags=re.S)
     return t.replace('\u0001','')
 def bare(w):
     w=''.join(c for c in unicodedata.normalize('NFD',w.lower()) if unicodedata.category(c)!='Mn')
@@ -57,7 +68,6 @@ def files(e):
     for w in ws:
         fs=sorted(f for f in glob.glob(f'{base}/{w}/*.xml') if 'grc' in os.path.basename(f))
         if not fs: 
-            if e['textgroup']=='tlg0551': continue                            # Appian: numbering has gaps
             raise SystemExit(f"{e['id']}: no Greek file for {w}")
         if e['id']!='diodorus': fs=[max(fs,key=lambda f:int(re.search(r'grc(\d+)',f)[1]))]      # latest edition
         c=E.parse(f'{base}/{w}/__cts__.xml'); ti=' '.join(''.join(c.find('.//ti:title',CTS).itertext()).split())
@@ -66,7 +76,7 @@ FUNC=set("""και δε μεν γαρ ουν αν τε ει εαν οτι ωσ �
 εν εισ εκ απο δια κατα μετα περι προ προσ συν υπο υπερ επι παρα ανα αυτοσ αυτη αυτο αυτου αυτησ αυτων αυτω αυτον αυτουσ
 ουτοσ τουτο ουτοι ταυτα τουτου τουτων εκεινοσ τισ τι τινοσ οστισ οσ ον ων γε δη περ τοι ποτε ηδη νυν ετι ουτε μηδε ωσπερ ουδε""".split())
 OPT=re.compile(r"^\w{2,}(οιμι|οισ|οιη|οιησ|οιμεν|οιτε|οιεν|οιτο|οιντο|οιμην|αιμι|αιεν|ειεν|ειασ|ειαν|αιτο|αιντο|αιμην)$|^ειη(ν|σ|)$|^(ειεν|ειησαν)$|^\w+ειη[νσ]?$")
-OPTNOT=re.compile(r"^(εκεινοισ|τοισ|αυτοισ|τουτοισ|τοιουτοισ|αλλοισ)$|οισ$")   # -οις is overwhelmingly the dative plural
+OPTNOT=re.compile(r"οισ$|εια[νσ]$|ποιμην$|^ετοιμην$")   # -οις is overwhelmingly the dative plural, -ειαν/-ειας the noun type βασιλείαν
 INF=re.compile(r"^\w{2,}(ειν|ναι|σθαι)$|^\w{3,}σαι$"); PART=re.compile(r"^\w{2,}(ουσα|ουσησ|ουσαν|οντοσ|οντι|οντα|οντεσ|οντων|ομενοσ|ομενη|ομενον|ομενου|ομενησ|ομενοι|ομενων|αντοσ|αντεσ|αντων|εντοσ|εντεσ|εντων)$")
 def named(S,T):
     n=len(T); c=collections.Counter(T); k=1000/n; R=lambda *w:k*sum(c[x] for x in w); f=lambda a,b:a/(a+b) if a+b else np.nan
@@ -81,13 +91,20 @@ def main():
     spec=json.load(open(f'{H}/greek_corpus.json')); os.makedirs(f'{H}/greek_texts',exist_ok=True); os.makedirs(f'{V}/data',exist_ok=True); X={}; chk=[]; bad=0
     for e in spec:
         S=[];tt=[];ws=[]
-        for w,ti,f in files(e): S+=sentences(text_of(f)); tt.append(ti); ws.append(os.path.basename(f))
+        
+        for w,ti,f in files(e):
+            s_=sentences(text_of(f,set(e['drop']))); S+=s_; tt.append(ti); ws.append(os.path.basename(f))
+            if not s_: raise SystemExit(f"{e['id']}: {f} yields no words")
         T=[x for s in S for x in s]; c=collections.Counter(T)
         cnt=lambda st:sum(v for w,v in c.items() if w.startswith(st) or (len(st)>4 and st in w))
         m={s:cnt(s) for s in e['must']}; mn={s:cnt(s) for s in e['must_not']}; ok=all(v>=2 for v in m.values()) and all(v/len(T)<1e-3 for v in mn.values()); bad+=not ok
         chk.append(dict(id=e['id'],author=e['author'],work=e['work'],cts=f"{e['textgroup']}: {len(ws)} file(s)",catalogue_title='; '.join(dict.fromkeys(tt))[:160],words=len(T),
              signature='; '.join(f'{k} {v}' for k,v in m.items()),must_not='; '.join(f'{k} {v}' for k,v in mn.items()),opening=' '.join(T[:14]),passed=ok))
         X[e['id']]=S; open(f"{H}/greek_texts/{e['id']}.txt",'w').write('\n'.join(' '.join(s) for s in S)); print(f"{'ok ' if ok else 'BAD'} {e['id']:<24}{len(T):>8}  {m} {mn or ''}",flush=True)
+    grams={i:collections.Counter(tuple(T[j:j+7]) for T in [[x for s in S for x in s]] for j in range(len(T)-6)) for i,S in X.items()}; grp={e['id']:e['author_group'] for e in spec}; own=collections.defaultdict(set)
+    for i,g in grams.items():
+        for k in g: own[k].add(grp[i])
+    for c in chk: g=grams[c['id']]; c['shared_7_word_runs']=round(sum(v for k,v in g.items() if len(own[k])>1)/max(sum(g.values()),1),4); c['passed']=c['passed'] and c['shared_7_word_runs']<=.05; bad+=c['shared_7_word_runs']>.05; print(c['id'],'shares',c['shared_7_word_runs']) if c['shared_7_word_runs']>.02 else None
     pd.DataFrame(chk).to_csv(f'{H}/identity_check.csv',index=False)
     if bad: raise SystemExit(f'{bad} text(s) failed the identity check')
     cf,c3,c4,cb=[collections.Counter() for _ in range(4)]

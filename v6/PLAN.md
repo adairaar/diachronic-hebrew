@@ -83,3 +83,72 @@ estimator comparison; source contrasts with split-half and blocked controls; Isa
 - If P3 is null and P5 shows low detection, P3 is uninformative about Hebrew, and is said to be.
 - If P4 is null and P5 shows high detection for change along the criteria, that is evidence against change of
   that kind and size within prophecy, limited to change aligned with the criteria.
+
+---
+
+# Amendments, 26 December 2026, after a first run and two independent reviews
+
+These were made AFTER results had been seen, so they are corrections and not predictions. To avoid choosing
+among them, every correction the corpus reviewer recommended was adopted together, before the rerun, whichever
+way it moved the results. First-run headline values are kept here for comparison: Greek prose history rho .762
+(within-register p .004); Koine .493; Classical .762; Hebrew criteria index .080; share index .355.
+
+**Corpus.** Dionysius *On Thucydides* dropped (at least a quarter of it is Thucydides verbatim). Removed: `<q>` matter
+in Eusebius (quoted documents, 39%); Epicurus' letters in Diogenes Laertius 10; ancient tables of contents in
+Diodorus, Josephus *Antiquities*, Cassius Dio, Eusebius and Iamblichus; Polybius 34 and transliterated Latin; the
+Strabo 7 epitome; Dio Chrysostom 37 and 64; bracketed endings in Mark and John; Lucian's *Peregrinus* (corrupt
+file); the preface of Theophrastus' *Characters*; editors' sigla in Libanius; seven Appian files with no usable
+text. `<q>` is kept elsewhere because it marks speeches the author composed: section 2 above was wrong to say that all marked quotations are removed.
+Mark, Matthew and Luke are held out together, as are Porphyry and Iamblichus.
+
+**Labels and dates changed from v5** (all of them; no date was chosen by its effect):
+- herodotus: -440 +/- 20 -> -430 +/- 15
+- isocrates: -375 +/- 20 -> -365 +/- 20
+- aeschines: -345 +/- 15 -> -340 +/- 10
+- hyperides: -340 +/- 15 -> -327 +/- 8
+- aristotle_ethics: -335 +/- 10 -> -335 +/- 15
+- aristotle_politics: -335 +/- 10 -> -335 +/- 15
+- theophrastus_characters: -315 +/- 15 -> -319 +/- 15; genre prose_philosophy -> prose_other
+- lxx_genesis: -270 +/- 20 -> -270 +/- 30
+- lxx_exodus: -260 +/- 20 -> -260 +/- 30
+- lxx_1kingdoms: -240 +/- 30 -> -200 +/- 50
+- lxx_2maccabees: register LXX -> Koine
+- polybius: -160 +/- 25 -> -145 +/- 15
+- diodorus: -50 +/- 20 -> -45 +/- 15
+- dionysius_antiquities: -20 +/- 15 -> -10 +/- 10
+- strabo: -20 +/- 15 -> 18 +/- 8; register Atticizing -> Koine
+- philo_opificio: 40 +/- 15 -> 30 +/- 15
+- philo_moses: 40 +/- 15 -> 35 +/- 15
+- josephus_war: 80 +/- 10 -> 78 +/- 5
+- luke: 120 +/- 30 -> 90 +/- 25
+- john: 100 +/- 20 -> 95 +/- 15
+- apollodorus: -150 +/- 75 -> 100 +/- 75
+- chariton: 100 +/- 40 -> 75 +/- 40
+- plutarch_lives: 100 +/- 15 -> 105 +/- 12
+- dio_chrysostom: 100 +/- 15 -> 95 +/- 15
+- arrian_anabasis: 145 +/- 10 -> 140 +/- 15
+- ignatius: 108 +/- 5 -> 120 +/- 30; genre prose_narrative -> letters
+- appian: 155 +/- 15 -> 155 +/- 12
+- pausanias: 160 +/- 15 -> 165 +/- 12
+- lucian: 165 +/- 15 -> 170 +/- 15
+- aristides_sacred: 170 +/- 15 -> 171 +/- 5
+- galen: 180 +/- 15 -> 175 +/- 15
+- clement: 200 +/- 15 -> 202 +/- 10
+- aelian: register Koine -> Atticizing
+- cassius_dio: 220 +/- 15 -> 218 +/- 12
+- philostratus_sophists: 220 +/- 15 -> 238 +/- 8
+- plotinus: 265 +/- 10 -> 262 +/- 8
+- porphyry_pythagoras: 290 +/- 15 -> 285 +/- 20
+- iamblichus: 305 +/- 15 -> 300 +/- 15; genre prose_philosophy -> prose_history
+- eusebius: 315 +/- 15 -> 315 +/- 12
+- libanius: 360 +/- 15 -> 375 +/- 20
+
+**Features.** The optative pattern excluded -ειαν and -ειας (58% of its matches were nouns such as βασιλείαν). More
+elided words are restored. The weqatal criterion counts only clauses that begin with the verb.
+
+**Added analyses, unplanned:** a centered correlation (prediction minus training mean); date order within the
+BCE and within the CE texts separately; other register labels for contested texts; dates redrawn from their sigmas;
+each text left out in turn; the Greek index in every genre; prophecy and narrative indices on one scale, with
+other assumptions about when change began; detection along the real narrative shift; blocked and split-half
+controls for the source contrasts. The parallels are grouped by chapter of Chronicles; leaving out names in
+-yah(u) was decided after seeing them.

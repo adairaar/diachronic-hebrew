@@ -2,7 +2,7 @@
 from core import *
 import warnings; warnings.filterwarnings('ignore')
 from hebrew_names import CRIT,SHARE
-rng=np.random.default_rng(20261227); man,D=hebrew(); fc=[c for c in D if c.startswith('f_')]; R={}
+rng=np.random.default_rng(20261227); man,D=hebrew(); fc=[c for c in D if c.startswith('f_')]; R={}; GA=round(json.load(open(f'{H}/results/greek_floor.json'))['amplitude_equal'],2); print('Greek amplitude',GA)
 info=pd.DataFrame(man).T; tiers=pd.read_csv(f'{H}/corpus/hebrew_anchors.csv').set_index('id'); date=lambda u:-np.array([float(man[x]['date_bce']) for x in u]); sig=lambda u:np.array([float(man[x]['date_sigma']) for x in u])
 dated=D[D.kind=='dated']; PRO=[u for u in dict.fromkeys(dated.unit) if man[u]['genre']=='prophecy']; y=date(PRO); s=sig(PRO); tier=tiers.loc[PRO].tier.astype(str).values
 def ridge_table(X,units,col='unit'): Z=standardize(X[fc]); return means(Z.values,X[col].values,units),Z
@@ -48,7 +48,12 @@ gap=(-(np.mean([float(man[u]['date_bce']) for u in NAR[4:]])-560))/100          
 for nm,W,g_ in(('criteria12',book_crit(D[D.unit.isin(ALL)&D.kind.isin(['dated','source'])],ALL),sg),('shares14',shares(ALL,spec)[0],ss)):
     ix=((W-W.mean())/W.std()*g_).mean(1); v=ix.loc[NAR].values; d=v[late].mean()-v[~late].mean(); al_=[v[list(c)].mean()-np.delete(v,list(c)).mean() for c in itertools.combinations(range(8),4)]
     q=ix.loc[PRO].values; sl=np.polyfit(y/100,q,1)[0]; bs=[np.polyfit(y[i_]/100,q[i_],1)[0] for i_ in (rng.integers(0,17,17) for _ in range(5000)) if np.ptp(y[i_])>0]
-    I[nm+'_common_scale']=dict(narrative_difference=float(d),centuries=float(gap),narrative_per_century=float(d/gap),p_exact=float(np.mean(np.array(al_)>=d-1e-9)),prophecy_slope=float(sl),prophecy_slope_ci95=[float(t_) for t_ in np.quantile(bs,[.025,.975])],units={u:float(x_) for u,x_ in ix.items()}); print(nm,{a_:b_ for a_,b_ in I[nm+'_common_scale'].items() if a_!='units'})
+    onset={}
+    for on in(-760,-660,-560):                                                     # if change began only then, what slope should prophecy show?
+        yc_=np.maximum(y,on); 
+        for hist_ in(-700,-620,-560):
+            ga=(np.mean([-float(man[u]['date_bce']) for u in NAR[4:]])-max(hist_,on))/100; onset[f'change from {-on} BCE, histories {-hist_} BCE']=float(np.polyfit(y/100,yc_/100*(d/ga),1)[0])
+    I[nm+'_common_scale']=dict(expected_prophecy_slope=onset,narrative_difference=float(d),centuries=float(gap),narrative_per_century=float(d/gap),p_exact=float(np.mean(np.array(al_)>=d-1e-9)),prophecy_slope=float(sl),prophecy_slope_ci95=[float(t_) for t_ in np.quantile(bs,[.025,.975])],units={u:float(x_) for u,x_ in ix.items()}); print(nm,{a_:b_ for a_,b_ in I[nm+'_common_scale'].items() if a_!='units'})
 save('hebrew_indices',I)
 print('--- P5 detection'); XK=pd.DataFrame({c:(P['kn_'+c]/P['kd_'+c].where(P['kd_'+c]>0)) for c in cr}); XK=XK.fillna(XK.median()); ZK=((XK-XK.mean())/XK.std()).values; W=np.hstack([Z.values,ZK]); MW=means(W,P.unit.values,PRO); p=MW.shape[1]; k=len(cr); sv=np.zeros(p); sv[-k:]=sg; al=unit(sv); gr=np.arange(17)
 rid=lambda m_,Y:spearman(kernel_cv(np.asarray(m_)@np.swapaxes(m_,-1,-2),Y,gr),Y); ind=lambda m_,Y:spearman(np.broadcast_to(np.asarray(m_)@sv,Y.shape),Y)
@@ -58,19 +63,19 @@ def cosd(c):
 AMP=[0,.25,.5,.75,1,1.25,1.5,1.75,2,2.5,3]; Q={}
 for dn,df in(('random',cosd(0) if False else (lambda r:unit(r.normal(size=p)))),('along criteria',lambda r:al),('cosine 0.8',cosd(.8)),('cosine 0.5',cosd(.5)),('cosine 0.3',cosd(.3))):
     for sn,st in(('ridge',rid),('index',ind)):
-        F,_=planted(MW,y,AMP,st,df,400,rng); F['floor']=floor_of(F['detection']); F['at_greek_amplitude']=float(np.interp(.73,AMP,list(F['detection'].values()))); Q[f'{sn} | {dn}']=F; print(f"{sn:<6} {dn:<16} floor {F['floor']}  detects A=.73: {F['at_greek_amplitude']:.2f}")
+        F,_=planted(MW,y,AMP,st,df,400,rng); F['floor']=floor_of(F['detection']); F['at_greek_amplitude']=float(np.interp(GA,AMP,list(F['detection'].values()))); Q[f'{sn} | {dn}']=F; print(f"{sn:<6} {dn:<16} floor {F['floor']}  detects Greek-sized: {F['at_greek_amplitude']:.2f}")
 o=spearman(kernel_cv(M@M.T,y,gr)[0],y); q=Q['ridge | random']; q['observed']=float(o); q['amplitude_95']=amplitude_interval(q['quantiles'],o); print('ridge observed',o,'compatible amplitudes',q['amplitude_95']); print('--- how the real narrative shift lies in this space')
 E_=D[D.unit.isin(NAR)&D.kind.isin(['dated','source'])]; Xa=E_[fc]; Xa=Xa[[c for c in Z.columns]]; mu_,sd_=P[Z.columns].mean(),P[Z.columns].std(); XC=pd.DataFrame({c:(E_['kn_'+c]/E_['kd_'+c].where(E_['kd_'+c]>0)) for c in cr}); m0=pd.DataFrame({c:(P['kn_'+c]/P['kd_'+c].where(P['kd_'+c]>0)) for c in cr}); 
 XC=((XC.fillna(m0.median())-XK.mean())/XK.std()); T=np.hstack([((Xa-mu_)/sd_).values,XC.values]); mm=means(T,E_.unit.values,NAR); sh=mm[4:].mean(0)-mm[:4].mean(0); sh=np.clip(sh,-5,5)
 Q['narrative_shift_cosine']=dict(full_space=float(unit(sh)@al),within_criteria=float(unit(sh[-k:])@unit(sv[-k:]))); print(Q['narrative_shift_cosine'])
 nd=unit(sh)
 for sn,st in(('ridge',rid),('index',ind)):
-    F,_=planted(MW,y,AMP,st,lambda r:nd,400,rng); F['floor']=floor_of(F['detection']); F['at_greek_amplitude']=float(np.interp(.73,AMP,list(F['detection'].values()))); Q[f'{sn} | real narrative direction']=F; print(sn,'along the real narrative shift: floor',F['floor'],F['detection'])
+    F,_=planted(MW,y,AMP,st,lambda r:nd,400,rng); F['floor']=floor_of(F['detection']); F['at_greek_amplitude']=float(np.interp(GA,AMP,list(F['detection'].values()))); Q[f'{sn} | real narrative direction']=F; print(sn,'along the real narrative shift: floor',F['floor'],F['detection'])
 cen=lambda m_,Y:spearman(centered_cv(np.asarray(m_)@np.swapaxes(m_,-1,-2),Y,gr),Y)
-F,_=planted(MW,y,AMP,cen,lambda r:unit(r.normal(size=p)),400,rng); F['floor']=floor_of(F['detection']); F['at_greek_amplitude']=float(np.interp(.73,AMP,list(F['detection'].values()))); Q['ridge, centered statistic | random']=F; print('centered ridge, random: floor',F['floor'],'at .73',F['at_greek_amplitude'])
+F,_=planted(MW,y,AMP,cen,lambda r:unit(r.normal(size=p)),400,rng); F['floor']=floor_of(F['detection']); F['at_greek_amplitude']=float(np.interp(GA,AMP,list(F['detection'].values()))); Q['ridge, centered statistic | random']=F; print('centered ridge, random: floor',F['floor'],'Greek-sized',F['at_greek_amplitude'])
 save('hebrew_detection',Q)
 print('--- corpus size, books never repeated'); from scipy.optimize import minimize; from scipy.stats import norm
-def subset_rate(M_,y_,n,reps,groups_=None,A=.73):
+def subset_rate(M_,y_,n,reps,groups_=None,A=GA):
     st=lambda MM,Y:spearman(centered_cv(MM@np.swapaxes(MM,1,2),Y,np.arange(n)),Y); o=[];nul=[];q=M_.shape[1]
     for i in range(0,reps,50):
         ix=np.stack([rng.choice(len(y_),n,replace=False) for _ in range(50)]); Y=np.stack([rng.permutation(y_[a]) for a in ix]); MM=M_[ix]; d=unit(rng.normal(size=(50,q))); nul.append(st(MM,Y)); o.append(st(MM+A*((Y-Y.mean(1,keepdims=True))/100)[:,:,None]*d[:,None,:],Y))
@@ -78,8 +83,14 @@ def subset_rate(M_,y_,n,reps,groups_=None,A=.73):
 S=dict(hebrew={n:subset_rate(MW,y,n,1000) for n in(8,10,12,14,17)}); print(S['hebrew'])
 G_,_,GD,GZ=greek(); yg=G_.date_ce.values.astype(float); sz=P.groupby('unit').size().values
 thin=lambda n_:np.vstack([GZ.values[(ix_:=np.where(GD.text.values==t)[0])][rng.choice(len(ix_),min(len(ix_),int(rng.choice(sz))),replace=False)].mean(0) for t in G_.index])
-Mg=thin(0); yy=rng.uniform(-760,-350,len(yg))                                        # Greek texts cut to Hebrew book sizes, given dates spread like the prophets'
-S['greek_texts_at_hebrew_sizes']={n:subset_rate(Mg,yy,n,600) for n in(12,17,24,32,40,50,60)}; print(S['greek_texts_at_hebrew_sizes'])
+                                        # Greek texts cut to Hebrew book sizes, given dates spread like the prophets'
+S['greek_texts_at_hebrew_sizes']={}
+for A_ in(.5,GA,1.0):
+    T_={n:[] for n in(17,30,45,60)}
+    for rep in range(8):
+        Mg=thin(0); yy=rng.uniform(-760,-350,len(yg))
+        for n in T_: T_[n].append(subset_rate(Mg,yy,n,200,A=A_))
+    S['greek_texts_at_hebrew_sizes'][A_]={n:dict(mean=float(np.mean(v)),low=min(v),high=max(v)) for n,v in T_.items()}; print('A',A_,S['greek_texts_at_hebrew_sizes'][A_],flush=True)
 n_,d_=np.array(list(S['hebrew']),float),np.array(list(S['hebrew'].values())); fits={}
 for nm,x_,inv,lk in(('logit, log n',np.log(n_),np.exp,lambda t:1/(1+np.exp(-t))),('probit, log n',np.log(n_),np.exp,norm.cdf),('logit, n',n_,lambda v:v,lambda t:1/(1+np.exp(-t))),('chance-corrected logit, log n',np.log(n_),np.exp,lambda t:.05+.95/(1+np.exp(-t)))):
     f_=lambda b:-np.sum(d_*np.log(np.clip(lk(b[0]+b[1]*(x_-x_.mean())),1e-9,1))+(1-d_)*np.log(np.clip(1-lk(b[0]+b[1]*(x_-x_.mean())),1e-9,1))); b=minimize(f_,[0,1],method='Nelder-Mead',options=dict(maxiter=4000)).x; tt_=np.linspace(-20,20,40001); t0=tt_[np.argmin(np.abs(lk(tt_)-.8))]; fits[nm]=float(inv((t0-b[0])/b[1]+x_.mean())) if b[1]>0 else None

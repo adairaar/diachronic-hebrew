@@ -1,4 +1,4 @@
-"""P6 (Chronicles against Samuel-Kings), source contrasts with controls, estimator comparison, register transfer, Isaiah 36-39."""
+"""P6 (Chronicles against Samuel-Kings), source contrasts with controls, estimator comparison, register transfer."""
 from core import *
 import warnings,collections; warnings.filterwarnings('ignore')
 from hebrew_names import SHARE
@@ -52,7 +52,7 @@ def contrast(a,b,name,ka='source',kb='source'):
     loo=acc(X,lab,np.arange(n)); bl=acc(X,lab,blk); nul=[acc(X,rng.permutation(lab),np.arange(n)) for _ in range(200)]
     # block-shuffle null: runs of five neighbouring passages keep one label
     ub=np.unique(blk); lb=np.array([lab[blk==u][0] for u in ub]); nb=[]
-    for _ in range(200): q=dict(zip(ub,rng.permutation(lb))); L_=np.array([q[u] for u in blk]); nb.append(acc(X,L_,blk) if len(set(L_))>1 else .5)
+    for _ in range(1000): q=dict(zip(ub,rng.permutation(lb))); L_=np.array([q[u] for u in blk]); nb.append(acc(X,L_,blk) if len(set(L_))>1 else .5)
     ha,hb=(halves(A[fc].values[:,A[fc].std().values>0]) if len(A)>=20 else (None,None)),(halves(B[fc].values[:,B[fc].std().values>0]) if len(B)>=20 else (None,None))
     r=dict(n=[len(A),len(B)],balanced_acc_loo=loo,balanced_acc_blocked=bl,p_blocked=pval(nb,bl),null_blocked_median=float(np.median(nb)),within_first=ha,within_second=hb); print(f"{name:<30} n {len(A)}/{len(B)}  leave-one-out {loo:.2f}  blocked {bl:.2f} (null {np.median(nb):.2f}, p {r['p_blocked']:.3f})   one source cut in half: {ha[0]} / {hb[0]}",flush=True); return r
 C={}
@@ -63,7 +63,9 @@ def bookacc(l):
     for u in PRO:
         te=bks==u; c=[np.mean([Zq[bks==w].mean(0) for w in PRO if w!=u and l[w]==k],0) for k in(0,1)]; m=Zq[te].mean(0); out.append((((m-c[1])**2).sum()<((m-c[0])**2).sum())==(l[u]==1))
     return np.mean(out)
-l0={u:int(-man[u]['date_bce']>=-586) for u in PRO}; ob=bookacc(l0); nl=[bookacc(dict(zip(PRO,rng.permutation(list(l0.values()))))) for _ in range(1000)]; C['pre- vs post-586 prophecy, whole books held out']=dict(books_correct=float(ob),p=pval(nl,ob),null_median=float(np.median(nl))); print('pre/post-586, whole books held out',C['pre- vs post-586 prophecy, whole books held out']); save('source_contrasts',C)
+l0={u:int(-man[u]['date_bce']>=-586) for u in PRO}; ob=bookacc(l0); nl=[bookacc(dict(zip(PRO,rng.permutation(list(l0.values()))))) for _ in range(1000)]; C['pre- vs post-586 prophecy, whole books held out']=dict(books_correct=float(ob),p=pval(nl,ob),null_median=float(np.median(nl))); print('pre/post-586, whole books held out',C['pre- vs post-586 prophecy, whole books held out']); ks=[k for k in C if 'p_blocked' in C[k]]; o=sorted(ks,key=lambda k:C[k]['p_blocked']); run=0
+for i_,k in enumerate(o): run=max(run,min(1,C[k]['p_blocked']*(len(o)-i_))); C[k]['p_holm']=run; print(f"  Holm {run:.3f}  {k}")
+save('source_contrasts',C)
 print('--- estimators, random direction'); spec,MG,GD,GZ=greek(); yg=spec.date_ce.values.astype(float); hist=spec.genre.values=='prose_history'; MH=means(Zq,bks,PRO)
 def pls(M,Y,k=3):
     B,n=Y.shape; M=np.broadcast_to(M,(B,)+M.shape[-2:]); P=np.empty((B,n))
@@ -93,5 +95,3 @@ for a in('Classical','Koine','Atticizing'):
     for b in('Classical','Koine','Atticizing'):
         if a!=b: s,t=np.where(reg==a)[0],np.where(reg==b)[0]; pr=fit_predict(s,t,yg[s]); o=spearman(pr,yg[t]); T[f'{a} -> {b}']=dict(spearman=o,p=pval([spearman(pr,rng.permutation(yg[t])) for _ in range(2000)],o),n=[len(s),len(t)]); print(f'{a} -> {b}',round(o,2),round(T[f"{a} -> {b}"]["p"],3))
 save('register_transfer',T)
-print('--- Isaiah 36-39: how each passage of Isaiah 1-39 sits against prophecy and narrative'); X=D[(D.kind=='dated')]; Z=standardize(X[fc]).values; u=X.unit.values; cP=np.mean([Z[u==w].mean(0) for w in PRO if w!='Isaiah_1'],0); cN=np.mean([Z[u==w].mean(0) for w in('Ezra','Nehemiah','Esther','Chronicles')],0); m=u=='Isaiah_1'; sc=((Z[m]-cP)**2).sum(1)**.5-((Z[m]-cN)**2).sum(1)**.5; ch=X.chapter.values[m]
-top=sorted(zip(sc,ch),reverse=True)[:6]; print('most narrative-like passages begin in chapters',[(int(c),round(float(s),1)) for s,c in top]); save('isaiah',dict(chapter_start=[int(c) for c in ch],narrative_minus_prophecy=[float(s) for s in sc]))

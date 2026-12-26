@@ -70,7 +70,7 @@ def feats(ws):                                                                  
     for x in FUN: f['fun_'+x]=u[x]/np_
     for x in REL: f['rela_'+x]=r[x]/nc
     f.update(phrase_len=n/np_,clause_len=n/nc,cl_per_sent=nc/ns,ph_per_clause=np_/nc,sent_len=n/ns); return f
-WAY={'Way0','WayX','WaYX'}; WQT={'WQt0','WQtX','WxQ0','WxQX'}
+WAY={'Way0','WayX','WaYX'}; WQT={'WQt0','WQtX'}                                  # verb-initial only; v5 also counted we-X-qatal
 # name: (sign the literature is said to predict, "v5" = one of the 12 usable signed criteria of the submitted paper)
 CRIT=dict(ani_rate=1,asher_rate=-1,ut_nouns=1,anoki_rate=-1,qahal_share=1,infabs_rate=-1,ani_share=1,construct_rate=-1,weqatal_share=1,suffix_rate=-1,biqqesh_share=1,wayyiqtol_rate=-1)
 def crit(ws):                                                                    # numerator and denominator, so that books can be pooled exactly

@@ -4,8 +4,8 @@
   "author": "Herodotus",
   "author_group": "Herodotus",
   "work": "Histories",
-  "date_ce": -440,
-  "date_sigma": 20,
+  "date_ce": -430,
+  "date_sigma": 15,
   "grade": "A",
   "genre": "prose_history",
   "register": "Classical",
@@ -19,6 +19,7 @@
    "ξερξ"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -41,6 +42,7 @@
    "βρασιδ"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -63,6 +65,7 @@
    "σευθ"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -85,6 +88,7 @@
    "θηραμεν"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -134,6 +138,7 @@
    "αγορατ"
   ],
   "must_not": [],
+  "drop": [],
   "note": "omitted as spurious, doubtful or an epitome: 2, 6, 8, 9, 11, 20"
  },
  {
@@ -158,6 +163,7 @@
    "ανδοκιδ"
   ],
   "must_not": [],
+  "drop": [],
   "note": "4 omitted as spurious"
  },
  {
@@ -165,7 +171,7 @@
   "author": "Isocrates",
   "author_group": "Isocrates",
   "work": "Orations (without To Demonicus and the letters)",
-  "date_ce": -375,
+  "date_ce": -365,
   "date_sigma": 20,
   "grade": "A",
   "genre": "prose_oratory",
@@ -198,6 +204,7 @@
    "φιλιππ"
   ],
   "must_not": [],
+  "drop": [],
   "note": "Against Euthynus (1), To Demonicus (7) and letters (22-30) omitted"
  },
  {
@@ -250,6 +257,7 @@
    "αισχιν"
   ],
   "must_not": [],
+  "drop": [],
   "note": "speeches widely judged spurious or disputed omitted, with the exordia and letters"
  },
  {
@@ -257,8 +265,8 @@
   "author": "Aeschines",
   "author_group": "Aeschines",
   "work": "Orations 1-3",
-  "date_ce": -345,
-  "date_sigma": 15,
+  "date_ce": -340,
+  "date_sigma": 10,
   "grade": "A",
   "genre": "prose_oratory",
   "register": "Classical",
@@ -274,6 +282,7 @@
    "κτησιφωντ"
   ],
   "must_not": [],
+  "drop": [],
   "note": "v5 had the spurious letters"
  },
  {
@@ -281,8 +290,8 @@
   "author": "Hyperides",
   "author_group": "Hyperides",
   "work": "Orations 1-6",
-  "date_ce": -335,
-  "date_sigma": 15,
+  "date_ce": -327,
+  "date_sigma": 8,
   "grade": "A",
   "genre": "prose_oratory",
   "register": "Classical",
@@ -301,6 +310,7 @@
    "ευξενιππ"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -323,6 +333,7 @@
    "συνθημ"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -345,6 +356,7 @@
    "γλαυκων"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -367,6 +379,7 @@
    "κλεινια"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -389,6 +402,7 @@
    "ευδαιμον"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -411,6 +425,7 @@
    "πολιτει"
   ],
   "must_not": [],
+  "drop": [],
   "note": "v5 had the Metaphysics"
  },
  {
@@ -421,7 +436,7 @@
   "date_ce": -319,
   "date_sigma": 15,
   "grade": "A",
-  "genre": "prose_philosophy",
+  "genre": "prose_other",
   "register": "Classical",
   "repo": "perseus",
   "textgroup": "tlg0093",
@@ -434,6 +449,9 @@
   ],
   "must_not": [
    "ριζ"
+  ],
+  "drop": [
+   "chapter0"
   ],
   "note": "v5 had Historia Plantarum"
  },
@@ -457,6 +475,7 @@
    "φυλλ"
   ],
   "must_not": [],
+  "drop": [],
   "note": "v5 had the Metaphysics fragment"
  },
  {
@@ -479,6 +498,7 @@
    "ιωσηφ"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -501,6 +521,7 @@
    "φαραω"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -523,6 +544,7 @@
    "σαουλ"
   ],
   "must_not": [],
+  "drop": [],
   "note": "v5: -240 +/- 30"
  },
  {
@@ -545,6 +567,7 @@
    "ιουδειθ"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -556,7 +579,7 @@
   "date_sigma": 25,
   "grade": "B",
   "genre": "prose_history",
-  "register": "LXX",
+  "register": "Koine",
   "repo": "first1k",
   "textgroup": "tlg0527",
   "works": [
@@ -567,7 +590,8 @@
    "νικανορ"
   ],
   "must_not": [],
-  "note": ""
+  "drop": [],
+  "note": "v5 labelled LXX; composed in Greek"
  },
  {
   "id": "lxx_1maccabees",
@@ -589,6 +613,7 @@
    "ιωναθα"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -611,6 +636,9 @@
    "αννιβ"
   ],
   "must_not": [],
+  "drop": [
+   "book34"
+  ],
   "note": "v5: -160 +/- 25"
  },
  {
@@ -633,6 +661,9 @@
    "αγαθοκλ"
   ],
   "must_not": [],
+  "drop": [
+   "arg"
+  ],
   "note": "files grc4, grc5, grc6 hold different books and are joined"
  },
  {
@@ -655,40 +686,19 @@
    "κοριολαν"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
- },
- {
-  "id": "dionysius_thucydides",
-  "author": "Dionysius of Halicarnassus",
-  "author_group": "Dionysius",
-  "work": "On Thucydides",
-  "date_ce": -20,
-  "date_sigma": 10,
-  "grade": "A",
-  "genre": "prose_philosophy",
-  "register": "Atticizing",
-  "repo": "perseus",
-  "textgroup": "tlg0081",
-  "works": [
-   "tlg010"
-  ],
-  "must": [
-   "θουκυδιδ",
-   "λεξ"
-  ],
-  "must_not": [],
-  "note": "v5 had On Dinarchus"
  },
  {
   "id": "strabo",
   "author": "Strabo",
   "author_group": "Strabo",
   "work": "Geography",
-  "date_ce": 10,
-  "date_sigma": 20,
+  "date_ce": 18,
+  "date_sigma": 8,
   "grade": "A",
   "genre": "prose_science",
-  "register": "Atticizing",
+  "register": "Koine",
   "repo": "perseus",
   "textgroup": "tlg0099",
   "works": [
@@ -699,7 +709,10 @@
    "ποσειδωνι"
   ],
   "must_not": [],
-  "note": "v5: -20"
+  "drop": [
+   "fragments"
+  ],
+  "note": "v5: -20, Atticizing"
  },
  {
   "id": "philo_opificio",
@@ -721,6 +734,7 @@
    "εβδομ"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -743,6 +757,7 @@
    "αιγυπτ"
   ],
   "must_not": [],
+  "drop": [],
   "note": "v5 had a different treatise"
  },
  {
@@ -765,6 +780,7 @@
    "μασαδ"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -787,12 +803,15 @@
    "αβραμ"
   ],
   "must_not": [],
+  "drop": [
+   "arg"
+  ],
   "note": ""
  },
  {
   "id": "mark",
   "author": "Mark",
-  "author_group": "Mark",
+  "author_group": "Synoptic gospels",
   "work": "Gospel of Mark",
   "date_ce": 70,
   "date_sigma": 15,
@@ -809,12 +828,15 @@
    "γαλιλα"
   ],
   "must_not": [],
+  "drop": [
+   "bracketed"
+  ],
   "note": ""
  },
  {
   "id": "matthew",
   "author": "Matthew",
-  "author_group": "Matthew",
+  "author_group": "Synoptic gospels",
   "work": "Gospel of Matthew",
   "date_ce": 85,
   "date_sigma": 15,
@@ -831,12 +853,13 @@
    "ουρανων"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
   "id": "luke",
   "author": "Luke",
-  "author_group": "Luke",
+  "author_group": "Synoptic gospels",
   "work": "Gospel of Luke",
   "date_ce": 90,
   "date_sigma": 25,
@@ -853,6 +876,7 @@
    "σαμαρ"
   ],
   "must_not": [],
+  "drop": [],
   "note": "v5: 120 +/- 30"
  },
  {
@@ -875,6 +899,9 @@
    "λαζαρ"
   ],
   "must_not": [],
+  "drop": [
+   "bracketed"
+  ],
   "note": ""
  },
  {
@@ -897,6 +924,7 @@
    "ευρυσθ"
   ],
   "must_not": [],
+  "drop": [],
   "note": "v5: -150"
  },
  {
@@ -904,7 +932,7 @@
   "author": "Chariton",
   "author_group": "Chariton",
   "work": "Callirhoe",
-  "date_ce": 100,
+  "date_ce": 75,
   "date_sigma": 40,
   "grade": "B",
   "genre": "prose_narrative",
@@ -921,6 +949,7 @@
   "must_not": [
    "πλατων"
   ],
+  "drop": [],
   "note": "v5 had Alcinous"
  },
  {
@@ -1008,6 +1037,7 @@
    "κατων"
   ],
   "must_not": [],
+  "drop": [],
   "note": "v5 had pseudo-Plutarchan proverbs"
  },
  {
@@ -1049,6 +1079,7 @@
    "επικουρ"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -1071,7 +1102,11 @@
    "βορυσθεν"
   ],
   "must_not": [],
-  "note": "includes two speeches usually given to Favorinus (37, 64)"
+  "drop": [
+   "speech37",
+   "speech64"
+  ],
+  "note": "omits two speeches usually given to Favorinus (37, 64)"
  },
  {
   "id": "epictetus",
@@ -1093,6 +1128,7 @@
    "φαντασι"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -1115,6 +1151,7 @@
    "δαρει"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -1122,8 +1159,8 @@
   "author": "Ignatius",
   "author_group": "Ignatius",
   "work": "Seven letters",
-  "date_ce": 110,
-  "date_sigma": 15,
+  "date_ce": 120,
+  "date_sigma": 30,
   "grade": "B",
   "genre": "letters",
   "register": "Koine",
@@ -1137,6 +1174,7 @@
    "ιησου"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -1159,6 +1197,7 @@
    "θερσανδρ"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -1174,16 +1213,9 @@
   "repo": "perseus",
   "textgroup": "tlg0551",
   "works": [
-   "tlg002",
-   "tlg003",
-   "tlg004",
-   "tlg005",
-   "tlg006",
    "tlg007",
    "tlg008",
    "tlg009",
-   "tlg010",
-   "tlg011",
    "tlg012",
    "tlg013",
    "tlg014",
@@ -1194,6 +1226,7 @@
    "μιθριδατ"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -1216,6 +1249,7 @@
    "αγαλμα"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
@@ -1223,7 +1257,7 @@
   "author": "Lucian",
   "author_group": "Lucian",
   "work": "True History and narrative works",
-  "date_ce": 165,
+  "date_ce": 170,
   "date_sigma": 15,
   "grade": "A",
   "genre": "prose_narrative",
@@ -1234,15 +1268,14 @@
    "tlg012",
    "tlg031",
    "tlg038",
-   "tlg042",
    "tlg044"
   ],
   "must": [
-   "περεγριν",
    "ενδυμιων"
   ],
   "must_not": [],
-  "note": "v5 had the Phalaris"
+  "drop": [],
+  "note": "v5 had the Phalaris. Peregrinus left out: the source file is corrupt"
  },
  {
   "id": "aristides_sacred",
@@ -1269,6 +1302,7 @@
    "περγαμ"
   ],
   "must_not": [],
+  "drop": [],
   "note": "v5 had the hymn to Zeus"
  },
  {
@@ -1293,6 +1327,7 @@
   "must_not": [
    "ατομ"
   ],
+  "drop": [],
   "note": "v5 had Epicurus, Letter to Herodotus"
  },
  {
@@ -1315,6 +1350,7 @@
    "ασκληπιαδ"
   ],
   "must_not": [],
+  "drop": [],
   "note": "v5 had De usu partium"
  },
  {
@@ -1337,6 +1373,7 @@
    "βασιλειδ"
   ],
   "must_not": [],
+  "drop": [],
   "note": "v5 had the Paedagogus"
  },
  {
@@ -1359,14 +1396,15 @@
    "αλεξανδρ"
   ],
   "must_not": [],
+  "drop": [],
   "note": "v5 labelled Koine"
  },
  {
   "id": "cassius_dio",
   "author": "Cassius Dio",
   "author_group": "Cassius Dio",
-  "work": "Roman History 36-55",
-  "date_ce": 222,
+  "work": "Roman History 36-55.9",
+  "date_ce": 218,
   "date_sigma": 12,
   "grade": "A",
   "genre": "prose_history",
@@ -1381,6 +1419,9 @@
    "τιβερι"
   ],
   "must_not": [],
+  "drop": [
+   "arg"
+  ],
   "note": ""
  },
  {
@@ -1403,6 +1444,9 @@
    "ζηνων"
   ],
   "must_not": [],
+  "drop": [
+   "epicurus"
+  ],
   "note": ""
  },
  {
@@ -1426,6 +1470,7 @@
    "σοφιστ"
   ],
   "must_not": [],
+  "drop": [],
   "note": "v5 had the Life of Apollonius"
  },
  {
@@ -1448,16 +1493,17 @@
    "ψυχ"
   ],
   "must_not": [],
+  "drop": [],
   "note": ""
  },
  {
   "id": "porphyry_pythagoras",
   "author": "Porphyry",
-  "author_group": "Porphyry",
+  "author_group": "Pythagorean lives",
   "work": "Life of Pythagoras",
   "date_ce": 285,
   "date_sigma": 20,
-  "grade": "A",
+  "grade": "B",
   "genre": "prose_history",
   "register": "Koine",
   "repo": "first1k",
@@ -1470,17 +1516,18 @@
    "σαμο"
   ],
   "must_not": [],
+  "drop": [],
   "note": "v5 named the Life of Plotinus but had De abstinentia; the former is in neither repository"
  },
  {
   "id": "iamblichus",
   "author": "Iamblichus",
-  "author_group": "Iamblichus",
+  "author_group": "Pythagorean lives",
   "work": "On the Pythagorean Life",
   "date_ce": 300,
   "date_sigma": 15,
   "grade": "A",
-  "genre": "prose_philosophy",
+  "genre": "prose_history",
   "register": "Koine",
   "repo": "first1k",
   "textgroup": "tlg2023",
@@ -1492,6 +1539,9 @@
    "μιλων"
   ],
   "must_not": [],
+  "drop": [
+   "chapter0"
+  ],
   "note": ""
  },
  {
@@ -1514,13 +1564,17 @@
    "κωνσταντιν"
   ],
   "must_not": [],
+  "drop": [
+   "q",
+   "arg"
+  ],
   "note": ""
  },
  {
   "id": "libanius",
   "author": "Libanius",
   "author_group": "Libanius",
-  "work": "Orations",
+  "work": "Orations 1-11, 26-64",
   "date_ce": 375,
   "date_sigma": 20,
   "grade": "A",
@@ -1534,6 +1588,9 @@
    "ιουλιαν"
   ],
   "must_not": [],
-  "note": "v5 had the letters. Date is the middle of his output, c. 350-393"
+  "drop": [
+   "sigla"
+  ],
+  "note": "v5 had the letters. Date is the middle of his output, c. 350-393. Or. 12-25 are not in the repository"
  }
 ]

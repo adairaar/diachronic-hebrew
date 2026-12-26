@@ -6,8 +6,8 @@
   ],
   "balanced_acc_loo": 0.8949987076764021,
   "balanced_acc_blocked": 0.8855647454122513,
-  "p_blocked": 0.004975124378109453,
-  "null_blocked_median": 0.5016053228201116,
+  "p_blocked": 0.000999000999000999,
+  "null_blocked_median": 0.5018009409734762,
   "within_first": [
    0.6745985115550333,
    0.7406609195402298
@@ -15,7 +15,8 @@
   "within_second": [
    0.7650829562594268,
    0.8628526645768024
-  ]
+  ],
+  "p_holm": 0.00999000999000999
  },
  "D vs P": {
   "n": [
@@ -24,8 +25,8 @@
   ],
   "balanced_acc_loo": 0.913356504468719,
   "balanced_acc_blocked": 0.8681727904667329,
-  "p_blocked": 0.004975124378109453,
-  "null_blocked_median": 0.49528133903133903,
+  "p_blocked": 0.000999000999000999,
+  "null_blocked_median": 0.4774038461538461,
   "within_first": [
    0.5858085664335664,
    0.6704545454545454
@@ -33,7 +34,8 @@
   "within_second": [
    0.6745985115550333,
    0.7406609195402298
-  ]
+  ],
+  "p_holm": 0.00999000999000999
  },
  "D vs JE": {
   "n": [
@@ -42,8 +44,8 @@
   ],
   "balanced_acc_loo": 0.9388968997837058,
   "balanced_acc_blocked": 0.9388968997837058,
-  "p_blocked": 0.004975124378109453,
-  "null_blocked_median": 0.4799590894320501,
+  "p_blocked": 0.000999000999000999,
+  "null_blocked_median": 0.4793366090559217,
   "within_first": [
    0.5858085664335664,
    0.6704545454545454
@@ -51,7 +53,8 @@
   "within_second": [
    0.7650829562594268,
    0.8628526645768024
-  ]
+  ],
+  "p_holm": 0.00999000999000999
  },
  "H vs P in Leviticus": {
   "n": [
@@ -60,8 +63,8 @@
   ],
   "balanced_acc_loo": 0.9583333333333333,
   "balanced_acc_blocked": 0.7976190476190477,
-  "p_blocked": 0.01990049751243781,
-  "null_blocked_median": 0.36515151515151517,
+  "p_blocked": 0.012987012987012988,
+  "null_blocked_median": 0.38636363636363635,
   "within_first": [
    null,
    null
@@ -69,7 +72,8 @@
   "within_second": [
    0.6071428571428571,
    0.759090909090909
-  ]
+  ],
+  "p_holm": 0.06493506493506494
  },
  "D code vs frame": {
   "n": [
@@ -78,8 +82,8 @@
   ],
   "balanced_acc_loo": 0.920807453416149,
   "balanced_acc_blocked": 0.8136645962732919,
-  "p_blocked": 0.024875621890547265,
-  "null_blocked_median": 0.3958333333333333,
+  "p_blocked": 0.02197802197802198,
+  "null_blocked_median": 0.40166666666666667,
   "within_first": [
    null,
    null
@@ -87,7 +91,8 @@
   "within_second": [
    0.375,
    0.5583333333333333
-  ]
+  ],
+  "p_holm": 0.06593406593406594
  },
  "Jeremiah prose vs oracles": {
   "n": [
@@ -96,8 +101,8 @@
   ],
   "balanced_acc_loo": 0.930952380952381,
   "balanced_acc_blocked": 0.930952380952381,
-  "p_blocked": 0.009950248756218905,
-  "null_blocked_median": 0.4994047619047619,
+  "p_blocked": 0.004995004995004995,
+  "null_blocked_median": 0.513095238095238,
   "within_first": [
    0.47619047619047616,
    0.6527777777777778
@@ -105,7 +110,8 @@
   "within_second": [
    0.6743589743589744,
    0.9444444444444444
-  ]
+  ],
+  "p_holm": 0.02997002997002997
  },
  "Isaiah 1-39 vs 40-55": {
   "n": [
@@ -114,8 +120,8 @@
   ],
   "balanced_acc_loo": 1.0,
   "balanced_acc_blocked": 0.9545454545454546,
-  "p_blocked": 0.009950248756218905,
-  "null_blocked_median": 0.36538461538461536,
+  "p_blocked": 0.012987012987012988,
+  "null_blocked_median": 0.3793706293706294,
   "within_first": [
    0.42206477732793524,
    0.5297619047619048
@@ -123,7 +129,8 @@
   "within_second": [
    null,
    null
-  ]
+  ],
+  "p_holm": 0.06493506493506494
  },
  "Isaiah 40-55 vs 56-66": {
   "n": [
@@ -132,8 +139,8 @@
   ],
   "balanced_acc_loo": 0.8831168831168831,
   "balanced_acc_blocked": 0.36363636363636365,
-  "p_blocked": 0.3781094527363184,
-  "null_blocked_median": 0.20833333333333334,
+  "p_blocked": 0.4255744255744256,
+  "null_blocked_median": 0.3333333333333333,
   "within_first": [
    null,
    null
@@ -141,7 +148,8 @@
   "within_second": [
    null,
    null
-  ]
+  ],
+  "p_holm": 0.4255744255744256
  },
  "Isaiah 40-55 vs Ezekiel": {
   "n": [
@@ -150,8 +158,8 @@
   ],
   "balanced_acc_loo": 1.0,
   "balanced_acc_blocked": 0.9901960784313726,
-  "p_blocked": 0.01990049751243781,
-  "null_blocked_median": 0.4210680016687526,
+  "p_blocked": 0.001998001998001998,
+  "null_blocked_median": 0.4205673758865248,
   "within_first": [
    null,
    null
@@ -159,7 +167,8 @@
   "within_second": [
    0.7119047619047619,
    0.7839285714285714
-  ]
+  ],
+  "p_holm": 0.013986013986013986
  },
  "Chronicles vs Nehemiah": {
   "n": [
@@ -168,8 +177,8 @@
   ],
   "balanced_acc_loo": 0.8188405797101449,
   "balanced_acc_blocked": 0.6565217391304348,
-  "p_blocked": 0.04975124378109453,
-  "null_blocked_median": 0.42857142857142855,
+  "p_blocked": 0.03996003996003996,
+  "null_blocked_median": 0.4357142857142857,
   "within_first": [
    0.7703735144312394,
    0.8214285714285714
@@ -177,11 +186,12 @@
   "within_second": [
    null,
    null
-  ]
+  ],
+  "p_holm": 0.07992007992007992
  },
  "pre- vs post-586 prophecy, whole books held out": {
   "books_correct": 0.5882352941176471,
-  "p": 0.22977022977022976,
+  "p": 0.23276723276723277,
   "null_median": 0.47058823529411764
  }
 }
