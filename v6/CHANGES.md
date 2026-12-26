@@ -22,4 +22,7 @@
 12. Some results came from a Bayesian model the paper said had been removed.
 13. Greek texts were held out one at a time, leaving other works by the same author in training.
 
-**Not carried over:** the separate archaizing-detection tests, the interval widths, the residual-authorship figure and the Isaiah 36-39 analysis. They have not been redone.
+14. Imitators were said to be undetectable. The test compared them with all other texts, late ones included, read scores
+    well below .5 as failure, and never tried a trained classifier. Redone, the result reverses (`RESULTS.md`, section 10).
+
+**Not carried over:** the interval widths, the residual-authorship figure and the Isaiah 36-39 analysis. They have not been redone.

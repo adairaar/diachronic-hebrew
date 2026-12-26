@@ -53,3 +53,8 @@ was never coded and is left out. The codes were assigned after seeing the versio
 ## Limits known in advance
 The seven pairs come from general knowledge of Atticism. Copyists and modern editors have regularized exactly
 these spellings. Greek prose in the original says nothing directly about Hebrew verse.
+
+## Amendments, made after the first run
+- The word lists for two pairs let in false matches (Αἰγινήτης under γίνομαι; Συρακούσιοι, Σύλλας, Συρία and ξύλον under
+  σύν/ξύν). Corrected and rerun. First run: mixture AUC .833, p .0032; density .526, p .85.
+- Robustness checks on the mixture result were added (dropping each pair, each author, Herodotus).

@@ -1,7 +1,7 @@
 # Version 6: corrected analysis
 
 This replaces `../v5`, which was submitted to PLOS ONE in August 2026 and withdrawn in December 2026 before review.
-**Do not use v5's Greek corpus or its numbers.** `CHANGES.md` says what was wrong; `PLAN.md` says what was planned
+**Do not use v5's Greek corpus or its numbers.** `CHANGES.md` says what was wrong; `PLAN.md` (and `PLAN_ARCHAIZING.md`) says what was planned
 in advance and what was amended after seeing results; `RESULTS.md` has the findings.
 
 | File | What it does |
@@ -11,7 +11,7 @@ in advance and what was amended after seeing results; `RESULTS.md` has the findi
 | `corpus/identity_check.csv` | The check: catalogue title, signature words, opening words, overlap with other texts |
 | `hebrew_extract.py` | Measures 25 biblical books, the Pentateuchal sources and the histories from BHSA 2021 |
 | `core.py` | All statistics; run it alone for a self-test against a slow, direct implementation |
-| `run_greek.py`, `run_hebrew.py`, `run_extra.py` | The analyses; each writes to `results/` |
+| `run_greek.py`, `run_hebrew.py`, `run_extra.py`, `run_archaizing.py` | The analyses; each writes to `results/` |
 | `make_results.py` | Writes `RESULTS.md` from `results/` |
 | `figures.py` | Five figures, drawn only from `results/` |
 

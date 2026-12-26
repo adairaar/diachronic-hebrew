@@ -132,3 +132,32 @@ Curves fitted to the Hebrew books alone put 80% detection anywhere from 46 to 32
 ## 9. Archaizing
 
 A model trained on non-Atticizing texts dates the 13 Atticizing texts 202 years too early on average, but dates ordinary texts of the same period 101 years too early as well. Allowing for that, the difference is 89 years with a 95% interval of -23 to 221, so it is not established.
+
+## 10. Can known imitators be told from genuinely old texts?
+
+Planned in `PLAN_ARCHAIZING.md`. 12 Atticizing authors against 13 Classical ones. AUC is the chance that a random imitator scores higher than a random old author; .5 means no difference.
+
+| Whole works | AUC (95%) | p | corrected p |
+|---|---|---|---|
+| **Mixture** of older and later forms | 0.87 (0.71 to 0.98) | 0.0013 | 0.006 |
+| **Density** of older forms | 0.53 (0.29 to 0.74) | 0.8047 | 0.80 |
+| Channel gap (v5 statistic) | 0.81 (0.60 to 0.98) | 0.0073 | 0.026 |
+| Incoherence (v5 statistic) | 0.06 (0.00 to 0.17) | 0.0003 | 0.002 |
+| Dispersion (v5 statistic) | 0.39 (0.17 to 0.62) | 0.3759 | 0.752 |
+| Misfit (v5 statistic) | 0.19 (0.03 to 0.38) | 0.0065 | 0.026 |
+
+Version 5 reported that imitators could not be detected. **That was wrong.** Whole works by imitators mix older and later forms more than the genuinely old do. The result holds when any one pair of forms (0.81 to 0.89) or any one author is dropped. It does not single out imitation: ordinary Koine of the same period is just as mixed (AUC 0.51). Nor does it catch everyone: 7 of 12 imitators are no more mixed than the most mixed old author. Density shows no difference, though the interval is wide.
+
+Three of the four v5 statistics do separate the groups, but two of them in the direction opposite to the one v5 expected: the imitators' evidence is more coherent, not less.
+
+| Other procedures | whole works | about 228 words (the Song of the Sea) |
+|---|---|---|
+| Mixture, AUC | 0.87 | 0.57 |
+| Classifier shown other known imitators, AUC | 0.92 (p 0.001) | 0.76 |
+| The same, grammar features only | 0.82 | 0.66 |
+| Imitators taken for old when compared with an early and a late corpus | 33% | 43% |
+| Genuinely old texts taken for old by the same procedure | 92% | 75% |
+
+Displacement: imitators are dated earlier than ordinary contemporaries, but not clearly so (p 0.053). It grows with strictness of imitation (rho -0.69, p 0.016; medians -136, -83, +47 years from strict to loose), but the strictness codes were assigned after the v5 displacements were seen, so this is a hypothesis.
+
+Limits: the seven pairs of forms come from general knowledge of Atticism; copyists and editors have regularized these spellings; Greek prose says nothing directly about Hebrew verse.

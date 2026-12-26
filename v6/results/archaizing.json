@@ -1,0 +1,1067 @@
+{
+ "T1": {
+  "channel gap": {
+   "vs_old": {
+    "auc": 0.8076923076923077,
+    "ci95": [
+     0.5961538461538461,
+     0.9807692307692307
+    ],
+    "p": 0.0073,
+    "n": [
+     12,
+     13
+    ],
+    "median": [
+     10.584732574625775,
+     -130.41785104945546
+    ]
+   },
+   "vs_all_others": {
+    "auc": 0.5570175438596491,
+    "ci95": [
+     0.40350877192982454,
+     0.7105263157894737
+    ],
+    "p": 0.5606,
+    "n": [
+     12,
+     38
+    ],
+    "median": [
+     10.584732574625775,
+     -4.66326888082579
+    ]
+   },
+   "vs_old_13_passages": {
+    "auc": 0.8269230769230769,
+    "ci95": [
+     0.6153846153846154,
+     1.0
+    ],
+    "p": 0.0039,
+    "n": [
+     12,
+     13
+    ],
+    "median": [
+     9.181193318164329,
+     -124.23795299157881
+    ]
+   }
+  },
+  "incoherence": {
+   "vs_old": {
+    "auc": 0.0641025641025641,
+    "ci95": [
+     0.0,
+     0.17307692307692307
+    ],
+    "p": 0.0003,
+    "n": [
+     12,
+     13
+    ],
+    "median": [
+     60.25842195794536,
+     199.67920616506535
+    ]
+   },
+   "vs_all_others": {
+    "auc": 0.23903508771929824,
+    "ci95": [
+     0.11403508771929824,
+     0.3815789473684211
+    ],
+    "p": 0.0057,
+    "n": [
+     12,
+     38
+    ],
+    "median": [
+     60.25842195794536,
+     153.41096469005186
+    ]
+   },
+   "vs_old_13_passages": {
+    "auc": 0.05128205128205128,
+    "ci95": [
+     0.0,
+     0.15384615384615385
+    ],
+    "p": 0.0002,
+    "n": [
+     12,
+     13
+    ],
+    "median": [
+     86.95908343856962,
+     197.32280455974606
+    ]
+   }
+  },
+  "dispersion": {
+   "vs_old": {
+    "auc": 0.391025641025641,
+    "ci95": [
+     0.16666666666666666,
+     0.6217948717948718
+    ],
+    "p": 0.3759,
+    "n": [
+     12,
+     13
+    ],
+    "median": [
+     166.90941607631424,
+     179.86350331980364
+    ]
+   },
+   "vs_all_others": {
+    "auc": 0.506578947368421,
+    "ci95": [
+     0.3201754385964912,
+     0.6885964912280702
+    ],
+    "p": 0.9558,
+    "n": [
+     12,
+     38
+    ],
+    "median": [
+     166.90941607631424,
+     165.99057467823505
+    ]
+   },
+   "vs_old_13_passages": {
+    "auc": 0.358974358974359,
+    "ci95": [
+     0.15384615384615385,
+     0.5833333333333334
+    ],
+    "p": 0.2432,
+    "n": [
+     12,
+     13
+    ],
+    "median": [
+     135.39953762182938,
+     151.92361862485558
+    ]
+   }
+  },
+  "misfit": {
+   "vs_old": {
+    "auc": 0.1858974358974359,
+    "ci95": [
+     0.03205128205128205,
+     0.3782051282051282
+    ],
+    "p": 0.0065,
+    "n": [
+     12,
+     13
+    ],
+    "median": [
+     0.8089483078788606,
+     0.9569023042782486
+    ]
+   },
+   "vs_all_others": {
+    "auc": 0.18640350877192982,
+    "ci95": [
+     0.0766995614035088,
+     0.3201754385964912
+    ],
+    "p": 0.0007,
+    "n": [
+     12,
+     38
+    ],
+    "median": [
+     0.8089483078788606,
+     1.0212863570656885
+    ]
+   },
+   "vs_old_13_passages": {
+    "auc": 0.19230769230769232,
+    "ci95": [
+     0.03205128205128205,
+     0.391025641025641
+    ],
+    "p": 0.0076,
+    "n": [
+     12,
+     13
+    ],
+    "median": [
+     0.8427194863700621,
+     0.9891716250136084
+    ]
+   }
+  }
+ },
+ "T2": {
+  "mixture": {
+   "auc": 0.8717948717948718,
+   "ci95": [
+    0.7113782051282052,
+    0.9807692307692307
+   ],
+   "p": 0.0013,
+   "n": [
+    12,
+    13
+   ],
+   "median": [
+    0.2591170305504015,
+    0.0842818352587426
+   ]
+  },
+  "density": {
+   "auc": 0.532051282051282,
+   "ci95": [
+    0.2948717948717949,
+    0.7435897435897436
+   ],
+   "p": 0.8047,
+   "n": [
+    12,
+    13
+   ],
+   "median": [
+    0.6271119752444156,
+    0.6523809523809524
+   ]
+  },
+  "density vs late Koine": {
+   "auc": 0.9333333333333333,
+   "ci95": [
+    0.8375,
+    1.0
+   ],
+   "p": 0.0001,
+   "n": [
+    12,
+    20
+   ],
+   "median": [
+    0.6271119752444156,
+    0.27795181542593284
+   ]
+  },
+  "per_pair": {
+   "\u03c4\u03c4/\u03c3\u03c3": {
+    "mixture": {
+     "auc": 0.8717948717948718,
+     "ci95": [
+      0.7018429487179487,
+      1.0
+     ],
+     "p": 0.004,
+     "n": [
+      12,
+      13
+     ],
+     "median": [
+      0.14619506701175053,
+      0.0
+     ]
+    },
+    "old_form_share": {
+     "old": 0.996039603960396,
+     "imitators": 0.9558279569892474,
+     "koine": 0.6009297938283251
+    }
+   },
+   "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": {
+    "mixture": {
+     "auc": 0.7762237762237763,
+     "ci95": [
+      0.5874125874125874,
+      0.9405594405594405
+     ],
+     "p": 0.009,
+     "n": [
+      11,
+      13
+     ],
+     "median": [
+      0.22130389293898023,
+      0.0
+     ]
+    },
+    "old_form_share": {
+     "old": 1.0,
+     "imitators": 0.7857142857142857,
+     "koine": 0.03314917127071823
+    }
+   },
+   "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": {
+    "mixture": {
+     "auc": 0.75,
+     "ci95": [
+      0.6,
+      0.9
+     ],
+     "p": 0.034,
+     "n": [
+      10,
+      9
+     ],
+     "median": [
+      0.05916897506925208,
+      0.0
+     ]
+    },
+    "old_form_share": {
+     "old": 1.0,
+     "imitators": 0.8095238095238095,
+     "koine": 0.05555555555555555
+    }
+   },
+   "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": {
+    "mixture": {
+     "auc": 0.6538461538461539,
+     "ci95": [
+      0.42620192307692306,
+      0.8493589743589743
+     ],
+     "p": 0.18,
+     "n": [
+      12,
+      13
+     ],
+     "median": [
+      0.009514676068571037,
+      0.004672871567331582
+     ]
+    },
+    "old_form_share": {
+     "old": 0.00117096018735363,
+     "imitators": 0.0023860368457874455,
+     "koine": 8.94134477825465e-05
+    }
+   },
+   "\u03b5\u03c3/\u03b5\u03b9\u03c3": {
+    "mixture": {
+     "auc": 0.7403846153846154,
+     "ci95": [
+      0.5256410256410257,
+      0.907051282051282
+     ],
+     "p": 0.039,
+     "n": [
+      12,
+      13
+     ],
+     "median": [
+      0.03562773311512181,
+      0.013201175387044427
+     ]
+    },
+    "old_form_share": {
+     "old": 0.0033112582781456954,
+     "imitators": 0.14042862631030129,
+     "koine": 0.0014730741366819609
+    }
+   },
+   "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": {
+    "mixture": {
+     "auc": 0.5227272727272727,
+     "ci95": [
+      0.2727272727272727,
+      0.7727272727272727
+     ],
+     "p": 0.87,
+     "n": [
+      10,
+      11
+     ],
+     "median": [
+      0.4973432566431284,
+      0.426360175647925
+     ]
+    },
+    "old_form_share": {
+     "old": 0.8235294117647058,
+     "imitators": 0.853595122825892,
+     "koine": 0.2991435835675097
+    }
+   },
+   "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": {
+    "mixture": {
+     "auc": 0.6055555555555555,
+     "ci95": [
+      0.3443055555555556,
+      0.8555555555555555
+     ],
+     "p": 0.453,
+     "n": [
+      10,
+      9
+     ],
+     "median": [
+      0.0647262708952327,
+      0.0
+     ]
+    },
+    "old_form_share": {
+     "old": 1.0,
+     "imitators": 0.9834418457648546,
+     "koine": 0.922675026123302
+    }
+   }
+  },
+  "shares": {
+   "herodotus": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 0.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 0.0,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.002,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.985,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.637,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": null
+   },
+   "thucydides": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 1.0,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.996,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.99,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 1.0,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 0.988
+   },
+   "xenophon_anabasis": {
+    "\u03c4\u03c4/\u03c3\u03c3": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 1.0,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.141,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.007,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.769,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 1.0
+   },
+   "xenophon_hellenica": {
+    "\u03c4\u03c4/\u03c3\u03c3": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 1.0,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.0,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.0,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.963,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 0.99
+   },
+   "lysias": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.994,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 1.0,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.0,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.003,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 1.0,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": null
+   },
+   "andocides": {
+    "\u03c4\u03c4/\u03c3\u03c3": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 1.0,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.0,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.0,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": null,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": null
+   },
+   "isocrates": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.996,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 1.0,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.0,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.0,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.947,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 1.0
+   },
+   "demosthenes": {
+    "\u03c4\u03c4/\u03c3\u03c3": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 1.0,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.0,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.0,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.817,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 0.75
+   },
+   "aeschines": {
+    "\u03c4\u03c4/\u03c3\u03c3": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 1.0,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.002,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.0,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.824,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 1.0
+   },
+   "hyperides": {
+    "\u03c4\u03c4/\u03c3\u03c3": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": null,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.0,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.0,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": null,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": null
+   },
+   "aeneas_tacticus": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.299,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 0.978,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": null,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.016,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.017,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.062,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 0.882
+   },
+   "plato_republic": {
+    "\u03c4\u03c4/\u03c3\u03c3": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 1.0,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.002,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.0,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.956,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 1.0
+   },
+   "plato_laws": {
+    "\u03c4\u03c4/\u03c3\u03c3": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 1.0,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.0,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.003,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.962,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 1.0
+   },
+   "aristotle_ethics": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.997,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 0.008,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": null,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.0,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.01,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": null,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 1.0
+   },
+   "aristotle_politics": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.993,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 0.426,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": null,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.0,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.0,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.538,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 1.0
+   },
+   "theophrastus_characters": {
+    "\u03c4\u03c4/\u03c3\u03c3": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": null,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": null,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.0,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.019,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": null,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": null
+   },
+   "theophrastus_plants": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.977,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 0.027,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": null,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.043,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.012,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.545,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 1.0
+   },
+   "dionysius_antiquities": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.957,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 0.063,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 0.152,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.0,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.002,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.558,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 0.956
+   },
+   "plutarch_lives": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.792,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 0.097,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 0.063,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.001,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.001,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.653,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 0.996
+   },
+   "plutarch_moralia": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.798,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 0.976,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 1.0,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.004,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.008,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.628,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 0.991
+   },
+   "dio_chrysostom": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.982,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 0.997,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 1.0,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.168,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.004,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.677,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 0.973
+   },
+   "arrian_anabasis": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.202,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 0.91,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 0.833,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.833,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.915,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.949,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 1.0
+   },
+   "pausanias": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.033,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 0.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 0.0,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.002,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.996,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.828,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 0.952
+   },
+   "lucian": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.848,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 0.523,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 0.786,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.0,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.244,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.889,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 1.0
+   },
+   "aristides_sacred": {
+    "\u03c4\u03c4/\u03c3\u03c3": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 1.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 1.0,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.004,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.0,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": null,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 0.93
+   },
+   "maximus_tyre": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.974,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 0.786,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": null,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.174,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.036,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.879,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 1.0
+   },
+   "aelian": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.994,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 0.0,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": null,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.0,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.97,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.462,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": null
+   },
+   "cassius_dio": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.684,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 0.976,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 1.0,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.0,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.986,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 1.0,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 0.994
+   },
+   "philostratus_sophists": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.986,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": null,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 1.0,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.721,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.977,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": null,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": null
+   },
+   "libanius": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.955,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 0.796,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 0.417,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.002,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.003,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.966,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 0.913
+   }
+  },
+  "robustness": {
+   "drop_each_pair": {
+    "\u03c4\u03c4/\u03c3\u03c3": 0.8589743589743589,
+    "\u03b3\u03b9\u03b3\u03bd\u03bf\u03bc\u03b1\u03b9/\u03b3\u03b9\u03bd\u03bf\u03bc\u03b1\u03b9": 0.8717948717948718,
+    "\u03b3\u03b9\u03b3\u03bd\u03c9\u03c3\u03ba\u03c9/\u03b3\u03b9\u03bd\u03c9\u03c3\u03ba\u03c9": 0.8717948717948718,
+    "\u03be\u03c5\u03bd/\u03c3\u03c5\u03bd": 0.8141025641025641,
+    "\u03b5\u03c3/\u03b5\u03b9\u03c3": 0.8782051282051282,
+    "\u03b5\u03b8\u03b5\u03bb\u03c9/\u03b8\u03b5\u03bb\u03c9": 0.8910256410256411,
+    "\u03b5\u03c5\u03b8\u03c5\u03c3/\u03b5\u03c5\u03b8\u03b5\u03c9\u03c3": 0.8717948717948718
+   },
+   "drop_each_author": [
+    0.8601398601398601,
+    0.9097222222222222
+   ],
+   "old_authors": {
+    "Andocides": 0.0,
+    "Hyperides": 0.0,
+    "Lysias": 0.006,
+    "Thucydides": 0.014,
+    "Plato": 0.024,
+    "Isocrates": 0.031,
+    "Aeschines": 0.084,
+    "Xenophon": 0.1,
+    "Theophrastus": 0.129,
+    "Herodotus": 0.165,
+    "Aristotle": 0.175,
+    "Demosthenes": 0.193,
+    "Aeneas": 0.284
+   },
+   "imitators": {
+    "Aristides": 0.046,
+    "Pausanias": 0.129,
+    "Cassius Dio": 0.148,
+    "Aelian": 0.227,
+    "Dio Chrysostom": 0.234,
+    "Philostratus": 0.237,
+    "Plutarch": 0.281,
+    "Dionysius": 0.297,
+    "Maximus": 0.319,
+    "Libanius": 0.324,
+    "Arrian": 0.37,
+    "Lucian": 0.474
+   },
+   "imitators_no_more_mixed_than_the_most_mixed_old_author": 7,
+   "imitators_below_upper_quartile_of_old": 3,
+   "old_above_median_imitator": 1,
+   "without_herodotus": {
+    "auc": 0.8819444444444444,
+    "ci95": [
+     0.7361111111111112,
+     0.9861111111111112
+    ],
+    "p": 0.001,
+    "n": [
+     12,
+     12
+    ],
+    "median": [
+     0.2591170305504015,
+     0.05751411967156811
+    ]
+   },
+   "koine_after_30bce": {
+    "auc": 0.5147058823529411,
+    "ci95": [
+     0.29411764705882354,
+     0.7205882352941176
+    ],
+    "p": 0.91,
+    "n": [
+     12,
+     17
+    ],
+    "median": [
+     0.2591170305504015,
+     0.24843678171412478
+    ]
+   }
+  }
+ },
+ "holm": {
+  "incoherence": 0.0018,
+  "mixture": 0.0065,
+  "misfit": 0.026,
+  "channel gap": 0.026,
+  "dispersion": 0.7518,
+  "density": 0.8047
+ },
+ "T3": {
+  "all features": {
+   "old_side": {
+    "old": 0.9230769230769231,
+    "koine": 0.05,
+    "koine after 30 BCE": 0.058823529411764705,
+    "imitators": 0.3333333333333333
+   },
+   "median": {
+    "old": 0.945291895178884,
+    "koine": -0.010556704374299519,
+    "koine after 30 BCE": 0.06061238588427122,
+    "imitators": 0.4152975234634846
+   },
+   "imitators_vs_old": {
+    "auc": 0.0641025641025641,
+    "ci95": [
+     0.0,
+     0.17307692307692307
+    ],
+    "p": 0.0001,
+    "n": [
+     12,
+     13
+    ],
+    "median": [
+     0.4152975234634846,
+     0.945291895178884
+    ]
+   },
+   "imitators_vs_late_koine": {
+    "auc": 0.8480392156862745,
+    "ci95": [
+     0.6911764705882353,
+     0.9656862745098039
+    ],
+    "p": 0.0009,
+    "n": [
+     12,
+     17
+    ],
+    "median": [
+     0.4152975234634846,
+     0.06061238588427122
+    ]
+   },
+   "old_side_228_words": {
+    "old": 0.7502492877492878,
+    "koine after 30 BCE": 0.22266091219096334,
+    "imitators": 0.4291666666666667
+   },
+   "per_text": {
+    "herodotus": 0.7957828614694237,
+    "thucydides": 0.886470615191704,
+    "xenophon_anabasis": 0.992710502682893,
+    "xenophon_hellenica": 0.8978732876748752,
+    "lysias": 1.5719441932417606,
+    "andocides": 1.3662840447592282,
+    "isocrates": 1.0440556699215087,
+    "demosthenes": 1.367043270136334,
+    "aeschines": 0.7831752837776003,
+    "hyperides": 1.1084402654209722,
+    "aeneas_tacticus": 1.1266709311443088,
+    "plato_republic": 0.9362844726152447,
+    "plato_laws": 0.8210414181370285,
+    "aristotle_ethics": 0.6513814558670082,
+    "aristotle_politics": 0.6674328156038318,
+    "theophrastus_characters": 0.4937718575104963,
+    "theophrastus_plants": 0.4397699197829374,
+    "dionysius_antiquities": 0.25071860734772505,
+    "plutarch_lives": -0.08530882726122262,
+    "plutarch_moralia": 0.04858102732784317,
+    "dio_chrysostom": 0.6885782360927868,
+    "arrian_anabasis": 0.8064216603164598,
+    "pausanias": 0.38731946387287347,
+    "lucian": 0.30918204152260204,
+    "aristides_sacred": 0.44327558305409565,
+    "maximus_tyre": 0.33909944942231646,
+    "aelian": 0.3236824612770071,
+    "cassius_dio": 0.4459519399199787,
+    "philostratus_sophists": 0.7363106851194494,
+    "libanius": 0.6750201291459728
+   }
+  },
+  "grammar only": {
+   "old_side": {
+    "old": 0.9230769230769231,
+    "koine": 0.15,
+    "koine after 30 BCE": 0.17647058823529413,
+    "imitators": 0.3333333333333333
+   },
+   "median": {
+    "old": 0.9011099290898646,
+    "koine": -0.026127789500801055,
+    "koine after 30 BCE": 0.0036825404197211656,
+    "imitators": 0.31662826948702005
+   },
+   "imitators_vs_old": {
+    "auc": 0.16025641025641027,
+    "ci95": [
+     0.03205128205128205,
+     0.33974358974358976
+    ],
+    "p": 0.0034,
+    "n": [
+     12,
+     13
+    ],
+    "median": [
+     0.31662826948702005,
+     0.9011099290898646
+    ]
+   },
+   "imitators_vs_late_koine": {
+    "auc": 0.7205882352941176,
+    "ci95": [
+     0.5245098039215687,
+     0.8921568627450981
+    ],
+    "p": 0.0474,
+    "n": [
+     12,
+     17
+    ],
+    "median": [
+     0.31662826948702005,
+     0.0036825404197211656
+    ]
+   },
+   "old_side_228_words": {
+    "old": 0.600997150997151,
+    "koine after 30 BCE": 0.2761242540494459,
+    "imitators": 0.3958333333333333
+   },
+   "per_text": {
+    "herodotus": 0.5709884562501669,
+    "thucydides": 0.2149999197033367,
+    "xenophon_anabasis": 0.7965531242100723,
+    "xenophon_hellenica": 0.4962913717940476,
+    "lysias": 1.6208526225984037,
+    "andocides": 0.8070332301451477,
+    "isocrates": 1.2411968170274708,
+    "demosthenes": 0.9956237319839242,
+    "aeschines": 0.7910732721006445,
+    "hyperides": 0.8428835859305507,
+    "aeneas_tacticus": 1.2775725114971819,
+    "plato_republic": 1.7193448629817323,
+    "plato_laws": 2.4809481991734965,
+    "aristotle_ethics": 1.0917040720752782,
+    "aristotle_politics": 0.888490217111993,
+    "theophrastus_characters": 1.7589715071401497,
+    "theophrastus_plants": 0.04324835103957965,
+    "dionysius_antiquities": 0.0049222883593607525,
+    "plutarch_lives": -0.16472721943961055,
+    "plutarch_moralia": -0.047991925902628046,
+    "dio_chrysostom": 0.7988639088627826,
+    "arrian_anabasis": 0.6646559968084319,
+    "pausanias": 0.4368749476793528,
+    "lucian": -0.1385534250050855,
+    "aristides_sacred": 0.2375271588255498,
+    "maximus_tyre": 0.39572938014849024,
+    "aelian": 0.12119266505482773,
+    "cassius_dio": 0.23109987736399443,
+    "philostratus_sophists": 0.9870098139867124,
+    "libanius": 0.9772675573053757
+   }
+  }
+ },
+ "T4": {
+  "all features": {
+   "auc": 0.9150641025641025,
+   "same_genre_auc": 0.972972972972973,
+   "same_genre_pairs": 37,
+   "auc_228_words": 0.7638396957520092,
+   "authors": [
+    12,
+    13
+   ],
+   "p": 0.001,
+   "null_median": 0.5048076923076923
+  },
+  "grammar only": {
+   "auc": 0.8205128205128205,
+   "same_genre_auc": 0.7297297297297297,
+   "same_genre_pairs": 37,
+   "auc_228_words": 0.6585756314580942,
+   "authors": [
+    12,
+    13
+   ],
+   "p": 0.01,
+   "null_median": 0.5096153846153846
+  },
+  "words only": {
+   "auc": 0.9391025641025641,
+   "same_genre_auc": 0.9864864864864865,
+   "same_genre_pairs": 37,
+   "auc_228_words": 0.7351379072187141,
+   "authors": [
+    12,
+    13
+   ],
+   "p": null,
+   "null_median": null
+  },
+  "without Herodotus": {
+   "auc": 0.921875,
+   "same_genre_auc": 0.9666666666666667,
+   "same_genre_pairs": 30,
+   "auc_228_words": 0.7827758667599503,
+   "authors": [
+    12,
+    12
+   ],
+   "p": null,
+   "null_median": null
+  },
+  "imitators vs Koine after 30 BCE": {
+   "auc": 0.8385416666666666,
+   "same_genre_auc": 0.7890625,
+   "same_genre_pairs": 64,
+   "auc_228_words": 0.684768970630787,
+   "authors": [
+    12,
+    16
+   ],
+   "p": 0.013,
+   "null_median": 0.5060763888888888
+  }
+ },
+ "T5": {
+  "mixture, one window against another": 0.5703043475026508,
+  "density, one window against another": 0.5765169200303166,
+  "mixture, averaged over windows": {
+   "auc": 0.7564102564102564,
+   "ci95": [
+    0.5256410256410257,
+    0.9423076923076923
+   ],
+   "p": 0.0303,
+   "n": [
+    12,
+    13
+   ],
+   "median": [
+    0.08184393337619142,
+    0.01234567901234568
+   ]
+  }
+ },
+ "T6": {
+  "displacement_vs_contemporaries": {
+   "auc": 0.28431372549019607,
+   "ci95": [
+    0.10784313725490197,
+    0.4950980392156863
+   ],
+   "p": 0.0533,
+   "n": [
+    12,
+    17
+   ],
+   "median": [
+    -83.15333762042115,
+    23.698272812437033
+   ]
+  },
+  "strictness_spearman": -0.6870429186215167,
+  "strictness_p": 0.0156,
+  "median_by_strictness": {
+   "3": -135.66094789719818,
+   "2": -83.15333762042115,
+   "1": 46.80082287637111
+  },
+  "per_text": {
+   "dionysius_antiquities": -9.56217453598861,
+   "plutarch_lives": 55.54552561469892,
+   "plutarch_moralia": 38.0561201380433,
+   "dio_chrysostom": -139.7162274956388,
+   "arrian_anabasis": -130.53356470320966,
+   "pausanias": -79.32041898227746,
+   "lucian": -67.3096915486626,
+   "aristides_sacred": -52.60766868101673,
+   "maximus_tyre": -96.64754875799886,
+   "aelian": -74.22434778444466,
+   "cassius_dio": -86.98625625856485,
+   "philostratus_sophists": -140.7883310911867,
+   "libanius": -292.2714278393241
+  },
+  "ordinary_contemporaries_median": 9.94071768749139
+ }
+}
