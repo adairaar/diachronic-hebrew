@@ -1,0 +1,1539 @@
+[
+ {
+  "id": "herodotus",
+  "author": "Herodotus",
+  "author_group": "Herodotus",
+  "work": "Histories",
+  "date_ce": -440,
+  "date_sigma": 20,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Classical",
+  "repo": "perseus",
+  "textgroup": "tlg0016",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "κροισ",
+   "ξερξ"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "thucydides",
+  "author": "Thucydides",
+  "author_group": "Thucydides",
+  "work": "History",
+  "date_ce": -410,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Classical",
+  "repo": "perseus",
+  "textgroup": "tlg0003",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "πελοποννησ",
+   "βρασιδ"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "xenophon_anabasis",
+  "author": "Xenophon",
+  "author_group": "Xenophon",
+  "work": "Anabasis",
+  "date_ce": -370,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Classical",
+  "repo": "perseus",
+  "textgroup": "tlg0032",
+  "works": [
+   "tlg006"
+  ],
+  "must": [
+   "κλεαρχ",
+   "σευθ"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "xenophon_hellenica",
+  "author": "Xenophon",
+  "author_group": "Xenophon",
+  "work": "Hellenica",
+  "date_ce": -355,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Classical",
+  "repo": "perseus",
+  "textgroup": "tlg0032",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "αγησιλα",
+   "θηραμεν"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "lysias",
+  "author": "Lysias",
+  "author_group": "Lysias",
+  "work": "Orations 1, 3-5, 7, 10, 12-19, 21-34",
+  "date_ce": -390,
+  "date_sigma": 20,
+  "grade": "A",
+  "genre": "prose_oratory",
+  "register": "Classical",
+  "repo": "perseus",
+  "textgroup": "tlg0540",
+  "works": [
+   "tlg001",
+   "tlg003",
+   "tlg004",
+   "tlg005",
+   "tlg007",
+   "tlg010",
+   "tlg012",
+   "tlg013",
+   "tlg014",
+   "tlg015",
+   "tlg016",
+   "tlg017",
+   "tlg018",
+   "tlg019",
+   "tlg021",
+   "tlg022",
+   "tlg023",
+   "tlg024",
+   "tlg025",
+   "tlg026",
+   "tlg027",
+   "tlg028",
+   "tlg029",
+   "tlg030",
+   "tlg031",
+   "tlg032",
+   "tlg033",
+   "tlg034"
+  ],
+  "must": [
+   "ερατοσθεν",
+   "αγορατ"
+  ],
+  "must_not": [],
+  "note": "omitted as spurious, doubtful or an epitome: 2, 6, 8, 9, 11, 20"
+ },
+ {
+  "id": "andocides",
+  "author": "Andocides",
+  "author_group": "Andocides",
+  "work": "Orations 1-3",
+  "date_ce": -400,
+  "date_sigma": 20,
+  "grade": "A",
+  "genre": "prose_oratory",
+  "register": "Classical",
+  "repo": "perseus",
+  "textgroup": "tlg0027",
+  "works": [
+   "tlg001",
+   "tlg002",
+   "tlg003"
+  ],
+  "must": [
+   "μυστηρι",
+   "ανδοκιδ"
+  ],
+  "must_not": [],
+  "note": "4 omitted as spurious"
+ },
+ {
+  "id": "isocrates",
+  "author": "Isocrates",
+  "author_group": "Isocrates",
+  "work": "Orations (without To Demonicus and the letters)",
+  "date_ce": -375,
+  "date_sigma": 20,
+  "grade": "A",
+  "genre": "prose_oratory",
+  "register": "Classical",
+  "repo": "perseus",
+  "textgroup": "tlg0010",
+  "works": [
+   "tlg002",
+   "tlg003",
+   "tlg004",
+   "tlg005",
+   "tlg006",
+   "tlg008",
+   "tlg009",
+   "tlg010",
+   "tlg011",
+   "tlg012",
+   "tlg013",
+   "tlg014",
+   "tlg015",
+   "tlg016",
+   "tlg017",
+   "tlg018",
+   "tlg019",
+   "tlg020",
+   "tlg021"
+  ],
+  "must": [
+   "ευαγορ",
+   "φιλιππ"
+  ],
+  "must_not": [],
+  "note": "Against Euthynus (1), To Demonicus (7) and letters (22-30) omitted"
+ },
+ {
+  "id": "demosthenes",
+  "author": "Demosthenes",
+  "author_group": "Demosthenes",
+  "work": "Genuine orations",
+  "date_ce": -350,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_oratory",
+  "register": "Classical",
+  "repo": "perseus",
+  "textgroup": "tlg0014",
+  "works": [
+   "tlg001",
+   "tlg002",
+   "tlg003",
+   "tlg004",
+   "tlg005",
+   "tlg006",
+   "tlg008",
+   "tlg009",
+   "tlg014",
+   "tlg015",
+   "tlg016",
+   "tlg018",
+   "tlg019",
+   "tlg020",
+   "tlg021",
+   "tlg022",
+   "tlg023",
+   "tlg024",
+   "tlg027",
+   "tlg028",
+   "tlg030",
+   "tlg031",
+   "tlg036",
+   "tlg037",
+   "tlg038",
+   "tlg039",
+   "tlg041",
+   "tlg045",
+   "tlg054",
+   "tlg055",
+   "tlg057"
+  ],
+  "must": [
+   "φιλιππ",
+   "αισχιν"
+  ],
+  "must_not": [],
+  "note": "speeches widely judged spurious or disputed omitted, with the exordia and letters"
+ },
+ {
+  "id": "aeschines",
+  "author": "Aeschines",
+  "author_group": "Aeschines",
+  "work": "Orations 1-3",
+  "date_ce": -345,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_oratory",
+  "register": "Classical",
+  "repo": "perseus",
+  "textgroup": "tlg0026",
+  "works": [
+   "tlg001",
+   "tlg002",
+   "tlg003"
+  ],
+  "must": [
+   "τιμαρχ",
+   "κτησιφωντ"
+  ],
+  "must_not": [],
+  "note": "v5 had the spurious letters"
+ },
+ {
+  "id": "hyperides",
+  "author": "Hyperides",
+  "author_group": "Hyperides",
+  "work": "Orations 1-6",
+  "date_ce": -335,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_oratory",
+  "register": "Classical",
+  "repo": "perseus",
+  "textgroup": "tlg0030",
+  "works": [
+   "tlg001",
+   "tlg002",
+   "tlg003",
+   "tlg004",
+   "tlg005",
+   "tlg006"
+  ],
+  "must": [
+   "αθηνογεν",
+   "ευξενιππ"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "aeneas_tacticus",
+  "author": "Aeneas Tacticus",
+  "author_group": "Aeneas",
+  "work": "Poliorcetica",
+  "date_ce": -350,
+  "date_sigma": 20,
+  "grade": "B",
+  "genre": "prose_science",
+  "register": "Classical",
+  "repo": "perseus",
+  "textgroup": "tlg0058",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "πυλωρ",
+   "συνθημ"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "plato_republic",
+  "author": "Plato",
+  "author_group": "Plato",
+  "work": "Republic",
+  "date_ce": -375,
+  "date_sigma": 20,
+  "grade": "A",
+  "genre": "prose_philosophy",
+  "register": "Classical",
+  "repo": "perseus",
+  "textgroup": "tlg0059",
+  "works": [
+   "tlg030"
+  ],
+  "must": [
+   "θρασυμαχ",
+   "γλαυκων"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "plato_laws",
+  "author": "Plato",
+  "author_group": "Plato",
+  "work": "Laws",
+  "date_ce": -350,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_philosophy",
+  "register": "Classical",
+  "repo": "perseus",
+  "textgroup": "tlg0059",
+  "works": [
+   "tlg034"
+  ],
+  "must": [
+   "μεγιλλ",
+   "κλεινια"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "aristotle_ethics",
+  "author": "Aristotle",
+  "author_group": "Aristotle",
+  "work": "Nicomachean Ethics",
+  "date_ce": -335,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_philosophy",
+  "register": "Classical",
+  "repo": "perseus",
+  "textgroup": "tlg0086",
+  "works": [
+   "tlg010"
+  ],
+  "must": [
+   "μεσοτη",
+   "ευδαιμον"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "aristotle_politics",
+  "author": "Aristotle",
+  "author_group": "Aristotle",
+  "work": "Politics",
+  "date_ce": -335,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_philosophy",
+  "register": "Classical",
+  "repo": "perseus",
+  "textgroup": "tlg0086",
+  "works": [
+   "tlg035"
+  ],
+  "must": [
+   "ολιγαρχ",
+   "πολιτει"
+  ],
+  "must_not": [],
+  "note": "v5 had the Metaphysics"
+ },
+ {
+  "id": "theophrastus_characters",
+  "author": "Theophrastus",
+  "author_group": "Theophrastus",
+  "work": "Characters",
+  "date_ce": -319,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_philosophy",
+  "register": "Classical",
+  "repo": "perseus",
+  "textgroup": "tlg0093",
+  "works": [
+   "tlg009"
+  ],
+  "must": [
+   "αγροικ",
+   "τοιουτοσ"
+  ],
+  "must_not": [
+   "ριζ"
+  ],
+  "note": "v5 had Historia Plantarum"
+ },
+ {
+  "id": "theophrastus_plants",
+  "author": "Theophrastus",
+  "author_group": "Theophrastus",
+  "work": "Historia Plantarum",
+  "date_ce": -310,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_science",
+  "register": "Classical",
+  "repo": "first1k",
+  "textgroup": "tlg0093",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "ριζ",
+   "φυλλ"
+  ],
+  "must_not": [],
+  "note": "v5 had the Metaphysics fragment"
+ },
+ {
+  "id": "lxx_genesis",
+  "author": "Septuagint",
+  "author_group": "LXX Genesis",
+  "work": "Genesis",
+  "date_ce": -270,
+  "date_sigma": 30,
+  "grade": "B",
+  "genre": "prose_narrative",
+  "register": "LXX",
+  "repo": "first1k",
+  "textgroup": "tlg0527",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "αβρααμ",
+   "ιωσηφ"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "lxx_exodus",
+  "author": "Septuagint",
+  "author_group": "LXX Exodus",
+  "work": "Exodus",
+  "date_ce": -260,
+  "date_sigma": 30,
+  "grade": "B",
+  "genre": "prose_narrative",
+  "register": "LXX",
+  "repo": "first1k",
+  "textgroup": "tlg0527",
+  "works": [
+   "tlg002"
+  ],
+  "must": [
+   "μωυσ",
+   "φαραω"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "lxx_1kingdoms",
+  "author": "Septuagint",
+  "author_group": "LXX Kingdoms",
+  "work": "1 Kingdoms",
+  "date_ce": -200,
+  "date_sigma": 50,
+  "grade": "B",
+  "genre": "prose_history",
+  "register": "LXX",
+  "repo": "first1k",
+  "textgroup": "tlg0527",
+  "works": [
+   "tlg011"
+  ],
+  "must": [
+   "σαμουηλ",
+   "σαουλ"
+  ],
+  "must_not": [],
+  "note": "v5: -240 +/- 30"
+ },
+ {
+  "id": "lxx_judith",
+  "author": "Judith",
+  "author_group": "Judith",
+  "work": "Judith",
+  "date_ce": -125,
+  "date_sigma": 40,
+  "grade": "B",
+  "genre": "prose_narrative",
+  "register": "LXX",
+  "repo": "first1k",
+  "textgroup": "tlg0527",
+  "works": [
+   "tlg020"
+  ],
+  "must": [
+   "ολοφερν",
+   "ιουδειθ"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "lxx_2maccabees",
+  "author": "2 Maccabees",
+  "author_group": "2 Maccabees",
+  "work": "2 Maccabees",
+  "date_ce": -110,
+  "date_sigma": 25,
+  "grade": "B",
+  "genre": "prose_history",
+  "register": "LXX",
+  "repo": "first1k",
+  "textgroup": "tlg0527",
+  "works": [
+   "tlg024"
+  ],
+  "must": [
+   "ιουδα",
+   "νικανορ"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "lxx_1maccabees",
+  "author": "1 Maccabees",
+  "author_group": "1 Maccabees",
+  "work": "1 Maccabees",
+  "date_ce": -100,
+  "date_sigma": 25,
+  "grade": "B",
+  "genre": "prose_history",
+  "register": "LXX",
+  "repo": "first1k",
+  "textgroup": "tlg0527",
+  "works": [
+   "tlg023"
+  ],
+  "must": [
+   "ματταθια",
+   "ιωναθα"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "polybius",
+  "author": "Polybius",
+  "author_group": "Polybius",
+  "work": "Histories",
+  "date_ce": -145,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Koine",
+  "repo": "perseus",
+  "textgroup": "tlg0543",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "καρχηδον",
+   "αννιβ"
+  ],
+  "must_not": [],
+  "note": "v5: -160 +/- 25"
+ },
+ {
+  "id": "diodorus",
+  "author": "Diodorus Siculus",
+  "author_group": "Diodorus",
+  "work": "Bibliotheca 1-5, 11-20",
+  "date_ce": -45,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Koine",
+  "repo": "perseus",
+  "textgroup": "tlg0060",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "σεσοωσι",
+   "αγαθοκλ"
+  ],
+  "must_not": [],
+  "note": "files grc4, grc5, grc6 hold different books and are joined"
+ },
+ {
+  "id": "dionysius_antiquities",
+  "author": "Dionysius of Halicarnassus",
+  "author_group": "Dionysius",
+  "work": "Roman Antiquities",
+  "date_ce": -10,
+  "date_sigma": 10,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Atticizing",
+  "repo": "perseus",
+  "textgroup": "tlg0081",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "ρωμυλ",
+   "κοριολαν"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "dionysius_thucydides",
+  "author": "Dionysius of Halicarnassus",
+  "author_group": "Dionysius",
+  "work": "On Thucydides",
+  "date_ce": -20,
+  "date_sigma": 10,
+  "grade": "A",
+  "genre": "prose_philosophy",
+  "register": "Atticizing",
+  "repo": "perseus",
+  "textgroup": "tlg0081",
+  "works": [
+   "tlg010"
+  ],
+  "must": [
+   "θουκυδιδ",
+   "λεξ"
+  ],
+  "must_not": [],
+  "note": "v5 had On Dinarchus"
+ },
+ {
+  "id": "strabo",
+  "author": "Strabo",
+  "author_group": "Strabo",
+  "work": "Geography",
+  "date_ce": 10,
+  "date_sigma": 20,
+  "grade": "A",
+  "genre": "prose_science",
+  "register": "Atticizing",
+  "repo": "perseus",
+  "textgroup": "tlg0099",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "ερατοσθεν",
+   "ποσειδωνι"
+  ],
+  "must_not": [],
+  "note": "v5: -20"
+ },
+ {
+  "id": "philo_opificio",
+  "author": "Philo",
+  "author_group": "Philo",
+  "work": "De Opificio Mundi",
+  "date_ce": 30,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_philosophy",
+  "register": "Koine",
+  "repo": "first1k",
+  "textgroup": "tlg0018",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "κοσμοποι",
+   "εβδομ"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "philo_moses",
+  "author": "Philo",
+  "author_group": "Philo",
+  "work": "De Vita Mosis",
+  "date_ce": 35,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Koine",
+  "repo": "first1k",
+  "textgroup": "tlg0018",
+  "works": [
+   "tlg022"
+  ],
+  "must": [
+   "μωυσ",
+   "αιγυπτ"
+  ],
+  "must_not": [],
+  "note": "v5 had a different treatise"
+ },
+ {
+  "id": "josephus_war",
+  "author": "Josephus",
+  "author_group": "Josephus",
+  "work": "Jewish War",
+  "date_ce": 78,
+  "date_sigma": 5,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Koine",
+  "repo": "perseus",
+  "textgroup": "tlg0526",
+  "works": [
+   "tlg004"
+  ],
+  "must": [
+   "τιτοσ",
+   "μασαδ"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "josephus_antiquities",
+  "author": "Josephus",
+  "author_group": "Josephus",
+  "work": "Jewish Antiquities",
+  "date_ce": 93,
+  "date_sigma": 5,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Koine",
+  "repo": "perseus",
+  "textgroup": "tlg0526",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "ηρωδ",
+   "αβραμ"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "mark",
+  "author": "Mark",
+  "author_group": "Mark",
+  "work": "Gospel of Mark",
+  "date_ce": 70,
+  "date_sigma": 15,
+  "grade": "B",
+  "genre": "prose_narrative",
+  "register": "Koine",
+  "repo": "perseus",
+  "textgroup": "tlg0031",
+  "works": [
+   "tlg002"
+  ],
+  "must": [
+   "πειλατ",
+   "γαλιλα"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "matthew",
+  "author": "Matthew",
+  "author_group": "Matthew",
+  "work": "Gospel of Matthew",
+  "date_ce": 85,
+  "date_sigma": 15,
+  "grade": "B",
+  "genre": "prose_narrative",
+  "register": "Koine",
+  "repo": "perseus",
+  "textgroup": "tlg0031",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "φαρισαι",
+   "ουρανων"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "luke",
+  "author": "Luke",
+  "author_group": "Luke",
+  "work": "Gospel of Luke",
+  "date_ce": 90,
+  "date_sigma": 25,
+  "grade": "B",
+  "genre": "prose_narrative",
+  "register": "Koine",
+  "repo": "perseus",
+  "textgroup": "tlg0031",
+  "works": [
+   "tlg003"
+  ],
+  "must": [
+   "ζακχαι",
+   "σαμαρ"
+  ],
+  "must_not": [],
+  "note": "v5: 120 +/- 30"
+ },
+ {
+  "id": "john",
+  "author": "John",
+  "author_group": "John",
+  "work": "Gospel of John",
+  "date_ce": 95,
+  "date_sigma": 15,
+  "grade": "B",
+  "genre": "prose_narrative",
+  "register": "Koine",
+  "repo": "perseus",
+  "textgroup": "tlg0031",
+  "works": [
+   "tlg004"
+  ],
+  "must": [
+   "παρακλητ",
+   "λαζαρ"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "apollodorus",
+  "author": "pseudo-Apollodorus",
+  "author_group": "Apollodorus",
+  "work": "Library",
+  "date_ce": 100,
+  "date_sigma": 75,
+  "grade": "B",
+  "genre": "prose_history",
+  "register": "Koine",
+  "repo": "perseus",
+  "textgroup": "tlg0548",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "ηρακλ",
+   "ευρυσθ"
+  ],
+  "must_not": [],
+  "note": "v5: -150"
+ },
+ {
+  "id": "chariton",
+  "author": "Chariton",
+  "author_group": "Chariton",
+  "work": "Callirhoe",
+  "date_ce": 100,
+  "date_sigma": 40,
+  "grade": "B",
+  "genre": "prose_narrative",
+  "register": "Koine",
+  "repo": "perseus",
+  "textgroup": "tlg0554",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "καλλιρο",
+   "χαιρε"
+  ],
+  "must_not": [
+   "πλατων"
+  ],
+  "note": "v5 had Alcinous"
+ },
+ {
+  "id": "plutarch_lives",
+  "author": "Plutarch",
+  "author_group": "Plutarch",
+  "work": "Parallel Lives",
+  "date_ce": 105,
+  "date_sigma": 12,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Atticizing",
+  "repo": "perseus",
+  "textgroup": "tlg0007",
+  "works": [
+   "tlg001",
+   "tlg002",
+   "tlg003",
+   "tlg004",
+   "tlg005",
+   "tlg006",
+   "tlg007",
+   "tlg008",
+   "tlg009",
+   "tlg010",
+   "tlg011",
+   "tlg012",
+   "tlg013",
+   "tlg014",
+   "tlg015",
+   "tlg016",
+   "tlg017",
+   "tlg018",
+   "tlg019",
+   "tlg020",
+   "tlg021",
+   "tlg022",
+   "tlg023",
+   "tlg024",
+   "tlg025",
+   "tlg026",
+   "tlg027",
+   "tlg028",
+   "tlg029",
+   "tlg030",
+   "tlg031",
+   "tlg032",
+   "tlg033",
+   "tlg034",
+   "tlg035",
+   "tlg036",
+   "tlg037",
+   "tlg038",
+   "tlg039",
+   "tlg040",
+   "tlg041",
+   "tlg042",
+   "tlg043",
+   "tlg044",
+   "tlg045",
+   "tlg046",
+   "tlg047",
+   "tlg048",
+   "tlg049",
+   "tlg050",
+   "tlg051",
+   "tlg052",
+   "tlg053",
+   "tlg054",
+   "tlg055",
+   "tlg056",
+   "tlg057",
+   "tlg058",
+   "tlg059",
+   "tlg060",
+   "tlg061",
+   "tlg062",
+   "tlg063",
+   "tlg064",
+   "tlg065",
+   "tlg066"
+  ],
+  "must": [
+   "λυκουργ",
+   "κατων"
+  ],
+  "must_not": [],
+  "note": "v5 had pseudo-Plutarchan proverbs"
+ },
+ {
+  "id": "plutarch_moralia",
+  "author": "Plutarch",
+  "author_group": "Plutarch",
+  "work": "Moralia (undisputed selection)",
+  "date_ce": 100,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_philosophy",
+  "register": "Atticizing",
+  "repo": "perseus",
+  "textgroup": "tlg0007",
+  "works": [
+   "tlg069",
+   "tlg070",
+   "tlg071",
+   "tlg072",
+   "tlg080",
+   "tlg089",
+   "tlg090",
+   "tlg091",
+   "tlg092",
+   "tlg095",
+   "tlg096",
+   "tlg097",
+   "tlg101",
+   "tlg102",
+   "tlg107",
+   "tlg110",
+   "tlg113",
+   "tlg118",
+   "tlg126",
+   "tlg139"
+  ],
+  "must": [
+   "ισιδ",
+   "επικουρ"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "dio_chrysostom",
+  "author": "Dio Chrysostom",
+  "author_group": "Dio Chrysostom",
+  "work": "Orations",
+  "date_ce": 95,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_oratory",
+  "register": "Atticizing",
+  "repo": "perseus",
+  "textgroup": "tlg0612",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "διογεν",
+   "βορυσθεν"
+  ],
+  "must_not": [],
+  "note": "includes two speeches usually given to Favorinus (37, 64)"
+ },
+ {
+  "id": "epictetus",
+  "author": "Epictetus (Arrian)",
+  "author_group": "Arrian",
+  "work": "Discourses",
+  "date_ce": 108,
+  "date_sigma": 10,
+  "grade": "A",
+  "genre": "prose_philosophy",
+  "register": "Koine",
+  "repo": "perseus",
+  "textgroup": "tlg0557",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "προαιρεσ",
+   "φαντασι"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "arrian_anabasis",
+  "author": "Arrian",
+  "author_group": "Arrian",
+  "work": "Anabasis",
+  "date_ce": 140,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Atticizing",
+  "repo": "perseus",
+  "textgroup": "tlg0074",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "αλεξανδρ",
+   "δαρει"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "ignatius",
+  "author": "Ignatius",
+  "author_group": "Ignatius",
+  "work": "Seven letters",
+  "date_ce": 110,
+  "date_sigma": 15,
+  "grade": "B",
+  "genre": "letters",
+  "register": "Koine",
+  "repo": "first1k",
+  "textgroup": "tlg1443",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "επισκοπ",
+   "ιησου"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "achilles_tatius",
+  "author": "Achilles Tatius",
+  "author_group": "Achilles Tatius",
+  "work": "Leucippe and Clitophon",
+  "date_ce": 150,
+  "date_sigma": 30,
+  "grade": "B",
+  "genre": "prose_narrative",
+  "register": "Koine",
+  "repo": "perseus",
+  "textgroup": "tlg0532",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "λευκιππ",
+   "θερσανδρ"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "appian",
+  "author": "Appian",
+  "author_group": "Appian",
+  "work": "Roman History",
+  "date_ce": 155,
+  "date_sigma": 12,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Koine",
+  "repo": "perseus",
+  "textgroup": "tlg0551",
+  "works": [
+   "tlg002",
+   "tlg003",
+   "tlg004",
+   "tlg005",
+   "tlg006",
+   "tlg007",
+   "tlg008",
+   "tlg009",
+   "tlg010",
+   "tlg011",
+   "tlg012",
+   "tlg013",
+   "tlg014",
+   "tlg017"
+  ],
+  "must": [
+   "συλλα",
+   "μιθριδατ"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "pausanias",
+  "author": "Pausanias",
+  "author_group": "Pausanias",
+  "work": "Description of Greece",
+  "date_ce": 165,
+  "date_sigma": 12,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Atticizing",
+  "repo": "perseus",
+  "textgroup": "tlg0525",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "ολυμπι",
+   "αγαλμα"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "lucian",
+  "author": "Lucian",
+  "author_group": "Lucian",
+  "work": "True History and narrative works",
+  "date_ce": 165,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_narrative",
+  "register": "Atticizing",
+  "repo": "perseus",
+  "textgroup": "tlg0062",
+  "works": [
+   "tlg012",
+   "tlg031",
+   "tlg038",
+   "tlg042",
+   "tlg044"
+  ],
+  "must": [
+   "περεγριν",
+   "ενδυμιων"
+  ],
+  "must_not": [],
+  "note": "v5 had the Phalaris"
+ },
+ {
+  "id": "aristides_sacred",
+  "author": "Aelius Aristides",
+  "author_group": "Aristides",
+  "work": "Sacred Tales",
+  "date_ce": 171,
+  "date_sigma": 5,
+  "grade": "A",
+  "genre": "prose_narrative",
+  "register": "Atticizing",
+  "repo": "perseus",
+  "textgroup": "tlg0284",
+  "works": [
+   "tlg023",
+   "tlg024",
+   "tlg025",
+   "tlg026",
+   "tlg027",
+   "tlg028"
+  ],
+  "must": [
+   "ασκληπι",
+   "περγαμ"
+  ],
+  "must_not": [],
+  "note": "v5 had the hymn to Zeus"
+ },
+ {
+  "id": "maximus_tyre",
+  "author": "Maximus of Tyre",
+  "author_group": "Maximus",
+  "work": "Dialexeis",
+  "date_ce": 180,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_philosophy",
+  "register": "Atticizing",
+  "repo": "first1k",
+  "textgroup": "tlg0563",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "σωκρατ",
+   "ομηρ"
+  ],
+  "must_not": [
+   "ατομ"
+  ],
+  "note": "v5 had Epicurus, Letter to Herodotus"
+ },
+ {
+  "id": "galen",
+  "author": "Galen",
+  "author_group": "Galen",
+  "work": "On the Natural Faculties",
+  "date_ce": 175,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_science",
+  "register": "Koine",
+  "repo": "perseus",
+  "textgroup": "tlg0057",
+  "works": [
+   "tlg010"
+  ],
+  "must": [
+   "ερασιστρατ",
+   "ασκληπιαδ"
+  ],
+  "must_not": [],
+  "note": "v5 had De usu partium"
+ },
+ {
+  "id": "clement",
+  "author": "Clement of Alexandria",
+  "author_group": "Clement",
+  "work": "Stromateis",
+  "date_ce": 202,
+  "date_sigma": 10,
+  "grade": "A",
+  "genre": "prose_philosophy",
+  "register": "Koine",
+  "repo": "perseus",
+  "textgroup": "tlg0555",
+  "works": [
+   "tlg004"
+  ],
+  "must": [
+   "γνωστικ",
+   "βασιλειδ"
+  ],
+  "must_not": [],
+  "note": "v5 had the Paedagogus"
+ },
+ {
+  "id": "aelian",
+  "author": "Aelian",
+  "author_group": "Aelian",
+  "work": "Varia Historia",
+  "date_ce": 220,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Atticizing",
+  "repo": "perseus",
+  "textgroup": "tlg0545",
+  "works": [
+   "tlg002"
+  ],
+  "must": [
+   "διονυσι",
+   "αλεξανδρ"
+  ],
+  "must_not": [],
+  "note": "v5 labelled Koine"
+ },
+ {
+  "id": "cassius_dio",
+  "author": "Cassius Dio",
+  "author_group": "Cassius Dio",
+  "work": "Roman History 36-55",
+  "date_ce": 222,
+  "date_sigma": 12,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Atticizing",
+  "repo": "perseus",
+  "textgroup": "tlg0385",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "αντωνι",
+   "τιβερι"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "diogenes_laertius",
+  "author": "Diogenes Laertius",
+  "author_group": "Diogenes Laertius",
+  "work": "Lives of the Philosophers",
+  "date_ce": 230,
+  "date_sigma": 30,
+  "grade": "B",
+  "genre": "prose_history",
+  "register": "Koine",
+  "repo": "perseus",
+  "textgroup": "tlg0004",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "σωκρατ",
+   "ζηνων"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "philostratus_sophists",
+  "author": "Philostratus",
+  "author_group": "Philostratus",
+  "work": "Lives of the Sophists",
+  "date_ce": 238,
+  "date_sigma": 8,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Atticizing",
+  "repo": "perseus",
+  "textgroup": "tlg0638",
+  "works": [
+   "tlg003"
+  ],
+  "must": [
+   "ηρωδ",
+   "πολεμων",
+   "σοφιστ"
+  ],
+  "must_not": [],
+  "note": "v5 had the Life of Apollonius"
+ },
+ {
+  "id": "plotinus",
+  "author": "Plotinus",
+  "author_group": "Plotinus",
+  "work": "Enneads",
+  "date_ce": 262,
+  "date_sigma": 8,
+  "grade": "A",
+  "genre": "prose_philosophy",
+  "register": "Koine",
+  "repo": "first1k",
+  "textgroup": "tlg2000",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "νουσ",
+   "ψυχ"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "porphyry_pythagoras",
+  "author": "Porphyry",
+  "author_group": "Porphyry",
+  "work": "Life of Pythagoras",
+  "date_ce": 285,
+  "date_sigma": 20,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Koine",
+  "repo": "first1k",
+  "textgroup": "tlg2034",
+  "works": [
+   "tlg002"
+  ],
+  "must": [
+   "πυθαγορ",
+   "σαμο"
+  ],
+  "must_not": [],
+  "note": "v5 named the Life of Plotinus but had De abstinentia; the former is in neither repository"
+ },
+ {
+  "id": "iamblichus",
+  "author": "Iamblichus",
+  "author_group": "Iamblichus",
+  "work": "On the Pythagorean Life",
+  "date_ce": 300,
+  "date_sigma": 15,
+  "grade": "A",
+  "genre": "prose_philosophy",
+  "register": "Koine",
+  "repo": "first1k",
+  "textgroup": "tlg2023",
+  "works": [
+   "tlg001"
+  ],
+  "must": [
+   "πυθαγορ",
+   "μιλων"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "eusebius",
+  "author": "Eusebius",
+  "author_group": "Eusebius",
+  "work": "Ecclesiastical History",
+  "date_ce": 315,
+  "date_sigma": 12,
+  "grade": "A",
+  "genre": "prose_history",
+  "register": "Koine",
+  "repo": "perseus",
+  "textgroup": "tlg2018",
+  "works": [
+   "tlg002"
+  ],
+  "must": [
+   "επισκοπ",
+   "κωνσταντιν"
+  ],
+  "must_not": [],
+  "note": ""
+ },
+ {
+  "id": "libanius",
+  "author": "Libanius",
+  "author_group": "Libanius",
+  "work": "Orations",
+  "date_ce": 375,
+  "date_sigma": 20,
+  "grade": "A",
+  "genre": "prose_oratory",
+  "register": "Atticizing",
+  "repo": "first1k",
+  "textgroup": "tlg2200",
+  "works": "ORATIONS",
+  "must": [
+   "αντιοχ",
+   "ιουλιαν"
+  ],
+  "must_not": [],
+  "note": "v5 had the letters. Date is the middle of his output, c. 350-393"
+ }
+]
