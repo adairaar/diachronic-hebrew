@@ -1,0 +1,692 @@
+{
+ "chronicles": {
+  "verse_pairs": 412,
+  "pericopes": 46,
+  "informative": 10,
+  "as_predicted": 9,
+  "mean_z": 1.3231760978409293,
+  "p_one_sided": 9.99950002499875e-05,
+  "features": {
+   "ani": {
+    "later": "16/17",
+    "earlier": "9/13",
+    "z": 1.7056057308448835
+   },
+   "she": {
+    "later": "0/184",
+    "earlier": "0/190",
+    "z": 0.0
+   },
+   "malkut": {
+    "later": "5/10",
+    "earlier": "0/5",
+    "z": 0.0
+   },
+   "qahal": {
+    "later": "5/6",
+    "earlier": "5/6",
+    "z": 0.0
+   },
+   "im": {
+    "later": "44/63",
+    "earlier": "43/66",
+    "z": 0.7619570383531833
+   },
+   "zaaq": {
+    "later": "1/1",
+    "earlier": "1/1",
+    "z": 0.0
+   },
+   "amad": {
+    "later": "18/27",
+    "earlier": "17/30",
+    "z": 0.9271726499455306
+   },
+   "infabs": {
+    "later": "4/1178",
+    "earlier": "13/1198",
+    "z": 2.5661030482642064
+   },
+   "yah": {
+    "later": "6/56",
+    "earlier": "15/53",
+    "z": -2.30876803890989
+   },
+   "david": {
+    "later": "113/113",
+    "earlier": "0/115",
+    "z": 3.5476515772662194
+   },
+   "objsfx": {
+    "later": "86/112",
+    "earlier": "71/107",
+    "z": 2.312400942137019
+   },
+   "otehem": {
+    "later": "3/6",
+    "earlier": "1/6",
+    "z": 1.3779972440082677
+   },
+   "min": {
+    "later": "3/72",
+    "earlier": "0/75",
+    "z": 1.3416407864998738
+   },
+   "nunpar": {
+    "later": "2/28",
+    "earlier": "5/29",
+    "z": 1.0
+   }
+  }
+ },
+ "chronicles_no_david": {
+  "verse_pairs": 412,
+  "pericopes": 46,
+  "informative": 9,
+  "as_predicted": 8,
+  "mean_z": 1.0760121556825637,
+  "p_one_sided": 0.000599970001499925,
+  "features": {
+   "ani": {
+    "later": "16/17",
+    "earlier": "9/13",
+    "z": 1.7056057308448835
+   },
+   "she": {
+    "later": "0/184",
+    "earlier": "0/190",
+    "z": 0.0
+   },
+   "malkut": {
+    "later": "5/10",
+    "earlier": "0/5",
+    "z": 0.0
+   },
+   "qahal": {
+    "later": "5/6",
+    "earlier": "5/6",
+    "z": 0.0
+   },
+   "im": {
+    "later": "44/63",
+    "earlier": "43/66",
+    "z": 0.7619570383531833
+   },
+   "zaaq": {
+    "later": "1/1",
+    "earlier": "1/1",
+    "z": 0.0
+   },
+   "amad": {
+    "later": "18/27",
+    "earlier": "17/30",
+    "z": 0.9271726499455306
+   },
+   "infabs": {
+    "later": "4/1178",
+    "earlier": "13/1198",
+    "z": 2.5661030482642064
+   },
+   "yah": {
+    "later": "6/56",
+    "earlier": "15/53",
+    "z": -2.30876803890989
+   },
+   "objsfx": {
+    "later": "86/112",
+    "earlier": "71/107",
+    "z": 2.312400942137019
+   },
+   "otehem": {
+    "later": "3/6",
+    "earlier": "1/6",
+    "z": 1.3779972440082677
+   },
+   "min": {
+    "later": "3/72",
+    "earlier": "0/75",
+    "z": 1.3416407864998738
+   },
+   "nunpar": {
+    "later": "2/28",
+    "earlier": "5/29",
+    "z": 1.0
+   }
+  }
+ },
+ "chronicles_no_spelling": {
+  "verse_pairs": 412,
+  "pericopes": 46,
+  "informative": 8,
+  "as_predicted": 8,
+  "mean_z": 1.4991096800066206,
+  "p_one_sided": 4.999750012499375e-05,
+  "features": {
+   "ani": {
+    "later": "16/17",
+    "earlier": "9/13",
+    "z": 1.7056057308448835
+   },
+   "she": {
+    "later": "0/184",
+    "earlier": "0/190",
+    "z": 0.0
+   },
+   "malkut": {
+    "later": "5/10",
+    "earlier": "0/5",
+    "z": 0.0
+   },
+   "qahal": {
+    "later": "5/6",
+    "earlier": "5/6",
+    "z": 0.0
+   },
+   "im": {
+    "later": "44/63",
+    "earlier": "43/66",
+    "z": 0.7619570383531833
+   },
+   "zaaq": {
+    "later": "1/1",
+    "earlier": "1/1",
+    "z": 0.0
+   },
+   "amad": {
+    "later": "18/27",
+    "earlier": "17/30",
+    "z": 0.9271726499455306
+   },
+   "infabs": {
+    "later": "4/1178",
+    "earlier": "13/1198",
+    "z": 2.5661030482642064
+   },
+   "objsfx": {
+    "later": "86/112",
+    "earlier": "71/107",
+    "z": 2.312400942137019
+   },
+   "otehem": {
+    "later": "3/6",
+    "earlier": "1/6",
+    "z": 1.3779972440082677
+   },
+   "min": {
+    "later": "3/72",
+    "earlier": "0/75",
+    "z": 1.3416407864998738
+   },
+   "nunpar": {
+    "later": "2/28",
+    "earlier": "5/29",
+    "z": 1.0
+   }
+  }
+ },
+ "strict_overlap": {
+  "verse_pairs": 200,
+  "pericopes": 34,
+  "informative": 7,
+  "as_predicted": 5,
+  "mean_z": 0.836309169360935,
+  "p_one_sided": 0.011749412529373532,
+  "features": {
+   "ani": {
+    "later": "9/9",
+    "earlier": "8/8",
+    "z": 0.0
+   },
+   "she": {
+    "later": "0/95",
+    "earlier": "0/99",
+    "z": 0.0
+   },
+   "malkut": {
+    "later": "0/1",
+    "earlier": "0/1",
+    "z": 0.0
+   },
+   "qahal": {
+    "later": "3/4",
+    "earlier": "4/5",
+    "z": 0.0
+   },
+   "im": {
+    "later": "16/31",
+    "earlier": "19/34",
+    "z": -1.0
+   },
+   "zaaq": {
+    "later": "0/0",
+    "earlier": "0/0",
+    "z": 0.0
+   },
+   "amad": {
+    "later": "11/13",
+    "earlier": "10/12",
+    "z": 0.0
+   },
+   "infabs": {
+    "later": "4/595",
+    "earlier": "8/599",
+    "z": 2.173172399342822
+   },
+   "yah": {
+    "later": "3/20",
+    "earlier": "3/19",
+    "z": -0.5807564950208269
+   },
+   "objsfx": {
+    "later": "39/53",
+    "earlier": "33/49",
+    "z": 1.5058939323315808
+   },
+   "otehem": {
+    "later": "2/4",
+    "earlier": "0/3",
+    "z": 1.414213562373095
+   },
+   "min": {
+    "later": "1/32",
+    "earlier": "0/36",
+    "z": 1.0
+   },
+   "nunpar": {
+    "later": "1/23",
+    "earlier": "4/21",
+    "z": 1.3416407864998738
+   }
+  }
+ },
+ "samuel": {
+  "verse_pairs": 130,
+  "pericopes": 15,
+  "informative": 7,
+  "as_predicted": 7,
+  "mean_z": 0.9901366634196539,
+  "p_one_sided": 0.015299235038248088,
+  "features": {
+   "ani": {
+    "later": "5/6",
+    "earlier": "1/4",
+    "z": 1.392694264882369
+   },
+   "she": {
+    "later": "0/40",
+    "earlier": "0/38",
+    "z": 0.0
+   },
+   "malkut": {
+    "later": "2/2",
+    "earlier": "0/0",
+    "z": 0.0
+   },
+   "qahal": {
+    "later": "1/1",
+    "earlier": "0/0",
+    "z": 0.0
+   },
+   "im": {
+    "later": "12/14",
+    "earlier": "13/17",
+    "z": 0.562543950463012
+   },
+   "zaaq": {
+    "later": "0/0",
+    "earlier": "0/0",
+    "z": 0.0
+   },
+   "amad": {
+    "later": "1/2",
+    "earlier": "0/3",
+    "z": 1.0
+   },
+   "infabs": {
+    "later": "3/384",
+    "earlier": "5/386",
+    "z": 1.5598474468268206
+   },
+   "yah": {
+    "later": "1/3",
+    "earlier": "1/4",
+    "z": 0.2773500981126146
+   },
+   "objsfx": {
+    "later": "29/32",
+    "earlier": "23/28",
+    "z": 1.1385208836527616
+   },
+   "otehem": {
+    "later": "0/2",
+    "earlier": "1/2",
+    "z": 0.0
+   },
+   "min": {
+    "later": "1/25",
+    "earlier": "0/24",
+    "z": 1.0
+   },
+   "nunpar": {
+    "later": "0/3",
+    "earlier": "0/4",
+    "z": -0.0
+   }
+  }
+ },
+ "kings": {
+  "verse_pairs": 285,
+  "pericopes": 32,
+  "informative": 9,
+  "as_predicted": 8,
+  "mean_z": 0.8169946866834563,
+  "p_one_sided": 0.0022498875056247186,
+  "features": {
+   "ani": {
+    "later": "11/11",
+    "earlier": "8/9",
+    "z": 1.0
+   },
+   "she": {
+    "later": "0/147",
+    "earlier": "0/154",
+    "z": 0.0
+   },
+   "malkut": {
+    "later": "3/8",
+    "earlier": "0/5",
+    "z": 0.0
+   },
+   "qahal": {
+    "later": "4/5",
+    "earlier": "5/6",
+    "z": 0.0
+   },
+   "im": {
+    "later": "32/49",
+    "earlier": "30/50",
+    "z": 0.7749546317636734
+   },
+   "zaaq": {
+    "later": "1/1",
+    "earlier": "1/1",
+    "z": 0.0
+   },
+   "amad": {
+    "later": "17/25",
+    "earlier": "17/28",
+    "z": 0.4685212856658181
+   },
+   "infabs": {
+    "later": "1/800",
+    "earlier": "8/818",
+    "z": 2.1152363614964
+   },
+   "yah": {
+    "later": "5/53",
+    "earlier": "15/50",
+    "z": -2.4263603286885456
+   },
+   "objsfx": {
+    "later": "57/80",
+    "earlier": "48/79",
+    "z": 2.0426029859054933
+   },
+   "otehem": {
+    "later": "3/4",
+    "earlier": "0/4",
+    "z": 1.3779972440082677
+   },
+   "min": {
+    "later": "2/47",
+    "earlier": "0/51",
+    "z": 1.0
+   },
+   "nunpar": {
+    "later": "2/25",
+    "earlier": "5/25",
+    "z": 1.0
+   }
+  }
+ },
+ "placebo_isaiah": {
+  "verse_pairs": 75,
+  "pericopes": 3,
+  "informative": 5,
+  "as_predicted": 4,
+  "mean_z": 0.49688858214193427,
+  "p_one_sided": 0.25053747312634367,
+  "features": {
+   "ani": {
+    "later": "2/2",
+    "earlier": "2/2",
+    "z": 0.0
+   },
+   "she": {
+    "later": "0/34",
+    "earlier": "0/35",
+    "z": 0.0
+   },
+   "malkut": {
+    "later": "0/2",
+    "earlier": "0/2",
+    "z": 0.0
+   },
+   "qahal": {
+    "later": "0/0",
+    "earlier": "0/0",
+    "z": 0.0
+   },
+   "im": {
+    "later": "2/7",
+    "earlier": "1/5",
+    "z": 1.0
+   },
+   "zaaq": {
+    "later": "0/0",
+    "earlier": "0/0",
+    "z": 0.0
+   },
+   "amad": {
+    "later": "2/2",
+    "earlier": "2/2",
+    "z": 0.0
+   },
+   "infabs": {
+    "later": "3/256",
+    "earlier": "3/242",
+    "z": 0.10201939266333425
+   },
+   "yah": {
+    "later": "2/45",
+    "earlier": "0/41",
+    "z": 1.0
+   },
+   "david": {
+    "later": "0/2",
+    "earlier": "0/1",
+    "z": 0.0
+   },
+   "objsfx": {
+    "later": "23/29",
+    "earlier": "23/30",
+    "z": 1.3824235180463371
+   },
+   "otehem": {
+    "later": "0/0",
+    "earlier": "0/0",
+    "z": 0.0
+   },
+   "min": {
+    "later": "0/14",
+    "earlier": "0/13",
+    "z": 0.0
+   },
+   "nunpar": {
+    "later": "3/9",
+    "earlier": "2/10",
+    "z": -1.0
+   }
+  }
+ },
+ "placebo_jer52": {
+  "verse_pairs": 36,
+  "pericopes": 6,
+  "informative": 2,
+  "as_predicted": 0,
+  "mean_z": -1.0,
+  "p_one_sided": 1.0,
+  "features": {
+   "ani": {
+    "later": "0/0",
+    "earlier": "0/0",
+    "z": 0.0
+   },
+   "she": {
+    "later": "0/20",
+    "earlier": "0/21",
+    "z": 0.0
+   },
+   "malkut": {
+    "later": "0/0",
+    "earlier": "1/1",
+    "z": 0.0
+   },
+   "qahal": {
+    "later": "0/0",
+    "earlier": "0/0",
+    "z": 0.0
+   },
+   "im": {
+    "later": "0/4",
+    "earlier": "0/5",
+    "z": 0.0
+   },
+   "zaaq": {
+    "later": "0/0",
+    "earlier": "0/0",
+    "z": 0.0
+   },
+   "amad": {
+    "later": "0/0",
+    "earlier": "1/1",
+    "z": 0.0
+   },
+   "infabs": {
+    "later": "0/69",
+    "earlier": "0/73",
+    "z": -0.0
+   },
+   "yah": {
+    "later": "1/11",
+    "earlier": "2/10",
+    "z": -1.0
+   },
+   "david": {
+    "later": "0/1",
+    "earlier": "0/0",
+    "z": 0.0
+   },
+   "objsfx": {
+    "later": "3/9",
+    "earlier": "4/10",
+    "z": -1.0
+   },
+   "otehem": {
+    "later": "0/0",
+    "earlier": "0/0",
+    "z": 0.0
+   },
+   "min": {
+    "later": "0/3",
+    "earlier": "0/5",
+    "z": 0.0
+   },
+   "nunpar": {
+    "later": "0/1",
+    "earlier": "0/2",
+    "z": -0.0
+   }
+  }
+ },
+ "placebo_ps18": {
+  "verse_pairs": 47,
+  "pericopes": 1,
+  "informative": 4,
+  "as_predicted": 1,
+  "mean_z": -0.5,
+  "p_one_sided": 1.0,
+  "features": {
+   "ani": {
+    "later": "0/0",
+    "earlier": "0/0",
+    "z": 0.0
+   },
+   "she": {
+    "later": "0/0",
+    "earlier": "0/1",
+    "z": 0.0
+   },
+   "malkut": {
+    "later": "0/0",
+    "earlier": "0/0",
+    "z": 0.0
+   },
+   "qahal": {
+    "later": "0/0",
+    "earlier": "0/0",
+    "z": 0.0
+   },
+   "im": {
+    "later": "2/2",
+    "earlier": "3/3",
+    "z": 0.0
+   },
+   "zaaq": {
+    "later": "0/0",
+    "earlier": "0/0",
+    "z": 0.0
+   },
+   "amad": {
+    "later": "1/4",
+    "earlier": "1/4",
+    "z": 0.0
+   },
+   "infabs": {
+    "later": "0/91",
+    "earlier": "0/94",
+    "z": -0.0
+   },
+   "yah": {
+    "later": "0/0",
+    "earlier": "0/0",
+    "z": 0.0
+   },
+   "david": {
+    "later": "0/2",
+    "earlier": "0/2",
+    "z": 0.0
+   },
+   "objsfx": {
+    "later": "25/27",
+    "earlier": "27/28",
+    "z": -1.0
+   },
+   "otehem": {
+    "later": "0/1",
+    "earlier": "1/1",
+    "z": -1.0
+   },
+   "min": {
+    "later": "1/14",
+    "earlier": "0/14",
+    "z": 1.0
+   },
+   "nunpar": {
+    "later": "1/8",
+    "earlier": "0/8",
+    "z": -1.0
+   }
+  }
+ }
+}

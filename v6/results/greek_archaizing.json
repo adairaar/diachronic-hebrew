@@ -1,0 +1,148 @@
+{
+ "all non-Atticizing": {
+  "n_att": 15,
+  "n_control": 21,
+  "mean_error_att": -177.21360964029137,
+  "mean_error_contemporary_nonatt": -64.32140667282556,
+  "residual_difference_median": -89.71185382060098,
+  "ci95": [
+   -232.4256564198121,
+   -21.42167831510735
+  ],
+  "per_text": {
+   "dionysius_antiquities": [
+    -10.0,
+    -49.78562006724941
+   ],
+   "dionysius_thucydides": [
+    -20.0,
+    -98.60497260424549
+   ],
+   "strabo": [
+    10.0,
+    22.99967471977962
+   ],
+   "plutarch_lives": [
+    105.0,
+    74.2602829317186
+   ],
+   "plutarch_moralia": [
+    100.0,
+    48.67810794820495
+   ],
+   "dio_chrysostom": [
+    95.0,
+    -135.5936489394902
+   ],
+   "arrian_anabasis": [
+    140.0,
+    -107.80157883139292
+   ],
+   "pausanias": [
+    165.0,
+    -32.476883517686204
+   ],
+   "lucian": [
+    165.0,
+    23.78516499384584
+   ],
+   "aristides_sacred": [
+    171.0,
+    -9.227992859015288
+   ],
+   "maximus_tyre": [
+    180.0,
+    -38.33371255970525
+   ],
+   "aelian": [
+    220.0,
+    21.519571220122103
+   ],
+   "cassius_dio": [
+    222.0,
+    -27.97684586756658
+   ],
+   "philostratus_sophists": [
+    238.0,
+    -44.362095781450904
+   ],
+   "libanius": [
+    375.0,
+    -149.28359539023933
+   ]
+  }
+ },
+ "non-Atticizing prose history and philosophy": {
+  "n_att": 15,
+  "n_control": 21,
+  "mean_error_att": -151.05894140615518,
+  "mean_error_contemporary_nonatt": -97.86553544245986,
+  "residual_difference_median": -45.689073970344936,
+  "ci95": [
+   -161.67143137939408,
+   38.016015410684155
+  ],
+  "per_text": {
+   "dionysius_antiquities": [
+    -10.0,
+    -16.40782503391126
+   ],
+   "dionysius_thucydides": [
+    -20.0,
+    -39.39243684406356
+   ],
+   "strabo": [
+    10.0,
+    85.34240721997409
+   ],
+   "plutarch_lives": [
+    105.0,
+    57.82068034289609
+   ],
+   "plutarch_moralia": [
+    100.0,
+    23.13863420567231
+   ],
+   "dio_chrysostom": [
+    95.0,
+    -101.18057539818734
+   ],
+   "arrian_anabasis": [
+    140.0,
+    -28.382374843372375
+   ],
+   "pausanias": [
+    165.0,
+    -9.153012021907145
+   ],
+   "lucian": [
+    165.0,
+    -19.88824955256794
+   ],
+   "aristides_sacred": [
+    171.0,
+    2.4534489602045753
+   ],
+   "maximus_tyre": [
+    180.0,
+    23.360298540655386
+   ],
+   "aelian": [
+    220.0,
+    18.908537032648688
+   ],
+   "cassius_dio": [
+    222.0,
+    12.93935432276377
+   ],
+   "philostratus_sophists": [
+    238.0,
+    8.725143639371005
+   ],
+   "libanius": [
+    375.0,
+    -128.16815166250421
+   ]
+  }
+ }
+}

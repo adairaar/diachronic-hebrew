@@ -1,0 +1,187 @@
+{
+ "P vs JE": {
+  "n": [
+   106,
+   73
+  ],
+  "balanced_acc_loo": 0.8949987076764021,
+  "balanced_acc_blocked": 0.8855647454122513,
+  "p_blocked": 0.004975124378109453,
+  "null_blocked_median": 0.5016053228201116,
+  "within_first": [
+   0.6745985115550333,
+   0.7406609195402298
+  ],
+  "within_second": [
+   0.7650829562594268,
+   0.8628526645768024
+  ]
+ },
+ "D vs P": {
+  "n": [
+   38,
+   106
+  ],
+  "balanced_acc_loo": 0.913356504468719,
+  "balanced_acc_blocked": 0.8681727904667329,
+  "p_blocked": 0.004975124378109453,
+  "null_blocked_median": 0.49528133903133903,
+  "within_first": [
+   0.5858085664335664,
+   0.6704545454545454
+  ],
+  "within_second": [
+   0.6745985115550333,
+   0.7406609195402298
+  ]
+ },
+ "D vs JE": {
+  "n": [
+   38,
+   73
+  ],
+  "balanced_acc_loo": 0.9388968997837058,
+  "balanced_acc_blocked": 0.9388968997837058,
+  "p_blocked": 0.004975124378109453,
+  "null_blocked_median": 0.4799590894320501,
+  "within_first": [
+   0.5858085664335664,
+   0.6704545454545454
+  ],
+  "within_second": [
+   0.7650829562594268,
+   0.8628526645768024
+  ]
+ },
+ "H vs P in Leviticus": {
+  "n": [
+   12,
+   21
+  ],
+  "balanced_acc_loo": 0.9583333333333333,
+  "balanced_acc_blocked": 0.7976190476190477,
+  "p_blocked": 0.01990049751243781,
+  "null_blocked_median": 0.36515151515151517,
+  "within_first": [
+   null,
+   null
+  ],
+  "within_second": [
+   0.6071428571428571,
+   0.759090909090909
+  ]
+ },
+ "D code vs frame": {
+  "n": [
+   14,
+   23
+  ],
+  "balanced_acc_loo": 0.920807453416149,
+  "balanced_acc_blocked": 0.8136645962732919,
+  "p_blocked": 0.024875621890547265,
+  "null_blocked_median": 0.3958333333333333,
+  "within_first": [
+   null,
+   null
+  ],
+  "within_second": [
+   0.375,
+   0.5583333333333333
+  ]
+ },
+ "Jeremiah prose vs oracles": {
+  "n": [
+   30,
+   28
+  ],
+  "balanced_acc_loo": 0.930952380952381,
+  "balanced_acc_blocked": 0.930952380952381,
+  "p_blocked": 0.009950248756218905,
+  "null_blocked_median": 0.4994047619047619,
+  "within_first": [
+   0.47619047619047616,
+   0.6527777777777778
+  ],
+  "within_second": [
+   0.6743589743589744,
+   0.9444444444444444
+  ]
+ },
+ "Isaiah 1-39 vs 40-55": {
+  "n": [
+   26,
+   11
+  ],
+  "balanced_acc_loo": 1.0,
+  "balanced_acc_blocked": 0.9545454545454546,
+  "p_blocked": 0.009950248756218905,
+  "null_blocked_median": 0.36538461538461536,
+  "within_first": [
+   0.42206477732793524,
+   0.5297619047619048
+  ],
+  "within_second": [
+   null,
+   null
+  ]
+ },
+ "Isaiah 40-55 vs 56-66": {
+  "n": [
+   11,
+   7
+  ],
+  "balanced_acc_loo": 0.8831168831168831,
+  "balanced_acc_blocked": 0.36363636363636365,
+  "p_blocked": 0.3781094527363184,
+  "null_blocked_median": 0.20833333333333334,
+  "within_first": [
+   null,
+   null
+  ],
+  "within_second": [
+   null,
+   null
+  ]
+ },
+ "Isaiah 40-55 vs Ezekiel": {
+  "n": [
+   11,
+   51
+  ],
+  "balanced_acc_loo": 1.0,
+  "balanced_acc_blocked": 0.9901960784313726,
+  "p_blocked": 0.01990049751243781,
+  "null_blocked_median": 0.4210680016687526,
+  "within_first": [
+   null,
+   null
+  ],
+  "within_second": [
+   0.7119047619047619,
+   0.7839285714285714
+  ]
+ },
+ "Chronicles vs Nehemiah": {
+  "n": [
+   69,
+   15
+  ],
+  "balanced_acc_loo": 0.8188405797101449,
+  "balanced_acc_blocked": 0.6565217391304348,
+  "p_blocked": 0.04975124378109453,
+  "null_blocked_median": 0.42857142857142855,
+  "within_first": [
+   0.7703735144312394,
+   0.8214285714285714
+  ],
+  "within_second": [
+   null,
+   null
+  ]
+ },
+ "pre- vs post-586 prophecy, whole books held out": {
+  "books_correct": 0.5882352941176471,
+  "p": 0.22977022977022976,
+  "null_median": 0.47058823529411764
+ }
+}

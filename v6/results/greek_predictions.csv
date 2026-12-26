@@ -1,0 +1,62 @@
+id,author,genre,register,date,ridge,register_rule
+herodotus,Herodotus,prose_history,Classical,-440.0,-81.52915013028816,-356.5
+thucydides,Thucydides,prose_history,Classical,-410.0,-177.2718708480103,-358.375
+xenophon_anabasis,Xenophon,prose_history,Classical,-370.0,-223.8330915478802,-361.26666666666665
+xenophon_hellenica,Xenophon,prose_history,Classical,-355.0,-216.76372292353773,-361.26666666666665
+lysias,Lysias,prose_oratory,Classical,-390.0,-400.53271397045046,-359.625
+andocides,Andocides,prose_oratory,Classical,-400.0,-522.7604401211416,-359.0
+isocrates,Isocrates,prose_oratory,Classical,-375.0,-106.2852458983134,-360.5625
+demosthenes,Demosthenes,prose_oratory,Classical,-350.0,-237.18856151787614,-362.125
+aeschines,Aeschines,prose_oratory,Classical,-345.0,-195.89742960369492,-362.4375
+hyperides,Hyperides,prose_oratory,Classical,-335.0,-225.11035117667618,-363.0625
+aeneas_tacticus,Aeneas Tacticus,prose_science,Classical,-350.0,-505.0299227676532,-362.125
+plato_republic,Plato,prose_philosophy,Classical,-375.0,169.9441542140305,-361.26666666666665
+plato_laws,Plato,prose_philosophy,Classical,-350.0,117.12360329879472,-361.26666666666665
+aristotle_ethics,Aristotle,prose_philosophy,Classical,-335.0,-149.57095143790778,-364.93333333333334
+aristotle_politics,Aristotle,prose_philosophy,Classical,-335.0,-350.57768868048595,-364.93333333333334
+theophrastus_characters,Theophrastus,prose_philosophy,Classical,-319.0,37.129269420911854,-367.6666666666667
+theophrastus_plants,Theophrastus,prose_science,Classical,-310.0,-75.48037173912296,-367.6666666666667
+lxx_genesis,Septuagint,prose_narrative,LXX,-270.0,-31.09252261534425,-159.0
+lxx_exodus,Septuagint,prose_narrative,LXX,-260.0,-165.71571701376425,-161.0
+lxx_1kingdoms,Septuagint,prose_history,LXX,-200.0,-104.5446717717081,-173.0
+lxx_judith,Judith,prose_narrative,LXX,-125.0,-223.0248770378793,-188.0
+lxx_2maccabees,2 Maccabees,prose_history,LXX,-110.0,58.989971232144505,-191.0
+lxx_1maccabees,1 Maccabees,prose_history,LXX,-100.0,-172.76990729986355,-193.0
+polybius,Polybius,prose_history,Koine,-145.0,-65.17212584034283,137.4090909090909
+diodorus,Diodorus Siculus,prose_history,Koine,-45.0,-150.5315401280104,132.86363636363637
+dionysius_antiquities,Dionysius of Halicarnassus,prose_history,Atticizing,-10.0,-12.543835773220955,168.15384615384616
+dionysius_thucydides,Dionysius of Halicarnassus,prose_philosophy,Atticizing,-20.0,-69.99483730470905,168.15384615384616
+strabo,Strabo,prose_science,Atticizing,10.0,79.97222606639207,153.28571428571428
+philo_opificio,Philo,prose_philosophy,Koine,30.0,134.80652532456412,133.95238095238096
+philo_moses,Philo,prose_history,Koine,35.0,82.73721192392567,133.95238095238096
+josephus_war,Josephus,prose_history,Koine,78.0,97.32890301772099,128.9047619047619
+josephus_antiquities,Josephus,prose_history,Koine,93.0,255.02893875323738,128.9047619047619
+mark,Mark,prose_narrative,Koine,70.0,22.397013047657843,127.63636363636364
+matthew,Matthew,prose_narrative,Koine,85.0,-39.44348450715362,126.95454545454545
+luke,Luke,prose_narrative,Koine,90.0,-30.381588775444015,126.72727272727273
+john,John,prose_narrative,Koine,95.0,232.86231845586727,126.5
+apollodorus,pseudo-Apollodorus,prose_history,Koine,100.0,126.66888086452727,126.27272727272727
+chariton,Chariton,prose_narrative,Koine,100.0,105.2567931504436,126.27272727272727
+plutarch_lives,Plutarch,prose_history,Atticizing,105.0,143.28873120975743,150.07692307692307
+plutarch_moralia,Plutarch,prose_philosophy,Atticizing,100.0,62.10414641439313,150.07692307692307
+dio_chrysostom,Dio Chrysostom,prose_oratory,Atticizing,95.0,-0.3690539156602526,147.21428571428572
+epictetus,Epictetus (Arrian),prose_philosophy,Koine,108.0,110.92399877262056,125.9090909090909
+arrian_anabasis,Arrian,prose_history,Atticizing,140.0,-71.44444785582496,144.0
+ignatius,Ignatius,letters,Koine,110.0,-2.032002120687899,125.81818181818181
+achilles_tatius,Achilles Tatius,prose_narrative,Koine,150.0,97.37670390292192,124.0
+appian,Appian,prose_history,Koine,155.0,143.20271877416002,123.77272727272727
+pausanias,Pausanias,prose_history,Atticizing,165.0,120.90960738676,142.21428571428572
+lucian,Lucian,prose_narrative,Atticizing,165.0,98.79181655080339,142.21428571428572
+aristides_sacred,Aelius Aristides,prose_narrative,Atticizing,171.0,107.42650255394804,141.78571428571428
+maximus_tyre,Maximus of Tyre,prose_philosophy,Atticizing,180.0,69.57085695235014,141.14285714285714
+galen,Galen,prose_science,Koine,175.0,372.2579282946484,122.86363636363636
+clement,Clement of Alexandria,prose_philosophy,Koine,202.0,153.75147820689648,121.63636363636364
+aelian,Aelian,prose_history,Atticizing,220.0,132.68406127777396,138.28571428571428
+cassius_dio,Cassius Dio,prose_history,Atticizing,222.0,96.19113969437852,138.14285714285714
+diogenes_laertius,Diogenes Laertius,prose_history,Koine,230.0,-52.98181979408184,120.36363636363636
+philostratus_sophists,Philostratus,prose_history,Atticizing,238.0,147.91791641629212,137.0
+plotinus,Plotinus,prose_philosophy,Koine,262.0,85.22739580301806,118.9090909090909
+porphyry_pythagoras,Porphyry,prose_history,Koine,285.0,256.56512578266637,117.86363636363636
+iamblichus,Iamblichus,prose_philosophy,Koine,300.0,99.67171954395184,117.18181818181819
+eusebius,Eusebius,prose_history,Koine,315.0,268.43731374780697,116.5
+libanius,Libanius,prose_oratory,Atticizing,375.0,-54.19784959311995,127.21428571428571
