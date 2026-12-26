@@ -12,6 +12,7 @@ in advance and what was amended after seeing results; `RESULTS.md` has the findi
 | `hebrew_extract.py` | Measures 25 biblical books, the Pentateuchal sources and the histories from BHSA 2021 |
 | `core.py` | All statistics; run it alone for a self-test against a slow, direct implementation |
 | `run_greek.py`, `run_hebrew.py`, `run_extra.py` | The analyses; each writes to `results/` |
+| `make_results.py` | Writes `RESULTS.md` from `results/` |
 | `figures.py` | Five figures, drawn only from `results/` |
 
 ## Reproducing

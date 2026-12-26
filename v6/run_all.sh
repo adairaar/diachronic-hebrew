@@ -6,4 +6,4 @@ python3 corpus/make_spec.py
 python3 corpus/build_greek.py "$1" "$2"           # stops if any text fails its identity check
 python3 hebrew_extract.py ${3:-}
 python3 run_greek.py; python3 run_hebrew.py; python3 run_extra.py
-python3 figures.py
+python3 make_results.py; python3 figures.py
