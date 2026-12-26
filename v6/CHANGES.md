@@ -23,6 +23,7 @@
 13. Greek texts were held out one at a time, leaving other works by the same author in training.
 
 14. Imitators were said to be undetectable. The test compared them with all other texts, late ones included, read scores
-    well below .5 as failure, and never tried a trained classifier. Redone, the result reverses (`RESULTS.md`, section 10).
+    well below .5 as failure, and never measured the mixing of forms. Whole works by imitators do mix older and later forms
+    more than genuinely old ones, though no more than ordinary late prose does (`RESULTS.md`, section 10).
 
 **Not carried over:** the interval widths, the residual-authorship figure and the Isaiah 36-39 analysis. They have not been redone.

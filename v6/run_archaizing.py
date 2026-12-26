@@ -28,25 +28,30 @@ def t1(P):
         off=lambda X:np.linalg.norm((X-m[1])-np.outer((X-m[1])@w,w),axis=1)
         R['channel gap'][te]=c['texture']-c['grammar']; R['incoherence'][te]=np.ptp(C,axis=0); R['dispersion'][te]=[dec(m,P[ids[j]]).std() for j in te]; R['misfit'][te]=off(M[te])/np.median(off(M[tr]))
     return R
+def calibrated():
+    M=np.vstack([P[i].mean(0) for i in ids]); c=np.empty((3,len(ids)))
+    for a in dict.fromkeys(au):
+        te=np.where(au==a)[0]; tr=np.where((au!=a)&~IMI)[0]
+        for q,ix in enumerate(ch.values()): c[q,te]=dec(fit(M[np.ix_(tr,ix)],y[tr]),M[np.ix_(te,ix)])
+    for q in range(3): b,a_=np.polyfit(y[~IMI],c[q][~IMI],1); c[q]=(c[q]-a_)/b
+    return np.ptp(c,axis=0)
 R=t1(P); k13=[t1({i:p[rng.choice(len(p),min(13,len(p)),replace=False)] for i,p in P.items()}) for _ in range(20)]; R13={k:np.mean([r[k] for r in k13],0) for k in R}
 out['T1']={k:dict(vs_old=compare(R[k],IMI,OLD),vs_all_others=compare(R[k],IMI,~IMI),vs_old_13_passages=compare(R13[k],IMI,OLD)) for k in R}
+out['T1_calibrated_incoherence']=compare(calibrated(),IMI,OLD)
 # ------------------------------------------------------------------ T2
-TT=re.compile(r'(πρα|\bτα|[αοιυεκσγντ]τα|θαλα|φυλα|ελα|κρει|^η|γλω|κηρυ|μελι|^περι|αλλα|^θα|^δι|χαρα|σφα|πλη)ττ|^τετταρ'); SS=re.compile(TT.pattern.replace('ττ','σσ').replace('τετταρ','τεσσαρ').replace('^τεσσσαρ','^τεσσαρ'))
-PAIRS={'ττ/σσ':(TT,SS),'γιγνομαι/γινομαι':(re.compile(r'γιγν(ο|ε|η|ω[μν])'),re.compile(r'^(?!.*(αιγιν|αβοριγιν)).*γιν(ομ|ετ|εσ|ητ|ωμ|ων[τ]|ονται|οντο|οιτο|οιντο|ου$)')),'γιγνωσκω/γινωσκω':(re.compile('γιγνωσκ'),re.compile('γινωσκ')),
-       'ξυν/συν':(re.compile('^ξυ[νμγ]'),re.compile('^συ[νμγ]')),'εσ/εισ':(re.compile('^εσ$'),re.compile('^εισ$')),'εθελω/θελω':(re.compile(r'^εθελ'),re.compile(r'^θελ(ω|ει|ησ|ο|ε)')),'ευθυσ/ευθεωσ':(re.compile('^ευθυσ$'),re.compile('^ευθεωσ$'))}
-def shares(c,least=10):
-    r={}
-    for k,(a,b) in PAIRS.items():
-        x=sum(v for w,v in c.items() if a.search(w)); z=sum(v for w,v in c.items() if b.search(w)); r[k]=x/(x+z) if x+z>=least else np.nan
-    return r
+from forms import PAIRS,shares
 S={i:[l.split() for l in open(f'{core.H}/corpus/greek_texts/{i}.txt')] for i in ids}
-sh=pd.DataFrame({i:shares(collections.Counter(w for s in S[i] for w in s)) for i in ids}).T; mix=(4*sh*(1-sh)); 
+heis=pd.read_csv(f'{core.H}/corpus/heis.csv').set_index('text').heis        # εἷς 'one' looks like εἰς once accents are stripped
+def tokens(i): c=collections.Counter(w for s in S[i] for w in s); c['εισ']-=int(heis[i]); return c
+sh=pd.DataFrame({i:shares(tokens(i)) for i in ids}).T; mix=(4*sh*(1-sh)); 
 out['T2']={'mixture':compare(mix.mean(axis=1).values,IMI,OLD),'density':compare(sh.mean(axis=1).values,IMI,OLD),'density vs late Koine':compare(sh.mean(axis=1).values,IMI,KOI),
            'per_pair':{k:dict(mixture=compare(mix[k].values,IMI,OLD,999),old_form_share={n:float(by_author(sh[k].values,m).median()) for n,m in(('old',OLD),('imitators',IMI),('koine',KOI))}) for k in PAIRS},'shares':{i:{k:(None if np.isnan(v) else round(float(v),3)) for k,v in sh.loc[i].items()} for i in ids[OLD|IMI]}}
+NAMES=list(PAIRS); SUB={'forms Koine lost (ττ, γιγνομαι)':NAMES[:2],'all four pairs that separate Classical from Koine':NAMES[:3]+[NAMES[5]],'forms already rare in Attic (ξυν, εσ)':NAMES[3:5]}; nohdt=OLD&(ids!='herodotus')
+out['T2']['density_by_kind']={k:dict(all_old=compare(sh[c].mean(axis=1).values,IMI,OLD),without_herodotus=compare(sh[c].mean(axis=1).values,IMI,nohdt),mixture=compare(mix[c].mean(axis=1).values,IMI,OLD)) for k,c in SUB.items()}
 # robustness: drop each pair, drop each author, and count how many imitators are as consistent as the genuinely old
 mx=mix.mean(axis=1).values; O_=by_author(mx,OLD); I_=by_author(mx,IMI); full=lambda q:auc(by_author(q,IMI).values,by_author(q,OLD).values)
 out['T2']['robustness']=dict(drop_each_pair={k:full(mix.drop(columns=k).mean(axis=1).values) for k in PAIRS},drop_each_author=[min(v),max(v)] if (v:=[auc(I_.drop(a,errors='ignore').values,O_.drop(a,errors='ignore').values) for a in [*I_.index,*O_.index]]) else None,
-    old_authors={k:round(float(v),3) for k,v in O_.sort_values().items()},imitators={k:round(float(v),3) for k,v in I_.sort_values().items()},imitators_no_more_mixed_than_the_most_mixed_old_author=int((I_<=O_.max()).sum()),imitators_below_upper_quartile_of_old=int((I_<=O_.quantile(.75)).sum()),old_above_median_imitator=int((O_>=I_.median()).sum()),
+    old_authors={k:round(float(v),3) for k,v in O_.sort_values().items()},imitators={k:round(float(v),3) for k,v in I_.sort_values().items()},imitators_no_more_mixed_than_the_most_mixed_old_author=int((I_<=O_.max()).sum()),imitators_no_more_mixed_than_the_second_most_mixed_old_author=int((I_<=O_.sort_values().iloc[-2]).sum()),most_mixed_old=list(O_.sort_values().index[-2:]),imitators_below_upper_quartile_of_old=int((I_<=O_.quantile(.75)).sum()),old_above_median_imitator=int((O_>=I_.median()).sum()),
     without_herodotus=compare(mx,IMI,OLD&(ids!='herodotus'),999),koine_after_30bce=compare(mx,IMI,KOI&(y>=-30),999))
 six=[('T1',k) for k in R]+[('T2','mixture'),('T2','density')]; p=[out[a][b]['vs_old']['p'] if a=='T1' else out[a][b]['p'] for a,b in six]; o=np.argsort(p); h=np.maximum.accumulate([min(1,(6-j)*p[i]) for j,i in enumerate(o)]); out['holm']={six[i][1]:float(v) for i,v in zip(o,h)}
 # ------------------------------------------------------------------ windows of 228 words, measured exactly like the passage table
@@ -86,12 +91,12 @@ allf=list(range(len(feat))); out['T3']={'all features':t3(allf),'grammar only':t
 # ------------------------------------------------------------------ T4
 def t4(ix,A,B,windows=False,perms=999):
     """Pair-held-out AUC: every (imitator author, old author) pair is predicted by a model that saw neither."""
-    use=np.where(A|B)[0]; names=list(dict.fromkeys(au[use])); isA={n:bool(A[(au==n)&(A|B)].any()) for n in names}; T={n:np.where((au==n)&(A|B))[0] for n in names}; X=M[:,ix]
+    use=np.where(A|B)[0]; un=np.array([f'{a}|{int(q)}' for a,q in zip(au,A)],dtype=object); names=list(dict.fromkeys(un[use])); isA={n:n.endswith('|1') for n in names}; T={n:np.where((un==n)&(A|B))[0] for n in names}; X=M[:,ix]   # Arrian's own works and his Epictetus are separate units, never in training together with a held-out half
     def run(lab,full=False):
-        pa=[n for n in names if lab[n]]; pb=[n for n in names if not lab[n]]; L=np.zeros(len(ids)); L[use]=[1. if lab[au[j]] else -1. for j in use]; w=[];s=[];ws=[]
+        pa=[n for n in names if lab[n]]; pb=[n for n in names if not lab[n]]; L=np.zeros(len(ids)); L[use]=[1. if lab[un[j]] else -1. for j in use]; w=[];s=[];ws=[]
         for a in pa:
             for b in pb:
-                tr=np.array([j for j in use if au[j] not in(a,b)]); m=fit(X[tr],L[tr]); sa,sb=dec(m,X[T[a]]),dec(m,X[T[b]]); w.append((sa[:,None]>sb[None]).mean())
+                tr=np.array([j for j in use if au[j] not in(a[:-2],b[:-2])]); m=fit(X[tr],L[tr]); sa,sb=dec(m,X[T[a]]),dec(m,X[T[b]]); w.append((sa[:,None]>sb[None]).mean())
                 if full:
                     g=gen[T[a]][:,None]==gen[T[b]][None]
                     if g.any(): s.append((sa[:,None]>sb[None])[g].mean())
@@ -109,12 +114,32 @@ def single(f):
     v={i:pd.DataFrame(WIN[i][1]).pipe(f).mean(axis=1).dropna().values for i in ids[OLD|IMI]}; a=[ids[IMI&(au==n)] for n in dict.fromkeys(au[IMI])]; b=[ids[OLD&(au==n)] for n in dict.fromkeys(au[OLD])]
     return float(np.mean([auc(np.concatenate([v[i] for i in p]),np.concatenate([v[i] for i in q])) for p in a for q in b]))
 out['T5']={'mixture, one window against another':single(lambda q:4*q*(1-q)),'density, one window against another':single(lambda q:q),'mixture, averaged over windows':compare(wm,IMI,OLD)}
+# how many usable tokens a stretch needs
+seq={}
+for i in ids[OLD|IMI]:
+    lab={}; q=[]
+    for w in (w for s in S[i] for w in s):
+        if w not in lab: lab[w]=next(((k,v) for k,(a,b) in PAIRS.items() for v,r in((0,a),(1,b)) if r.search(w)),None)
+        if lab[w]: q.append(lab[w])
+    seq[i]=q
+def by_tokens(n):
+    g=np.random.default_rng(3); v={}
+    for i,q in seq.items():
+        r=[]
+        for _ in range(60):
+            c=collections.Counter(q[(j:=int(g.integers(max(1,len(q)-n)))):j+n]); m=[4*c[k,0]*c[k,1]/(c[k,0]+c[k,1])**2 for k in PAIRS if c[k,0]+c[k,1]>=2]; r.append(np.mean(m) if m else np.nan)
+        r=np.array(r); v[i]=r[~np.isnan(r)]
+    G=lambda m:[np.concatenate([v[i] for i in ids[m&(au==n_)]]) for n_ in dict.fromkeys(au[m])]
+    return float(np.mean([auc(a,b) for a in G(IMI) for b in G(OLD)]))
+one=lambda q:pd.DataFrame(q).pipe(lambda d:((d>0)&(d<1)).any(axis=1).mean()); grp=lambda m:float(pd.Series({i:one(WIN[i][1]) for i in ids[m]}).groupby(au[m]).mean().mean())
+out['T5'].update(auc_by_usable_tokens={n:by_tokens(n) for n in(6,10,20,40,80)},tokens_in_228_words=float(np.median([len(seq[i])*228/sum(map(len,S[i])) for i in seq])),windows_with_any_mixture={'imitators':grp(IMI),'old':grp(OLD),'koine after 30 BCE':grp(KOI&(y>=-30))})
 # ------------------------------------------------------------------ T6
 CODE=dict(libanius=3,arrian_anabasis=3,philostratus_sophists=3,aristides_sacred=3,lucian=2,cassius_dio=2,maximus_tyre=2,dio_chrysostom=2,pausanias=2,dionysius_antiquities=2,plutarch_lives=1,plutarch_moralia=1)
 pr=np.empty(len(y))
 for a in dict.fromkeys(au): te=np.where(au==a)[0]; tr=np.where((au!=a)&~IMI)[0]; pr[te]=dec(fit(M[tr],y[tr]),M[te])
 s,b=np.polyfit(y[~IMI],pr[~IMI],1); e=pr-(b+s*y); late=(y>=-30)&~IMI; k=np.array([j for j,i in enumerate(ids) if i in CODE]); c=np.array([CODE[ids[j]] for j in k]); r=spearman(c,e[k]); N=np.array([spearman(rng.permutation(c),e[k]) for _ in range(9999)])
 out['T6']=dict(displacement_vs_contemporaries=compare(e,IMI,late),strictness_spearman=float(r),strictness_p=float((1+(abs(N)>=abs(r)-1e-12).sum())/10000),median_by_strictness={str(q):float(np.median(e[k][c==q])) for q in(3,2,1)},per_text={ids[j]:float(e[j]) for j in np.where(IMI)[0]},ordinary_contemporaries_median=float(np.median(e[late])))
+ca=pd.Series(c).groupby(au[k]).mean(); ea=pd.Series(e[k]).groupby(au[k]).mean(); ra=spearman(ca.values,ea.values); Na=np.array([spearman(rng.permutation(ca.values),ea.values) for _ in range(9999)]); out['T6'].update(strictness_by_author=dict(n=len(ca),spearman=float(ra),p=float((1+(abs(Na)>=abs(ra)-1e-12).sum())/10000)))
 save('archaizing',out)
 if __name__=='__main__':
     import json

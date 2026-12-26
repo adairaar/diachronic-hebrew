@@ -69,7 +69,7 @@ def files(e):
         fs=sorted(f for f in glob.glob(f'{base}/{w}/*.xml') if 'grc' in os.path.basename(f))
         if not fs: 
             raise SystemExit(f"{e['id']}: no Greek file for {w}")
-        if e['id']!='diodorus': fs=[max(fs,key=lambda f:int(re.search(r'grc(\d+)',f)[1]))]      # latest edition
+        if e['id']!='diodorus': fs=[max(fs,key=lambda f:int(re.search(r'grc(\d+)',f)[1]))]      # highest file number, not always the latest print: Plutarch's Moralia is Bernardakis (1889), not Babbitt
         c=E.parse(f'{base}/{w}/__cts__.xml'); ti=' '.join(''.join(c.find('.//ti:title',CTS).itertext()).split())
         for f in fs: yield w,ti,f
 FUNC=set("""και δε μεν γαρ ουν αν τε ει εαν οτι ωσ ινα αλλα ο η το οι αι τα του τησ των τω τη τουσ τασ τον την ου μη
@@ -88,23 +88,24 @@ def named(S,T):
       f_men=f(c['μεν'],c['δε']),f_eis=f(c['εισ']+c['εσ'],c['εν']),f_ou=f(c['ου'],c['μη']),f_tt=f(tt,ss),f_kai=f(c['και'],c['δε']),f_hina=f(c['ινα'],c['οπωσ']),f_thelo=f(th,eth),
       n_senlen=n/len(S),f_kaiinit=sum(s[0]=='και' for s in S)/len(S),f_ttr=len(c)/n,n_idou=R('ιδου'),n_eipen=R('ειπεν','ειπον'))
 def main():
-    spec=json.load(open(f'{H}/greek_corpus.json')); os.makedirs(f'{H}/greek_texts',exist_ok=True); os.makedirs(f'{V}/data',exist_ok=True); X={}; chk=[]; bad=0
+    spec=json.load(open(f'{H}/greek_corpus.json')); os.makedirs(f'{H}/greek_texts',exist_ok=True); os.makedirs(f'{V}/data',exist_ok=True); X={}; HEIS={}; chk=[]; bad=0
     for e in spec:
-        S=[];tt=[];ws=[]
+        S=[];tt=[];ws=[]; h_=0
         
         for w,ti,f in files(e):
-            s_=sentences(text_of(f,set(e['drop']))); S+=s_; tt.append(ti); ws.append(os.path.basename(f))
+            t_=text_of(f,set(e['drop'])); h_+=len(re.findall(r'(?<![\u0370-\u03ff\u1f00-\u1fff])[εΕἑἙ][ἷἵἶ][ςσϲ](?![\u0370-\u03ff\u1f00-\u1fff])',t_)); s_=sentences(t_); S+=s_; tt.append(ti); ws.append(os.path.basename(f))
             if not s_: raise SystemExit(f"{e['id']}: {f} yields no words")
         T=[x for s in S for x in s]; c=collections.Counter(T)
         cnt=lambda st:sum(v for w,v in c.items() if w.startswith(st) or (len(st)>4 and st in w))
         m={s:cnt(s) for s in e['must']}; mn={s:cnt(s) for s in e['must_not']}; ok=all(v>=2 for v in m.values()) and all(v/len(T)<1e-3 for v in mn.values()); bad+=not ok
         chk.append(dict(id=e['id'],author=e['author'],work=e['work'],cts=f"{e['textgroup']}: {len(ws)} file(s)",catalogue_title='; '.join(dict.fromkeys(tt))[:160],words=len(T),
              signature='; '.join(f'{k} {v}' for k,v in m.items()),must_not='; '.join(f'{k} {v}' for k,v in mn.items()),opening=' '.join(T[:14]),passed=ok))
-        X[e['id']]=S; open(f"{H}/greek_texts/{e['id']}.txt",'w').write('\n'.join(' '.join(s) for s in S)); print(f"{'ok ' if ok else 'BAD'} {e['id']:<24}{len(T):>8}  {m} {mn or ''}",flush=True)
+        HEIS[e['id']]=h_; X[e['id']]=S; open(f"{H}/greek_texts/{e['id']}.txt",'w').write('\n'.join(' '.join(s) for s in S)); print(f"{'ok ' if ok else 'BAD'} {e['id']:<24}{len(T):>8}  {m} {mn or ''}",flush=True)
     grams={i:collections.Counter(tuple(T[j:j+7]) for T in [[x for s in S for x in s]] for j in range(len(T)-6)) for i,S in X.items()}; grp={e['id']:e['author_group'] for e in spec}; own=collections.defaultdict(set)
     for i,g in grams.items():
         for k in g: own[k].add(grp[i])
     for c in chk: g=grams[c['id']]; c['shared_7_word_runs']=round(sum(v for k,v in g.items() if len(own[k])>1)/max(sum(g.values()),1),4); c['passed']=c['passed'] and c['shared_7_word_runs']<=.05; bad+=c['shared_7_word_runs']>.05; print(c['id'],'shares',c['shared_7_word_runs']) if c['shared_7_word_runs']>.02 else None
+    pd.Series(HEIS,name='heis').rename_axis('text').to_csv(f'{H}/heis.csv')
     pd.DataFrame(chk).to_csv(f'{H}/identity_check.csv',index=False)
     if bad: raise SystemExit(f'{bad} text(s) failed the identity check')
     cf,c3,c4,cb=[collections.Counter() for _ in range(4)]

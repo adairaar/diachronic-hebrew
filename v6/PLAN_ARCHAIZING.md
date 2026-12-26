@@ -58,3 +58,13 @@ these spellings. Greek prose in the original says nothing directly about Hebrew 
 - The word lists for two pairs let in false matches (Αἰγινήτης under γίνομαι; Συρακούσιοι, Σύλλας, Συρία and ξύλον under
   σύν/ξύν). Corrected and rerun. First run: mixture AUC .833, p .0032; density .526, p .85.
 - Robustness checks on the mixture result were added (dropping each pair, each author, Herodotus).
+
+### After an independent review (26 December 2026)
+The reviewer reproduced the run and recomputed the main result with separate code and word lists (.84). Changes that followed:
+- **Density was misread.** It is now reported separately for forms Koine lost and forms already rare in Attic, which go
+  in opposite directions. The plan's reading ("near .5: density does not expose imitators") does not hold.
+- εἷς "one" was being counted as the preposition εἰς, because accents are stripped. Corrected for whole works
+  (`corpus/heis.csv`); the 228-word stretches still include it. No main figure changed.
+- Arrian's *Epictetus* (Koine) had been labelled an imitator in one comparison (imitators against later Koine). Corrected.
+- Added: `edition_check.py`; results by number of usable forms; strictness by author; calibrated incoherence.
+- Known and left alone: the source file used for Plutarch's *Moralia* is Bernardakis (1889), which is more mixed than Babbitt's Loeb.

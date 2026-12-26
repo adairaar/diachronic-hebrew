@@ -135,29 +135,58 @@ A model trained on non-Atticizing texts dates the 13 Atticizing texts 202 years 
 
 ## 10. Can known imitators be told from genuinely old texts?
 
-Planned in `PLAN_ARCHAIZING.md`. 12 Atticizing authors against 13 Classical ones. AUC is the chance that a random imitator scores higher than a random old author; .5 means no difference.
+Planned in `PLAN_ARCHAIZING.md`, then revised after an independent review (see its amendments). 12 Atticizing authors against 13 Classical ones. AUC is the chance that a random imitator scores higher than a random old author; .5 means no difference.
 
-| Whole works | AUC (95%) | p | corrected p |
-|---|---|---|---|
-| **Mixture** of older and later forms | 0.87 (0.71 to 0.98) | 0.0013 | 0.006 |
-| **Density** of older forms | 0.53 (0.29 to 0.74) | 0.8047 | 0.80 |
-| Channel gap (v5 statistic) | 0.81 (0.60 to 0.98) | 0.0073 | 0.026 |
-| Incoherence (v5 statistic) | 0.06 (0.00 to 0.17) | 0.0003 | 0.002 |
-| Dispersion (v5 statistic) | 0.39 (0.17 to 0.62) | 0.3759 | 0.752 |
-| Misfit (v5 statistic) | 0.19 (0.03 to 0.38) | 0.0065 | 0.026 |
+### Mixture of older and later forms
 
-Version 5 reported that imitators could not be detected. **That was wrong.** Whole works by imitators mix older and later forms more than the genuinely old do. The result holds when any one pair of forms (0.81 to 0.89) or any one author is dropped. It does not single out imitation: ordinary Koine of the same period is just as mixed (AUC 0.51). Nor does it catch everyone: 7 of 12 imitators are no more mixed than the most mixed old author. Density shows no difference, though the interval is wide.
-
-Three of the four v5 statistics do separate the groups, but two of them in the direction opposite to the one v5 expected: the imitators' evidence is more coherent, not less.
-
-| Other procedures | whole works | about 228 words (the Song of the Sea) |
+| Whole works | AUC (95%) | p |
 |---|---|---|
-| Mixture, AUC | 0.87 | 0.57 |
-| Classifier shown other known imitators, AUC | 0.92 (p 0.001) | 0.76 |
-| The same, grammar features only | 0.82 | 0.66 |
-| Imitators taken for old when compared with an early and a late corpus | 33% | 43% |
-| Genuinely old texts taken for old by the same procedure | 92% | 75% |
+| All seven pairs | 0.87 (0.71 to 0.98) | 0.0013 |
+| Four pairs that separate Classical from Koine | 0.80 (0.61 to 0.96) | 0.0079 |
+| Ordinary Koine after 30 BCE instead of the old authors | 0.51 (0.29 to 0.72) | 0.9120 |
 
-Displacement: imitators are dated earlier than ordinary contemporaries, but not clearly so (p 0.053). It grows with strictness of imitation (rho -0.69, p 0.016; medians -136, -83, +47 years from strict to loose), but the strictness codes were assigned after the v5 displacements were seen, so this is a hypothesis.
+Imitators mix forms more than the genuinely old do (corrected p 0.006). **Mixture marks a late text, not an imitation:** ordinary Koine is just as mixed. It does not catch everyone: 3 of 12 imitators are no more mixed than Demosthenes, the second most mixed old author (7 of 12 if the limit is set by Aeneas Tacticus alone).
 
-Limits: the seven pairs of forms come from general knowledge of Atticism; copyists and editors have regularized these spellings; Greek prose says nothing directly about Hebrew verse.
+**Editors change these forms.** In 66 comparisons of two editions of the same work, the mixture score moved by a median of 0.03, but by more than .1 in 24% of them and by up to 0.40. The gap between the two groups is 0.17. The result is about modern editions; no manuscript evidence was consulted.
+
+### Density of older forms
+
+| Pairs | AUC, all old authors (95%) | p | without Herodotus | p |
+|---|---|---|---|---|
+| Forms Koine lost (ττ, γιγνομαι) | 0.31 (0.12 to 0.54) | 0.1176 | 0.26 | 0.043 |
+| All four pairs that separate Classical from Koine | 0.37 (0.15 to 0.60) | 0.2747 | 0.31 | 0.132 |
+| Forms already rare in Attic (ξυν, εσ) | 0.76 (0.55 to 0.94) | 0.0257 | 0.81 | 0.010 |
+| All seven averaged | 0.53 (0.29 to 0.74) | 0.8051 | | |
+
+The average is near .5 only because two opposite differences cancel. Imitators tend to use *fewer* of the forms that Koine lost, and *more* of the forms that were already rare in Attic. **So "density does not separate them" is not supported.** What holds is weaker: high density can be imitated. Aristides uses the older form every time in three of the pairs.
+
+### Length
+
+A stretch of 228 words, the length of the Song of the Sea, holds about 5 usable forms in Greek prose.
+
+| Usable forms | 6 | 10 | 20 | 40 | 80 |
+|---|---|---|---|---|---|
+| Mixture, AUC | 0.58 | 0.62 | 0.68 | 0.72 | 0.75 |
+
+In stretches of 228 words the AUC is 0.57. Some mixture shows up in 18% of the imitators' stretches, 5% of old ones and 9% of ordinary later ones. So its absence from a short text says almost nothing. What limits the test is the number of usable forms, not of words.
+
+### Classifiers
+
+| | whole works | 228 words |
+|---|---|---|
+| Trained on other imitators and old authors, AUC | 0.92 (p 0.001) | 0.76 |
+| Trained only on Classical and Koine, shown no imitator, AUC | 0.94 | |
+| Imitators against ordinary later Koine, AUC | 0.85 (p 0.010) | 0.67 |
+| Share landing on the old side: imitators | 33% | 43% |
+| Share landing on the old side: ordinary later Koine | 6% | 22% |
+| Share landing on the old side: genuinely old | 92% | 75% |
+
+With securely dated texts of both periods to learn from, whole works by imitators can be told from old ones. Hebrew has no such reference corpus for early verse.
+
+### Displacement and the version 5 statistics
+
+Imitators are dated earlier than ordinary contemporaries, but not clearly so (p 0.053). By author, the link with strictness is rho -0.59, p 0.07, using codes assigned after the first results were seen: not established.
+
+Version 5 said imitators could not be detected. It never measured mixture; it compared them with all other texts, late ones included; and it read scores well below .5 as failure. Its "incoherence" statistic looks strong (0.06) only until its three channels are put on one scale (0.38, p 0.32), so nothing is claimed from it. Part of the version 5 conclusion survives: mixture does not separate imitators from ordinary late prose.
+
+Limits: the seven pairs come from general knowledge of Atticism, and they carry dialect as well as date. Greek prose spelling says nothing directly about Hebrew verse.

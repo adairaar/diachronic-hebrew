@@ -1,0 +1,1064 @@
+{
+ "works": [
+  {
+   "work": "tlg0007.tlg081",
+   "files": [
+    "tlg0007.tlg081.perseus-grc3.xml",
+    "tlg0007.tlg081.perseus-grc4.xml"
+   ],
+   "years": [
+    1931,
+    1889
+   ],
+   "mixture": [
+    0.15689795918367347,
+    0.163265306122449
+   ],
+   "pairs": 5
+  },
+  {
+   "work": "tlg0007.tlg082",
+   "files": [
+    "tlg0007.tlg082.perseus-grc3.xml",
+    "tlg0007.tlg082.perseus-grc4.xml"
+   ],
+   "years": [
+    1931,
+    1889
+   ],
+   "mixture": [
+    0.07835905216942145,
+    0.3448562197176431
+   ],
+   "pairs": 3
+  },
+  {
+   "work": "tlg0007.tlg083",
+   "files": [
+    "tlg0007.tlg083.perseus-grc3.xml",
+    "tlg0007.tlg083.perseus-grc4.xml"
+   ],
+   "years": [
+    1931,
+    1889
+   ],
+   "mixture": [
+    0.02082390221819831,
+    0.11136260751471251
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0007.tlg084a",
+   "files": [
+    "tlg0007.tlg084a.perseus-grc3.xml",
+    "tlg0007.tlg084a.perseus-grc4.xml"
+   ],
+   "years": [
+    1936,
+    1889
+   ],
+   "mixture": [
+    0.015621063240110911,
+    0.06759035643680068
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0007.tlg084b",
+   "files": [
+    "tlg0007.tlg084b.perseus-grc3.xml",
+    "tlg0007.tlg084b.perseus-grc4.xml"
+   ],
+   "years": [
+    1936,
+    1889
+   ],
+   "mixture": [
+    0.1214553270133578,
+    0.30545053560176433
+   ],
+   "pairs": 3
+  },
+  {
+   "work": "tlg0007.tlg085",
+   "files": [
+    "tlg0007.tlg085.perseus-grc3.xml",
+    "tlg0007.tlg085.perseus-grc4.xml"
+   ],
+   "years": [
+    1936,
+    1889
+   ],
+   "mixture": [
+    0.07133058984910837,
+    0.07008264462809917
+   ],
+   "pairs": 2
+  },
+  {
+   "work": "tlg0007.tlg086",
+   "files": [
+    "tlg0007.tlg086.perseus-grc3.xml",
+    "tlg0007.tlg086.perseus-grc4.xml"
+   ],
+   "years": [
+    1936,
+    1889
+   ],
+   "mixture": [
+    0.0,
+    0.25854108956602034
+   ],
+   "pairs": 3
+  },
+  {
+   "work": "tlg0007.tlg087",
+   "files": [
+    "tlg0007.tlg087.perseus-grc3.xml",
+    "tlg0007.tlg087.perseus-grc4.xml"
+   ],
+   "years": [
+    1936,
+    1889
+   ],
+   "mixture": [
+    0.03806228373702423,
+    0.2351020408163265
+   ],
+   "pairs": 3
+  },
+  {
+   "work": "tlg0007.tlg088",
+   "files": [
+    "tlg0007.tlg088.perseus-grc3.xml",
+    "tlg0007.tlg088.perseus-grc4.xml"
+   ],
+   "years": [
+    1936,
+    1889
+   ],
+   "mixture": [
+    0.23878386893509762,
+    0.18333333333333332
+   ],
+   "pairs": 3
+  },
+  {
+   "work": "tlg0011.tlg003",
+   "files": [
+    "tlg0011.tlg003.1st1K-grc1.xml",
+    "tlg0011.tlg003.1st1K-grc2.xml"
+   ],
+   "years": [
+    1866,
+    1924
+   ],
+   "mixture": [
+    0.47864376084073057,
+    0.4913821673525377
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0011.tlg003",
+   "files": [
+    "tlg0011.tlg003.1st1K-grc1.xml",
+    "tlg0011.tlg003.perseus-grc2.xml"
+   ],
+   "years": [
+    1866,
+    1913
+   ],
+   "mixture": [
+    0.47864376084073057,
+    0.441999451303155
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0011.tlg003",
+   "files": [
+    "tlg0011.tlg003.1st1K-grc2.xml",
+    "tlg0011.tlg003.perseus-grc2.xml"
+   ],
+   "years": [
+    1924,
+    1913
+   ],
+   "mixture": [
+    0.4913821673525377,
+    0.441999451303155
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0057.tlg001",
+   "files": [
+    "tlg0057.tlg001.1st1K-grc1.xml",
+    "tlg0057.tlg001.1st1K-grc2.xml"
+   ],
+   "years": [
+    1821,
+    1894
+   ],
+   "mixture": [
+    0.35834710743801645,
+    0.24523997370151218
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0057.tlg009",
+   "files": [
+    "tlg0057.tlg009.1st1K-grc1.xml",
+    "tlg0057.tlg009.1st1K-grc2.xml"
+   ],
+   "years": [
+    1821,
+    1904
+   ],
+   "mixture": [
+    0.30717088471230564,
+    0.11482052528413368
+   ],
+   "pairs": 6
+  },
+  {
+   "work": "tlg0057.tlg010",
+   "files": [
+    "tlg0057.tlg010.1st1K-grc1.xml",
+    "tlg0057.tlg010.perseus-grc2.xml"
+   ],
+   "years": [
+    1821,
+    1916
+   ],
+   "mixture": [
+    0.3387829105418963,
+    0.06684566793196613
+   ],
+   "pairs": 6
+  },
+  {
+   "work": "tlg0062.tlg053",
+   "files": [
+    "tlg0062.tlg053.perseus-grc2.xml",
+    "tlg0062.tlg053.perseus-grc3.xml"
+   ],
+   "years": [
+    1913,
+    1959
+   ],
+   "mixture": [
+    0.33333300303871055,
+    0.30884058769771755
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0062.tlg055",
+   "files": [
+    "tlg0062.tlg055.perseus-grc2.xml",
+    "tlg0062.tlg055.perseus-grc3.xml"
+   ],
+   "years": [
+    1913,
+    1959
+   ],
+   "mixture": [
+    0.35008588630476944,
+    0.47008901000322845
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0062.tlg059",
+   "files": [
+    "tlg0062.tlg059.perseus-grc2.xml",
+    "tlg0062.tlg059.perseus-grc3.xml"
+   ],
+   "years": [
+    1909,
+    1959
+   ],
+   "mixture": [
+    0.3596296296296297,
+    0.3596296296296297
+   ],
+   "pairs": 3
+  },
+  {
+   "work": "tlg0062.tlg063",
+   "files": [
+    "tlg0062.tlg063.perseus-grc2.xml",
+    "tlg0062.tlg063.perseus-grc3.xml"
+   ],
+   "years": [
+    1909,
+    1959
+   ],
+   "mixture": [
+    0.34268530853450896,
+    0.3431263709322579
+   ],
+   "pairs": 6
+  },
+  {
+   "work": "tlg0062.tlg065",
+   "files": [
+    "tlg0062.tlg065.perseus-grc2.xml",
+    "tlg0062.tlg065.perseus-grc3.xml"
+   ],
+   "years": [
+    1913,
+    1959
+   ],
+   "mixture": [
+    0.38875044499822003,
+    0.32894268422926304
+   ],
+   "pairs": 2
+  },
+  {
+   "work": "tlg0062.tlg066",
+   "files": [
+    "tlg0062.tlg066.perseus-grc2.xml",
+    "tlg0062.tlg066.perseus-grc3.xml"
+   ],
+   "years": [
+    1909,
+    1961
+   ],
+   "mixture": [
+    0.18037454316320103,
+    0.24307548209366392
+   ],
+   "pairs": 3
+  },
+  {
+   "work": "tlg0062.tlg067",
+   "files": [
+    "tlg0062.tlg067.perseus-grc2.xml",
+    "tlg0062.tlg067.perseus-grc3.xml"
+   ],
+   "years": [
+    1909,
+    1961
+   ],
+   "mixture": [
+    0.3813657407407407,
+    0.582409972299169
+   ],
+   "pairs": 3
+  },
+  {
+   "work": "tlg0062.tlg068",
+   "files": [
+    "tlg0062.tlg068.perseus-grc2.xml",
+    "tlg0062.tlg068.perseus-grc3.xml"
+   ],
+   "years": [
+    1909,
+    1961
+   ],
+   "mixture": [
+    0.40674556213017754,
+    0.8060302971997464
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0062.tlg069",
+   "files": [
+    "tlg0062.tlg069.perseus-grc2.xml",
+    "tlg0062.tlg069.perseus-grc3.xml"
+   ],
+   "years": [
+    1913,
+    1961
+   ],
+   "mixture": [
+    0.43261415772109046,
+    0.4506734878369494
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0085.tlg001",
+   "files": [
+    "tlg0085.tlg001.1st1K-grc1.xml",
+    "tlg0085.tlg001.perseus-grc2.xml"
+   ],
+   "years": [
+    1902,
+    1922
+   ],
+   "mixture": [
+    0.41256925207756234,
+    0.43726677502804423
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0085.tlg002",
+   "files": [
+    "tlg0085.tlg002.1st1K-grc1.xml",
+    "tlg0085.tlg002.perseus-grc2.xml"
+   ],
+   "years": [
+    1902,
+    1922
+   ],
+   "mixture": [
+    0.636203892733564,
+    0.5648788927335641
+   ],
+   "pairs": 3
+  },
+  {
+   "work": "tlg0085.tlg003",
+   "files": [
+    "tlg0085.tlg003.1st1K-grc1.xml",
+    "tlg0085.tlg003.perseus-grc2.xml"
+   ],
+   "years": [
+    1902,
+    1922
+   ],
+   "mixture": [
+    0.460414737654321,
+    0.506485260770975
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0085.tlg004",
+   "files": [
+    "tlg0085.tlg004.1st1K-grc1.xml",
+    "tlg0085.tlg004.perseus-grc2.xml"
+   ],
+   "years": [
+    1902,
+    1922
+   ],
+   "mixture": [
+    0.49676485924750846,
+    0.49676485924750846
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0085.tlg005",
+   "files": [
+    "tlg0085.tlg005.1st1K-grc1.xml",
+    "tlg0085.tlg005.perseus-grc2.xml"
+   ],
+   "years": [
+    1902,
+    1926
+   ],
+   "mixture": [
+    0.6247803402646502,
+    0.5611025804032798
+   ],
+   "pairs": 3
+  },
+  {
+   "work": "tlg0085.tlg006",
+   "files": [
+    "tlg0085.tlg006.1st1K-grc1.xml",
+    "tlg0085.tlg006.perseus-grc2.xml"
+   ],
+   "years": [
+    1902,
+    1926
+   ],
+   "mixture": [
+    0.49358517788004963,
+    0.49667159763313606
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0085.tlg007",
+   "files": [
+    "tlg0085.tlg007.1st1K-grc1.xml",
+    "tlg0085.tlg007.perseus-grc2.xml"
+   ],
+   "years": [
+    1902,
+    1926
+   ],
+   "mixture": [
+    0.6274562008827743,
+    0.6639118457300276
+   ],
+   "pairs": 3
+  },
+  {
+   "work": "tlg0086.tlg001",
+   "files": [
+    "tlg0086.tlg001.1st1K-grc1.xml",
+    "tlg0086.tlg001.1st1K-grc2.xml"
+   ],
+   "years": [
+    1837,
+    1964
+   ],
+   "mixture": [
+    0.011560803122326591,
+    0.06596498552430936
+   ],
+   "pairs": 5
+  },
+  {
+   "work": "tlg0086.tlg002",
+   "files": [
+    "tlg0086.tlg002.1st1K-grc1.xml",
+    "tlg0086.tlg002.1st1K-grc2.xml"
+   ],
+   "years": [
+    1837,
+    1956
+   ],
+   "mixture": [
+    0.22363100431149174,
+    0.12114186830396549
+   ],
+   "pairs": 5
+  },
+  {
+   "work": "tlg0086.tlg003",
+   "files": [
+    "tlg0086.tlg003.1st1K-grc1.xml",
+    "tlg0086.tlg003.perseus-grc2.xml"
+   ],
+   "years": [
+    1903,
+    1920
+   ],
+   "mixture": [
+    0.02887820966896599,
+    0.04834691988414107
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0086.tlg013",
+   "files": [
+    "tlg0086.tlg013.1st1K-grc1.xml",
+    "tlg0086.tlg013.1st1K-grc2.xml"
+   ],
+   "years": [
+    1955,
+    1881
+   ],
+   "mixture": [
+    0.05181056106068672,
+    0.21671587402340992
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0086.tlg026",
+   "files": [
+    "tlg0086.tlg026.1st1K-grc1.xml",
+    "tlg0086.tlg026.1st1K-grc2.xml"
+   ],
+   "years": [
+    1837,
+    1919
+   ],
+   "mixture": [
+    0.27395083436114864,
+    0.005128068870230612
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0086.tlg034",
+   "files": [
+    "tlg0086.tlg034.digicorpus-grc2.xml",
+    "tlg0086.tlg034.perseus-grc2.xml"
+   ],
+   "years": [
+    1837,
+    1965
+   ],
+   "mixture": [
+    0.1971668684854856,
+    0.26380873572943647
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0363.tlg007",
+   "files": [
+    "tlg0363.tlg007.1st1K-grc1.xml",
+    "tlg0363.tlg007.perseus-grc2.xml"
+   ],
+   "years": [
+    1954,
+    1964
+   ],
+   "mixture": [
+    0.22971476580550304,
+    0.06085735913883554
+   ],
+   "pairs": 5
+  },
+  {
+   "work": "tlg0527.tlg034",
+   "files": [
+    "tlg0527.tlg034.1st1K-grc1.xml",
+    "tlg0527.tlg034.1st1K-grc2.xml"
+   ],
+   "years": [
+    1909,
+    1896
+   ],
+   "mixture": [
+    0.1734376472806108,
+    0.17349479402444545
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0527.tlg048",
+   "files": [
+    "tlg0527.tlg048.1st1K-grc1.xml",
+    "tlg0527.tlg048.1st1K-grc2.xml"
+   ],
+   "years": [
+    1905,
+    1904
+   ],
+   "mixture": [
+    0.21534269238485326,
+    0.208111498262036
+   ],
+   "pairs": 3
+  },
+  {
+   "work": "tlg0555.tlg001",
+   "files": [
+    "tlg0555.tlg001.1st1K-grc1.xml",
+    "tlg0555.tlg001.perseus-grc2.xml"
+   ],
+   "years": [
+    1905,
+    1919
+   ],
+   "mixture": [
+    0.30788802571182144,
+    0.30781835277416597
+   ],
+   "pairs": 5
+  },
+  {
+   "work": "tlg0555.tlg006",
+   "files": [
+    "tlg0555.tlg006.1st1K-grc1.xml",
+    "tlg0555.tlg006.perseus-grc2.xml"
+   ],
+   "years": [
+    1909,
+    1919
+   ],
+   "mixture": [
+    0.23875114784205692,
+    0.24349635796045785
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0627.tlg001",
+   "files": [
+    "tlg0627.tlg001.1st1K-grc1.xml",
+    "tlg0627.tlg001.perseus-grc2.xml"
+   ],
+   "years": [
+    1839,
+    1923
+   ],
+   "mixture": [
+    0.11959876543209873,
+    0.0
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0627.tlg002",
+   "files": [
+    "tlg0627.tlg002.1st1K-grc1.xml",
+    "tlg0627.tlg002.perseus-grc2.xml"
+   ],
+   "years": [
+    1840,
+    1923
+   ],
+   "mixture": [
+    0.0,
+    0.02629656683710738
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0627.tlg003",
+   "files": [
+    "tlg0627.tlg003.1st1K-grc1.xml",
+    "tlg0627.tlg003.perseus-grc2.xml"
+   ],
+   "years": [
+    1840,
+    1961
+   ],
+   "mixture": [
+    0.0,
+    0.0
+   ],
+   "pairs": 5
+  },
+  {
+   "work": "tlg0627.tlg004",
+   "files": [
+    "tlg0627.tlg004.1st1K-grc1.xml",
+    "tlg0627.tlg004.perseus-grc2.xml"
+   ],
+   "years": [
+    1840,
+    1961
+   ],
+   "mixture": [
+    0.0,
+    0.0
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0627.tlg005",
+   "files": [
+    "tlg0627.tlg005.1st1K-grc1.xml",
+    "tlg0627.tlg005.perseus-grc2.xml"
+   ],
+   "years": [
+    1840,
+    1961
+   ],
+   "mixture": [
+    0.15608646229517575,
+    0.15608646229517575
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0627.tlg007",
+   "files": [
+    "tlg0627.tlg007.1st1K-grc1.xml",
+    "tlg0627.tlg007.perseus-grc2.xml"
+   ],
+   "years": [
+    1841,
+    1961
+   ],
+   "mixture": [
+    0.40612114554652134,
+    0.40612114554652134
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0627.tlg008",
+   "files": [
+    "tlg0627.tlg008.1st1K-grc1.xml",
+    "tlg0627.tlg008.perseus-grc2.xml"
+   ],
+   "years": [
+    1841,
+    1961
+   ],
+   "mixture": [
+    0.06995884773662554,
+    0.06995884773662554
+   ],
+   "pairs": 3
+  },
+  {
+   "work": "tlg0627.tlg009",
+   "files": [
+    "tlg0627.tlg009.1st1K-grc1.xml",
+    "tlg0627.tlg009.perseus-grc2.xml"
+   ],
+   "years": [
+    1841,
+    1961
+   ],
+   "mixture": [
+    0.08737654320987653,
+    0.08737654320987653
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0627.tlg010",
+   "files": [
+    "tlg0627.tlg010.1st1K-grc1.xml",
+    "tlg0627.tlg010.perseus-grc2.xml"
+   ],
+   "years": [
+    1844,
+    1961
+   ],
+   "mixture": [
+    0.08153758193036217,
+    0.08525295149051729
+   ],
+   "pairs": 5
+  },
+  {
+   "work": "tlg0627.tlg011",
+   "files": [
+    "tlg0627.tlg011.1st1K-grc1.xml",
+    "tlg0627.tlg011.perseus-grc2.xml"
+   ],
+   "years": [
+    1844,
+    1961
+   ],
+   "mixture": [
+    0.35040000000000004,
+    0.351400472025545
+   ],
+   "pairs": 3
+  },
+  {
+   "work": "tlg0627.tlg012",
+   "files": [
+    "tlg0627.tlg012.1st1K-grc1.xml",
+    "tlg0627.tlg012.perseus-grc2.xml"
+   ],
+   "years": [
+    1844,
+    1961
+   ],
+   "mixture": [
+    0.20893482345995817,
+    0.20893482345995817
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0627.tlg027",
+   "files": [
+    "tlg0627.tlg027.1st1K-grc1.xml",
+    "tlg0627.tlg027.perseus-grc2.xml"
+   ],
+   "years": [
+    1849,
+    1961
+   ],
+   "mixture": [
+    0.23714416896235077,
+    0.23737015121630503
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg0627.tlg028",
+   "files": [
+    "tlg0627.tlg028.1st1K-grc1.xml",
+    "tlg0627.tlg028.perseus-grc2.xml"
+   ],
+   "years": [
+    1849,
+    1961
+   ],
+   "mixture": [
+    0.21990740740740744,
+    0.21990740740740744
+   ],
+   "pairs": 3
+  },
+  {
+   "work": "tlg1205.tlg001",
+   "files": [
+    "tlg1205.tlg001.perseus-grc1.xml",
+    "tlg1205.tlg001.perseus-grc2.xml"
+   ],
+   "years": [
+    1857,
+    1876
+   ],
+   "mixture": [
+    0.29185776925072393,
+    0.29185776925072393
+   ],
+   "pairs": 4
+  },
+  {
+   "work": "tlg1205.tlg002",
+   "files": [
+    "tlg1205.tlg002.perseus-grc1.xml",
+    "tlg1205.tlg002.perseus-grc2.xml"
+   ],
+   "years": [
+    1857,
+    1876
+   ],
+   "mixture": [
+    0.03988919667590031,
+    0.03988919667590031
+   ],
+   "pairs": 5
+  },
+  {
+   "work": "tlg1463.tlg001",
+   "files": [
+    "tlg1463.tlg001.1st1K-grc1.xml",
+    "tlg1463.tlg001.1st1K-grc2.xml"
+   ],
+   "years": [
+    1905,
+    1901
+   ],
+   "mixture": [
+    0.1346502057613169,
+    0.1851851851851852
+   ],
+   "pairs": 3
+  },
+  {
+   "work": "tlg1725.tlg001",
+   "files": [
+    "tlg1725.tlg001.perseus-grc1.xml",
+    "tlg1725.tlg001.perseus-grc2.xml"
+   ],
+   "years": [
+    1852,
+    1861
+   ],
+   "mixture": [
+    0.048102561528894,
+    0.03964054757705551
+   ],
+   "pairs": 6
+  },
+  {
+   "work": "tlg1799.tlg015",
+   "files": [
+    "tlg1799.tlg015.1st1K-grc1.xml",
+    "tlg1799.tlg015.1st1K-grc2.xml"
+   ],
+   "years": [
+    1916,
+    1895
+   ],
+   "mixture": [
+    0.3155818540433925,
+    0.32190214906264286
+   ],
+   "pairs": 3
+  },
+  {
+   "work": "tlg2018.tlg002",
+   "files": [
+    "tlg2018.tlg002.1st1K-grc1.xml",
+    "tlg2018.tlg002.1st1K-grc2.xml"
+   ],
+   "years": [
+    1926,
+    1871
+   ],
+   "mixture": [
+    0.4079650134548976,
+    0.4028816581389702
+   ],
+   "pairs": 7
+  },
+  {
+   "work": "tlg2018.tlg002",
+   "files": [
+    "tlg2018.tlg002.1st1K-grc2.xml",
+    "tlg2018.tlg002.perseus-grc2.xml"
+   ],
+   "years": [
+    1871,
+    1926
+   ],
+   "mixture": [
+    0.4028816581389702,
+    0.4141574575366156
+   ],
+   "pairs": 7
+  },
+  {
+   "work": "tlg2115.tlg060",
+   "files": [
+    "tlg2115.tlg060.opp-grc1.xml",
+    "tlg2115.tlg060.perseus-grc1.xml"
+   ],
+   "years": [
+    1916,
+    1859
+   ],
+   "mixture": [
+    0.2648164371777674,
+    0.2388565854357241
+   ],
+   "pairs": 7
+  },
+  {
+   "work": "tlg2703.tlg001",
+   "files": [
+    "tlg2703.tlg001.1st1K-grc1.xml",
+    "tlg2703.tlg001.1st1K-grc2.xml"
+   ],
+   "years": [
+    1839,
+    1884
+   ],
+   "mixture": [
+    0.35928789468920286,
+    0.3666798136749105
+   ],
+   "pairs": 7
+  },
+  {
+   "work": "tlg4089.tlg003",
+   "files": [
+    "tlg4089.tlg003.1st1K-grc1.xml",
+    "tlg4089.tlg003.opp-grc1.xml"
+   ],
+   "years": [
+    1864,
+    1911
+   ],
+   "mixture": [
+    0.3565283986506937,
+    0.5112959075308269
+   ],
+   "pairs": 7
+  },
+  {
+   "work": "tlg7000.tlg001",
+   "files": [
+    "tlg7000.tlg001.perseus-grc8.xml",
+    "tlg7000.tlg001.perseus-grc9.xml"
+   ],
+   "years": [
+    1917,
+    1918
+   ],
+   "mixture": [
+    0.5495280334838917,
+    0.4779129621752358
+   ],
+   "pairs": 5
+  }
+ ],
+ "n": 66,
+ "median_change": 0.025328687346262604,
+ "share_changed_by_more_than_a_tenth": 0.24242424242424243,
+ "largest": 0.39928473506956885
+}
