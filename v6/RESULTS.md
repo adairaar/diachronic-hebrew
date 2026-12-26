@@ -23,7 +23,7 @@ Authors held out.
 
 Pairs of histories placed in the right order: 97% when one is BCE and one CE, 58% within BCE (p 0.27), 74% within CE (p 0.011). Leaving out any one text gives rho 0.75 to 0.86. The control is strong for prose history and the Classical register, weak for Koine, and absent for philosophy, oratory and the Atticizers.
 
-Guessing each text's register average, with no language, gives an error of 104 years in prose history, against 109 for the model, but orders the texts much less well (rho 0.36 against 0.83).
+Guessing each text's register average, with no language, gives an error of 104 years in prose history, against 109 for the model. Knowing only the register orders the histories at rho 0.65; the model reaches 0.85 (centered). Over all texts the register does better than the model (0.82 against 0.60). An earlier version of this page compared the model with a held-out register rule (rho .36), which leave-one-out bias makes look worse than it is.
 
 ## 2. A handbook index of nine features does not date Greek texts inside a genre
 

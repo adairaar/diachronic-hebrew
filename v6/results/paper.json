@@ -1419,6 +1419,10 @@
  },
  "all_25_books": {
   "n": 25,
+  "centered": 0.6191763854022886,
+  "p_centered": 0.004997501249375313,
+  "p_centered_within_genre": 0.1489255372313843,
+  "null_centered_within_genre": 0.4851755258749276,
   "mae": 106.14704062803035,
   "baseline_mae": 143.0,
   "spearman": 0.5675783532854312,
@@ -1536,5 +1540,9 @@
     "late": 0.011363636363636364
    }
   }
+ },
+ "register_only_order": {
+  "all texts": 0.8237129546537668,
+  "prose history": 0.650789462720938
  }
 }
