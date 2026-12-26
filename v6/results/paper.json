@@ -1,0 +1,1540 @@
+{
+ "one_ruler": {
+  "P vs JE": {
+   "n": [
+    106,
+    73
+   ],
+   "distance": 11.5848635468326,
+   "ci95": [
+    9.02257033020492,
+    13.908152100202727
+   ],
+   "raw": 12.517990837435974,
+   "noise": 4.742471002272993
+  },
+  "D vs P": {
+   "n": [
+    38,
+    106
+   ],
+   "distance": 11.560843166639497,
+   "ci95": [
+    9.466168366979625,
+    13.309593176430216
+   ],
+   "raw": 12.669372298516636,
+   "noise": 5.182653732865584
+  },
+  "D vs JE": {
+   "n": [
+    38,
+    73
+   ],
+   "distance": 11.315615085749226,
+   "ci95": [
+    9.040560449495558,
+    13.435643319542425
+   ],
+   "raw": 12.456803016702265,
+   "noise": 5.208531139206831
+  },
+  "Joshua-Kings vs JE": {
+   "n": [
+    193,
+    73
+   ],
+   "distance": 5.783061881896638,
+   "ci95": [
+    4.315170710310355,
+    7.414798978415352
+   ],
+   "raw": 6.9851729744502755,
+   "noise": 3.917759149455798
+  },
+  "H vs P in Leviticus": {
+   "n": [
+    12,
+    21
+   ],
+   "distance": 13.196003107963096,
+   "ci95": [
+    5.83424074134973,
+    18.246966379592152
+   ],
+   "raw": 17.021347950865692,
+   "noise": 10.751362148075378
+  },
+  "D code vs frame": {
+   "n": [
+    14,
+    23
+   ],
+   "distance": 8.33064841020895,
+   "ci95": [
+    3.7291701565985496,
+    11.315940635229287
+   ],
+   "raw": 11.082363995465194,
+   "noise": 7.308836350163159
+  },
+  "Jeremiah prose vs oracles": {
+   "n": [
+    30,
+    28
+   ],
+   "distance": 11.345198354735114,
+   "ci95": [
+    8.51270590364993,
+    13.541987537577098
+   ],
+   "raw": 12.847584938844664,
+   "noise": 6.02884010839099
+  },
+  "Isaiah 1-39 vs 40-55": {
+   "n": [
+    26,
+    11
+   ],
+   "distance": 13.208788649426765,
+   "ci95": [
+    9.780912541187973,
+    16.40383873457797
+   ],
+   "raw": 15.840136529241189,
+   "noise": 8.742872964865482
+  },
+  "Isaiah 40-55 vs 56-66": {
+   "n": [
+    11,
+    7
+   ],
+   "distance": 10.115958954417636,
+   "ci95": [
+    0.0,
+    14.387668988676074
+   ],
+   "raw": 15.32077078399249,
+   "noise": 11.506232739179907
+  },
+  "Isaiah 1-39 vs 56-66": {
+   "n": [
+    26,
+    7
+   ],
+   "distance": 7.962606170013073,
+   "ci95": [
+    0.0,
+    12.339980791510552
+   ],
+   "raw": 12.473999666878251,
+   "noise": 9.601956606366667
+  },
+  "Isaiah 40-55 vs Ezekiel": {
+   "n": [
+    11,
+    51
+   ],
+   "distance": 16.898534068682356,
+   "ci95": [
+    13.987151232715838,
+    19.85650414055143
+   ],
+   "raw": 19.066527395671713,
+   "noise": 8.830176286999134
+  },
+  "Chronicles vs Samuel-Kings": {
+   "n": [
+    69,
+    137
+   ],
+   "distance": 9.094199351154476,
+   "ci95": [
+    6.024763579547092,
+    12.067732707572757
+   ],
+   "raw": 9.972603925332672,
+   "noise": 4.0924769043969125
+  },
+  "prophecy before vs after 586": {
+   "n": [
+    74,
+    86
+   ],
+   "distance": 5.384758006489101,
+   "ci95": [
+    2.3737422949513944,
+    8.011412769808048
+   ],
+   "raw": 7.144577201337909,
+   "noise": 4.6956750949601425,
+   "years_between_group_means": 138.83720930232562
+  }
+ },
+ "book_pairs": {
+  "books": [
+   "Amos",
+   "Hosea",
+   "Micah",
+   "Ezekiel",
+   "Isaiah_1",
+   "Isaiah_2",
+   "Isaiah_3",
+   "Zechariah_1",
+   "Zechariah_2",
+   "Jer_oracle"
+  ],
+  "pairs": 45,
+  "cross_era": 25,
+  "mean_cross": 11.922153259264729,
+  "mean_same": 11.827630446346095,
+  "rho_with_years": -0.014430680522344912,
+  "p_rho": 0.48990201959608076,
+  "p_difference": 0.34813037392521495,
+  "distances": {
+   "Amos / Hosea": [
+    12.711876135315393,
+    15.0
+   ],
+   "Amos / Micah": [
+    6.852513591068421,
+    35.0
+   ],
+   "Amos / Ezekiel": [
+    9.545317921176046,
+    180.0
+   ],
+   "Amos / Isaiah_1": [
+    8.152980384137143,
+    40.0
+   ],
+   "Amos / Isaiah_2": [
+    14.27308228582095,
+    215.0
+   ],
+   "Amos / Isaiah_3": [
+    11.066711469865133,
+    360.0
+   ],
+   "Amos / Zechariah_1": [
+    14.41450644803824,
+    242.0
+   ],
+   "Amos / Zechariah_2": [
+    10.864560072209569,
+    410.0
+   ],
+   "Amos / Jer_oracle": [
+    6.228598128494528,
+    155.0
+   ],
+   "Hosea / Micah": [
+    10.357840769257532,
+    20.0
+   ],
+   "Hosea / Ezekiel": [
+    13.051670933396727,
+    165.0
+   ],
+   "Hosea / Isaiah_1": [
+    11.321800768832672,
+    25.0
+   ],
+   "Hosea / Isaiah_2": [
+    13.155526269067732,
+    200.0
+   ],
+   "Hosea / Isaiah_3": [
+    10.829433907996979,
+    345.0
+   ],
+   "Hosea / Zechariah_1": [
+    19.24886061620009,
+    227.0
+   ],
+   "Hosea / Zechariah_2": [
+    11.730486153112357,
+    395.0
+   ],
+   "Hosea / Jer_oracle": [
+    11.175158202898055,
+    140.0
+   ],
+   "Micah / Ezekiel": [
+    11.800895306446368,
+    145.0
+   ],
+   "Micah / Isaiah_1": [
+    8.036301556866372,
+    5.0
+   ],
+   "Micah / Isaiah_2": [
+    11.781394314266171,
+    180.0
+   ],
+   "Micah / Isaiah_3": [
+    8.001729609684137,
+    325.0
+   ],
+   "Micah / Zechariah_1": [
+    15.552082590802645,
+    207.0
+   ],
+   "Micah / Zechariah_2": [
+    10.868400424598374,
+    375.0
+   ],
+   "Micah / Jer_oracle": [
+    8.184759989714262,
+    120.0
+   ],
+   "Ezekiel / Isaiah_1": [
+    9.928469676918514,
+    140.0
+   ],
+   "Ezekiel / Isaiah_2": [
+    16.898534068682356,
+    35.0
+   ],
+   "Ezekiel / Isaiah_3": [
+    11.567828753988653,
+    180.0
+   ],
+   "Ezekiel / Zechariah_1": [
+    14.926233009892512,
+    62.0
+   ],
+   "Ezekiel / Zechariah_2": [
+    10.700884071148227,
+    230.0
+   ],
+   "Ezekiel / Jer_oracle": [
+    10.528782840263244,
+    25.0
+   ],
+   "Isaiah_1 / Isaiah_2": [
+    13.208788649426765,
+    175.0
+   ],
+   "Isaiah_1 / Isaiah_3": [
+    7.962606170013073,
+    320.0
+   ],
+   "Isaiah_1 / Zechariah_1": [
+    14.745488529829396,
+    202.0
+   ],
+   "Isaiah_1 / Zechariah_2": [
+    8.204586181879801,
+    370.0
+   ],
+   "Isaiah_1 / Jer_oracle": [
+    8.351544895691424,
+    115.0
+   ],
+   "Isaiah_2 / Isaiah_3": [
+    10.115958954417636,
+    145.0
+   ],
+   "Isaiah_2 / Zechariah_1": [
+    19.015138205929233,
+    27.0
+   ],
+   "Isaiah_2 / Zechariah_2": [
+    17.88473391162869,
+    195.0
+   ],
+   "Isaiah_2 / Jer_oracle": [
+    12.116515934893888,
+    60.0
+   ],
+   "Isaiah_3 / Zechariah_1": [
+    16.25224077624593,
+    118.0
+   ],
+   "Isaiah_3 / Zechariah_2": [
+    12.360478009246323,
+    50.0
+   ],
+   "Isaiah_3 / Jer_oracle": [
+    9.178334796140296,
+    205.0
+   ],
+   "Zechariah_1 / Zechariah_2": [
+    15.45720474346655,
+    168.0
+   ],
+   "Zechariah_1 / Jer_oracle": [
+    14.186383068167576,
+    87.0
+   ],
+   "Zechariah_2 / Jer_oracle": [
+    11.80921731140416,
+    255.0
+   ]
+  }
+ },
+ "wrong_dates": {
+  "dates exact": {
+   "detection": {
+    "0.81": 0.17,
+    "1": 0.2525,
+    "1.5": 0.82,
+    "2": 0.9975,
+    "2.5": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "floor": 1.482378854625551
+  },
+  "random error, SD 50 years": {
+   "detection": {
+    "0.81": 0.1725,
+    "1": 0.2575,
+    "1.5": 0.6775,
+    "2": 0.94,
+    "2.5": 0.995,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "floor": 1.7333333333333334
+  },
+  "random error, SD 100 years": {
+   "detection": {
+    "0.81": 0.165,
+    "1": 0.255,
+    "1.5": 0.5075,
+    "2": 0.695,
+    "2.5": 0.84,
+    "3": 0.9,
+    "4": 0.9475,
+    "5": 0.945
+   },
+   "floor": 2.3620689655172415
+  },
+  "a quarter of books 100 years later": {
+   "detection": {
+    "0.81": 0.16,
+    "1": 0.28,
+    "1.5": 0.7475,
+    "2": 0.9725,
+    "2.5": 0.995,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "floor": 1.6166666666666667
+  },
+  "a quarter of books 200 years later": {
+   "detection": {
+    "0.81": 0.1525,
+    "1": 0.285,
+    "1.5": 0.59,
+    "2": 0.7975,
+    "2.5": 0.9075,
+    "3": 0.9425,
+    "4": 0.9775,
+    "5": 0.995
+   },
+   "floor": 2.0113636363636367
+  },
+  "half of books 200 years later": {
+   "detection": {
+    "0.81": 0.115,
+    "1": 0.2675,
+    "1.5": 0.5075,
+    "2": 0.71,
+    "2.5": 0.79,
+    "3": 0.8875,
+    "4": 0.9625,
+    "5": 0.9575
+   },
+   "floor": 2.5512820512820515
+  }
+ },
+ "prose": {
+  "particles_per_1000": {
+   "Amos": 89.20863309352518,
+   "Hosea": 55.308328035600766,
+   "Micah": 62.26912928759894,
+   "Zephaniah": 112.82545805207329,
+   "Nahum": 54.959785522788216,
+   "Habakkuk": 46.822742474916396,
+   "Ezekiel": 106.86731342143457,
+   "Obadiah": 76.53061224489795,
+   "Joel": 93.32321699544765,
+   "Malachi": 89.30075821398484,
+   "Haggai": 147.09236031927023,
+   "Isaiah_1": 79.90225118483413,
+   "Isaiah_2": 47.75182990589055,
+   "Isaiah_3": 66.95581458389807,
+   "Zechariah_1": 123.99355877616748,
+   "Zechariah_2": 122.79818822345244,
+   "Jer_oracle": 85.26170798898072
+  },
+  "rho_with_date": 0.4343561551856063,
+  "p_two_sided": 0.08318336332733453,
+  "ridge_after_removing": {
+   "spearman": -0.1568627450980392,
+   "null_median": -0.18382352941176472,
+   "p": 0.46653346653346656
+  },
+  "criteria12_partial": 0.19874397480333172,
+  "criteria12_plain": 0.1018405674587721,
+  "shares14_partial": 0.3004458903545047,
+  "shares14_plain": 0.29570574406703704
+ },
+ "isaiah": {
+  "Amos": {
+   "n": 5,
+   "median_distance": 0.9027553411246351,
+   "max_distance": 1.0984399603495352,
+   "nearest_is_another_book": 0.0,
+   "passages": [
+    {
+     "chapter": 1,
+     "distance": 1.0984399603495352,
+     "nearest": "Amos"
+    },
+    {
+     "chapter": 2,
+     "distance": 0.8897348954882287,
+     "nearest": "Amos"
+    },
+    {
+     "chapter": 4,
+     "distance": 0.9027553411246351,
+     "nearest": "Amos"
+    },
+    {
+     "chapter": 5,
+     "distance": 1.059654093086971,
+     "nearest": "Amos"
+    },
+    {
+     "chapter": 7,
+     "distance": 0.7368288886516283,
+     "nearest": "Amos"
+    }
+   ]
+  },
+  "Hosea": {
+   "n": 6,
+   "median_distance": 0.8412954469830428,
+   "max_distance": 0.9931186522477528,
+   "nearest_is_another_book": 0.3333333333333333,
+   "passages": [
+    {
+     "chapter": 1,
+     "distance": 0.9931186522477528,
+     "nearest": "Zechariah_2"
+    },
+    {
+     "chapter": 2,
+     "distance": 0.904174100931349,
+     "nearest": "Zechariah_2"
+    },
+    {
+     "chapter": 4,
+     "distance": 0.7519214599799428,
+     "nearest": "Hosea"
+    },
+    {
+     "chapter": 7,
+     "distance": 0.8628661498476292,
+     "nearest": "Hosea"
+    },
+    {
+     "chapter": 9,
+     "distance": 0.7394185439373454,
+     "nearest": "Hosea"
+    },
+    {
+     "chapter": 11,
+     "distance": 0.8197247441184564,
+     "nearest": "Hosea"
+    }
+   ]
+  },
+  "Micah": {
+   "n": 4,
+   "median_distance": 0.9383280404850611,
+   "max_distance": 1.1483412906699808,
+   "nearest_is_another_book": 0.25,
+   "passages": [
+    {
+     "chapter": 1,
+     "distance": 0.9182007499822297,
+     "nearest": "Micah"
+    },
+    {
+     "chapter": 3,
+     "distance": 0.8319515848800219,
+     "nearest": "Micah"
+    },
+    {
+     "chapter": 4,
+     "distance": 1.1483412906699808,
+     "nearest": "Micah"
+    },
+    {
+     "chapter": 6,
+     "distance": 0.9584553309878926,
+     "nearest": "Isaiah_3"
+    }
+   ]
+  },
+  "Ezekiel": {
+   "n": 51,
+   "median_distance": 0.9646007742385819,
+   "max_distance": 1.607082209324293,
+   "nearest_is_another_book": 0.3137254901960784,
+   "passages": [
+    {
+     "chapter": 1,
+     "distance": 1.166792360947505,
+     "nearest": "Zechariah_2"
+    },
+    {
+     "chapter": 1,
+     "distance": 1.1470380133676492,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 3,
+     "distance": 1.0509298284492488,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 4,
+     "distance": 0.9235525357864739,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 5,
+     "distance": 0.8317761589552677,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 7,
+     "distance": 0.9289559697618097,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 8,
+     "distance": 0.9646007742385819,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 9,
+     "distance": 1.0577040075350206,
+     "nearest": "Zechariah_2"
+    },
+    {
+     "chapter": 10,
+     "distance": 0.862334763649898,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 11,
+     "distance": 0.8779672602584351,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 12,
+     "distance": 0.9503591070109109,
+     "nearest": "Amos"
+    },
+    {
+     "chapter": 13,
+     "distance": 0.9955050188501252,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 14,
+     "distance": 0.9568384047243605,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 16,
+     "distance": 0.9705952177244823,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 16,
+     "distance": 0.9614476674497747,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 17,
+     "distance": 1.05103368847337,
+     "nearest": "Amos"
+    },
+    {
+     "chapter": 18,
+     "distance": 1.3101664563822402,
+     "nearest": "Micah"
+    },
+    {
+     "chapter": 19,
+     "distance": 0.9115694072839413,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 20,
+     "distance": 1.0037776160860539,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 20,
+     "distance": 1.15090698584409,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 21,
+     "distance": 0.9720092268475656,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 22,
+     "distance": 0.7824384435863161,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 23,
+     "distance": 0.7779518102846725,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 23,
+     "distance": 0.8069889283380061,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 24,
+     "distance": 0.9236157965838593,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 26,
+     "distance": 0.7573446961340181,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 27,
+     "distance": 0.993607907438221,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 28,
+     "distance": 0.7563308688846918,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 29,
+     "distance": 0.8413568256344242,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 30,
+     "distance": 0.8712237809188914,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 31,
+     "distance": 0.9485396442484518,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 32,
+     "distance": 1.3120420596686284,
+     "nearest": "Micah"
+    },
+    {
+     "chapter": 33,
+     "distance": 0.9766399776278059,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 34,
+     "distance": 1.0929361101793968,
+     "nearest": "Zechariah_2"
+    },
+    {
+     "chapter": 34,
+     "distance": 0.8828910983139164,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 36,
+     "distance": 0.9301043976891639,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 36,
+     "distance": 1.134678453549472,
+     "nearest": "Amos"
+    },
+    {
+     "chapter": 37,
+     "distance": 0.8671311263144159,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 38,
+     "distance": 0.8385047800092796,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 39,
+     "distance": 0.7063865887424029,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 40,
+     "distance": 1.3779063023446787,
+     "nearest": "Zechariah_2"
+    },
+    {
+     "chapter": 40,
+     "distance": 1.3767501935725557,
+     "nearest": "Zechariah_2"
+    },
+    {
+     "chapter": 41,
+     "distance": 1.4058157224844061,
+     "nearest": "Zechariah_2"
+    },
+    {
+     "chapter": 41,
+     "distance": 1.1826489536078033,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 43,
+     "distance": 0.9394558331926506,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 43,
+     "distance": 0.911934335992192,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 44,
+     "distance": 1.047854210622478,
+     "nearest": "Ezekiel"
+    },
+    {
+     "chapter": 45,
+     "distance": 1.3075492934745376,
+     "nearest": "Zechariah_2"
+    },
+    {
+     "chapter": 46,
+     "distance": 1.1641787657364076,
+     "nearest": "Zechariah_2"
+    },
+    {
+     "chapter": 47,
+     "distance": 1.1012473384875756,
+     "nearest": "Zechariah_2"
+    },
+    {
+     "chapter": 48,
+     "distance": 1.607082209324293,
+     "nearest": "Zechariah_2"
+    }
+   ]
+  },
+  "Isaiah_1": {
+   "n": 26,
+   "median_distance": 0.8587959448532866,
+   "max_distance": 1.1777988961563446,
+   "nearest_is_another_book": 0.3076923076923077,
+   "passages": [
+    {
+     "chapter": 1,
+     "distance": 0.7130692198081611,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 2,
+     "distance": 0.8986046788256395,
+     "nearest": "Zechariah_2"
+    },
+    {
+     "chapter": 3,
+     "distance": 0.8520777268818002,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 5,
+     "distance": 0.9499464112330323,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 6,
+     "distance": 0.865514162824773,
+     "nearest": "Amos"
+    },
+    {
+     "chapter": 7,
+     "distance": 0.6882932917067136,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 9,
+     "distance": 1.0405293588562867,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 10,
+     "distance": 1.0485286814272823,
+     "nearest": "Zechariah_2"
+    },
+    {
+     "chapter": 11,
+     "distance": 0.6570074936992791,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 13,
+     "distance": 0.8084578936814518,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 14,
+     "distance": 0.809001738762459,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 17,
+     "distance": 0.7880568343900657,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 19,
+     "distance": 1.1189199694908505,
+     "nearest": "Zechariah_2"
+    },
+    {
+     "chapter": 21,
+     "distance": 0.9108021275377429,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 22,
+     "distance": 0.9404675992352227,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 24,
+     "distance": 0.848315896194553,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 25,
+     "distance": 0.9372306399746738,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 27,
+     "distance": 0.7741725531541995,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 28,
+     "distance": 0.9129395957314226,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 29,
+     "distance": 0.8259941301174717,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 30,
+     "distance": 0.7282772961620149,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 32,
+     "distance": 0.8905882694008898,
+     "nearest": "Isaiah_3"
+    },
+    {
+     "chapter": 34,
+     "distance": 0.8014184617559518,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 36,
+     "distance": 1.1777988961563446,
+     "nearest": "Zechariah_1"
+    },
+    {
+     "chapter": 37,
+     "distance": 0.9820732547335104,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 37,
+     "distance": 0.798811409451043,
+     "nearest": "Jer_oracle"
+    }
+   ]
+  },
+  "Isaiah_2": {
+   "n": 11,
+   "median_distance": 0.9532035951558012,
+   "max_distance": 1.0403611380204056,
+   "nearest_is_another_book": 0.18181818181818182,
+   "passages": [
+    {
+     "chapter": 40,
+     "distance": 1.0192350265681915,
+     "nearest": "Isaiah_2"
+    },
+    {
+     "chapter": 41,
+     "distance": 0.9532035951558012,
+     "nearest": "Isaiah_2"
+    },
+    {
+     "chapter": 42,
+     "distance": 0.9367350494466594,
+     "nearest": "Isaiah_2"
+    },
+    {
+     "chapter": 43,
+     "distance": 0.9221099258094334,
+     "nearest": "Isaiah_2"
+    },
+    {
+     "chapter": 44,
+     "distance": 0.8847918213372757,
+     "nearest": "Isaiah_2"
+    },
+    {
+     "chapter": 45,
+     "distance": 0.975064934499304,
+     "nearest": "Isaiah_2"
+    },
+    {
+     "chapter": 47,
+     "distance": 1.0021696120616284,
+     "nearest": "Isaiah_2"
+    },
+    {
+     "chapter": 49,
+     "distance": 1.0403611380204056,
+     "nearest": "Isaiah_3"
+    },
+    {
+     "chapter": 50,
+     "distance": 0.9242523688815313,
+     "nearest": "Isaiah_2"
+    },
+    {
+     "chapter": 51,
+     "distance": 0.9673480756074652,
+     "nearest": "Isaiah_2"
+    },
+    {
+     "chapter": 53,
+     "distance": 0.9124431969966932,
+     "nearest": "Isaiah_3"
+    }
+   ]
+  },
+  "Isaiah_3": {
+   "n": 7,
+   "median_distance": 0.9469033169195579,
+   "max_distance": 1.0757819516142049,
+   "nearest_is_another_book": 0.2857142857142857,
+   "passages": [
+    {
+     "chapter": 56,
+     "distance": 0.9082730785137415,
+     "nearest": "Isaiah_3"
+    },
+    {
+     "chapter": 57,
+     "distance": 0.9325939689770698,
+     "nearest": "Isaiah_3"
+    },
+    {
+     "chapter": 59,
+     "distance": 0.9469033169195579,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 60,
+     "distance": 0.8976651790766547,
+     "nearest": "Isaiah_3"
+    },
+    {
+     "chapter": 62,
+     "distance": 1.0757819516142049,
+     "nearest": "Micah"
+    },
+    {
+     "chapter": 64,
+     "distance": 1.0592418921890918,
+     "nearest": "Isaiah_3"
+    },
+    {
+     "chapter": 65,
+     "distance": 0.9486239937206733,
+     "nearest": "Isaiah_3"
+    }
+   ]
+  },
+  "Zechariah_1": {
+   "n": 5,
+   "median_distance": 1.0748759562776382,
+   "max_distance": 1.194594948313853,
+   "nearest_is_another_book": 0.4,
+   "passages": [
+    {
+     "chapter": 1,
+     "distance": 0.9310334463292547,
+     "nearest": "Zechariah_1"
+    },
+    {
+     "chapter": 2,
+     "distance": 1.1085844221877028,
+     "nearest": "Zechariah_1"
+    },
+    {
+     "chapter": 4,
+     "distance": 1.0748759562776382,
+     "nearest": "Zechariah_1"
+    },
+    {
+     "chapter": 6,
+     "distance": 0.9838221241658781,
+     "nearest": "Amos"
+    },
+    {
+     "chapter": 8,
+     "distance": 1.194594948313853,
+     "nearest": "Zechariah_2"
+    }
+   ]
+  },
+  "Zechariah_2": {
+   "n": 4,
+   "median_distance": 0.903943647856281,
+   "max_distance": 0.9236892466797926,
+   "nearest_is_another_book": 0.25,
+   "passages": [
+    {
+     "chapter": 9,
+     "distance": 0.9236892466797926,
+     "nearest": "Hosea"
+    },
+    {
+     "chapter": 10,
+     "distance": 0.8219496075997919,
+     "nearest": "Zechariah_2"
+    },
+    {
+     "chapter": 12,
+     "distance": 0.8973582083277245,
+     "nearest": "Zechariah_2"
+    },
+    {
+     "chapter": 14,
+     "distance": 0.9105290873848376,
+     "nearest": "Zechariah_2"
+    }
+   ]
+  },
+  "Jer_oracle": {
+   "n": 28,
+   "median_distance": 0.8636998918433088,
+   "max_distance": 1.1587556371664676,
+   "nearest_is_another_book": 0.2857142857142857,
+   "passages": [
+    {
+     "chapter": 1,
+     "distance": 1.0441806924074546,
+     "nearest": "Amos"
+    },
+    {
+     "chapter": 2,
+     "distance": 1.1587556371664676,
+     "nearest": "Micah"
+    },
+    {
+     "chapter": 3,
+     "distance": 0.9747731634187732,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 4,
+     "distance": 0.8296118949326119,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 4,
+     "distance": 1.0585668917734778,
+     "nearest": "Isaiah_3"
+    },
+    {
+     "chapter": 5,
+     "distance": 0.8964119930539223,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 6,
+     "distance": 0.8697581941514261,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 8,
+     "distance": 0.886197569397864,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 9,
+     "distance": 1.1503500121771884,
+     "nearest": "Isaiah_2"
+    },
+    {
+     "chapter": 12,
+     "distance": 0.8312804720177391,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 13,
+     "distance": 0.7906682975920435,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 14,
+     "distance": 0.8576415895351915,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 15,
+     "distance": 0.9229402696565149,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 16,
+     "distance": 0.9614187404085337,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 19,
+     "distance": 0.8360909987993884,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 22,
+     "distance": 0.945901076238898,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 22,
+     "distance": 0.8256512991797527,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 23,
+     "distance": 1.1565466246959035,
+     "nearest": "Amos"
+    },
+    {
+     "chapter": 30,
+     "distance": 0.7565501696020402,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 31,
+     "distance": 0.8287489609137334,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 31,
+     "distance": 0.8253658253743493,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 46,
+     "distance": 0.8038262038477696,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 48,
+     "distance": 0.9121432747535603,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 49,
+     "distance": 0.7811187620572971,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 49,
+     "distance": 0.7042852858167405,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 50,
+     "distance": 0.7423747260399267,
+     "nearest": "Jer_oracle"
+    },
+    {
+     "chapter": 50,
+     "distance": 0.884055917084723,
+     "nearest": "Isaiah_1"
+    },
+    {
+     "chapter": 51,
+     "distance": 0.7429904511864921,
+     "nearest": "Jer_oracle"
+    }
+   ]
+  }
+ },
+ "extra_contrasts": {
+  "Joshua-Kings vs JE": {
+   "n": [
+    193,
+    73
+   ],
+   "balanced_acc_blocked": 0.8073319611044076,
+   "null_blocked_median": 0.4993543239193876,
+   "p_blocked": 0.000999000999000999
+  },
+  "Jeremiah oracles vs Ezekiel": {
+   "n": [
+    28,
+    51
+   ],
+   "balanced_acc_blocked": 0.9705882352941176,
+   "null_blocked_median": 0.4765306122448979,
+   "p_blocked": 0.000999000999000999
+  },
+  "Isaiah 1-39 vs Micah": {
+   "n": [
+    26,
+    4
+   ],
+   "balanced_acc_blocked": 0.5,
+   "null_blocked_median": 0.5,
+   "p_blocked": 0.5874125874125874
+  },
+  "Ezra vs Nehemiah": {
+   "n": [
+    7,
+    15
+   ],
+   "balanced_acc_blocked": 0.26666666666666666,
+   "null_blocked_median": 0.26666666666666666,
+   "p_blocked": 0.5984015984015985
+  },
+  "Isaiah 1-39 vs 56-66": {
+   "n": [
+    26,
+    7
+   ],
+   "balanced_acc_blocked": 0.5714285714285714,
+   "null_blocked_median": 0.43478260869565216,
+   "p_blocked": 0.03796203796203796
+  }
+ },
+ "holm_all_contrasts": {
+  "P vs JE": 0.014985014985014984,
+  "D vs P": 0.014985014985014984,
+  "D vs JE": 0.014985014985014984,
+  "Joshua-Kings vs JE": 0.014985014985014984,
+  "Jeremiah oracles vs Ezekiel": 0.014985014985014984,
+  "Isaiah 40-55 vs Ezekiel": 0.01998001998001998,
+  "Jeremiah prose vs oracles": 0.04495504495504495,
+  "H vs P in Leviticus": 0.1038961038961039,
+  "Isaiah 1-39 vs 40-55": 0.1038961038961039,
+  "D code vs frame": 0.13186813186813187,
+  "Isaiah 1-39 vs 56-66": 0.1898101898101898,
+  "Chronicles vs Nehemiah": 0.1898101898101898,
+  "Isaiah 40-55 vs 56-66": 1,
+  "Isaiah 1-39 vs Micah": 1,
+  "Ezra vs Nehemiah": 1
+ },
+ "calibration": {
+  "all texts": {
+   "n": 60,
+   "slope": 0.4620366916648645,
+   "range_ratio": 1.0480857492847406,
+   "mean_error_earliest_fifth": 181.03944800510612,
+   "mean_error_latest_fifth": -146.2894454018976,
+   "half_width": {
+    "0.5": 110.1317008604667,
+    "0.8": 252.37709845298582,
+    "0.95": 424.38352480577345
+   },
+   "coverage": {
+    "0.5": 0.5,
+    "0.8": 0.8,
+    "0.95": 0.95
+   },
+   "mae": 148.92133695219798,
+   "baseline_mae": 221.0437550627006
+  },
+  "prose history": {
+   "n": 25,
+   "slope": 0.4958959022512396,
+   "range_ratio": 0.6899160151755214,
+   "mean_error_earliest_fifth": 207.07797934937648,
+   "mean_error_latest_fifth": -90.96333105262238,
+   "half_width": {
+    "0.5": 98.79226646929044,
+    "0.8": 171.51431459187665,
+    "0.95": 330.5173547390144
+   },
+   "coverage": {
+    "0.5": 0.52,
+    "0.8": 0.8,
+    "0.95": 0.96
+   },
+   "mae": 109.33811423631705,
+   "baseline_mae": 200.59355072463768
+  }
+ },
+ "authorship": {
+  "authors_with_two_or_more": 8,
+  "texts": 17,
+  "same_author": 0.19962078494939245,
+  "other_pairs": -0.016730301803338288,
+  "p": 0.0001999600079984003,
+  "median_rank_of_nearest_same_author_text": 3.0,
+  "nearest_text_is_same_author": 0.35294117647058826,
+  "of": 59
+ },
+ "all_25_books": {
+  "n": 25,
+  "mae": 106.14704062803035,
+  "baseline_mae": 143.0,
+  "spearman": 0.5675783532854312,
+  "p": 0.004497751124437781,
+  "null_median": -0.945514685544353,
+  "p_dates_shuffled_within_genre": 0.1584207896051974,
+  "null_median_within_genre": 0.417404976228906
+ },
+ "narrative_by_feature": {
+  "criteria": {
+   "ani_rate": {
+    "early": 0.0009632237184150343,
+    "late": 0.0011485949282352696
+   },
+   "asher_rate": {
+    "early": 0.01562714230396326,
+    "late": 0.012459831543419807
+   },
+   "ut_nouns": {
+    "early": 0.00021305980148040107,
+    "late": 0.0021904082958330274
+   },
+   "anoki_rate": {
+    "early": 0.0008810153513570879,
+    "late": 3.8955761803689665e-05
+   },
+   "qahal_share": {
+    "early": 0.546875,
+    "late": 0.9901960784313726
+   },
+   "infabs_rate": {
+    "early": 0.0018028215121322023,
+    "late": 0.0015089768374653221
+   },
+   "ani_share": {
+    "early": 0.5144622618760549,
+    "late": 0.9763104838709677
+   },
+   "construct_rate": {
+    "early": 0.08679365785662774,
+    "late": 0.10378714747514
+   },
+   "weqatal_share": {
+    "early": 0.1346550685892234,
+    "late": 0.08493311882593349
+   },
+   "suffix_rate": {
+    "early": 0.08786949546935059,
+    "late": 0.07209210501217234
+   },
+   "biqqesh_share": {
+    "early": 0.33966096987318134,
+    "late": 0.7729166666666666
+   },
+   "wayyiqtol_rate": {
+    "early": 0.06324188665214202,
+    "late": 0.03303379673088978
+   }
+  },
+  "shares": {
+   "ani": {
+    "early": 0.5144622618760549,
+    "late": 0.9763104838709677
+   },
+   "she": {
+    "early": 0.007226811925520677,
+    "late": 0.011440922190201729
+   },
+   "malkut": {
+    "early": 0.041111111111111105,
+    "late": 0.770952380952381
+   },
+   "qahal": {
+    "early": 0.546875,
+    "late": 0.9901960784313726
+   },
+   "im": {
+    "early": 0.5852461529018759,
+    "late": 0.8221157693846769
+   },
+   "zaaq": {
+    "early": 0.541640866873065,
+    "late": 0.8222222222222223
+   },
+   "amad": {
+    "early": 0.3603756738457404,
+    "late": 0.6484391619884019
+   },
+   "infabs": {
+    "early": 0.013393481158408969,
+    "late": 0.01774742817063283
+   },
+   "yah": {
+    "early": 0.37322954822954824,
+    "late": 0.8393338353015772
+   },
+   "david": {
+    "early": 0.015625,
+    "late": 1.0
+   },
+   "objsfx": {
+    "early": 0.6815402784880715,
+    "late": 0.8012712866603595
+   },
+   "otehem": {
+    "early": 0.2831060208661188,
+    "late": 0.6627032520325203
+   },
+   "min": {
+    "early": 0.010543642878250591,
+    "late": 0.04506479183898539
+   },
+   "nunpar": {
+    "early": 0.11388556656970811,
+    "late": 0.011363636363636364
+   }
+  }
+ }
+}

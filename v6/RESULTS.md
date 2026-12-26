@@ -190,3 +190,15 @@ Imitators are dated earlier than ordinary contemporaries, but not clearly so (p 
 Version 5 said imitators could not be detected. It never measured mixture; it compared them with all other texts, late ones included; and it read scores well below .5 as failure. Its "incoherence" statistic looks strong (0.06) only until its three channels are put on one scale (0.38, p 0.32), so nothing is claimed from it. Part of the version 5 conclusion survives: mixture does not separate imitators from ordinary late prose.
 
 Limits: the seven pairs come from general knowledge of Atticism, and they carry dialect as well as date. Greek prose spelling says nothing directly about Hebrew verse.
+
+## 11. Analyses added for the article
+
+Definitions in the last section of `PLAN.md`; code in `run_paper.py`. All tables of the article are written by `article/build_article_files.py`.
+
+- **Pooling all 25 Hebrew books looks like dating and is genre.** Rho 0.57, p 0.004; with dates shuffled only within genre, p 0.16.
+- **Distance between prophetic books does not grow with time.** Pairs on opposite sides of 586 are 11.9 apart on average, pairs on the same side 11.8; rho with years -0.01, p 0.49, 45 pairs. The two halves of prophecy, pooled, are 5.4 apart (2.4 to 8.0); P, JE and D are 11.3 to 11.6 from one another.
+- **Wrong dates raise the floor** from 1.5 to 2.4 for a random error of 100 years.
+- **Prose particles** follow date weakly in prophecy (rho 0.43, p 0.08). With them removed inside each fold the result is still null (p 0.47). Removing them from all books at once leaks the dates and gives a spurious rho of about .8.
+- **Greek intervals.** A 95% interval for one text is plus or minus 424 years over the whole corpus, 331 within prose history.
+- **Greek authorship.** With date, genre and register removed, works by one author resemble each other (0.20 against -0.02, p 0.0002).
+- **Isaiah 1-39** is no more varied than other prophetic books; 31% of its passages lie nearer another book, against 31% in Ezekiel.

@@ -26,4 +26,5 @@
     well below .5 as failure, and never measured the mixing of forms. Whole works by imitators do mix older and later forms
     more than genuinely old ones, though no more than ordinary late prose does (`RESULTS.md`, section 10).
 
-**Not carried over:** the interval widths, the residual-authorship figure and the Isaiah 36-39 analysis. They have not been redone.
+**Not carried over:** the Bayesian model and everything taken from it; the source-affinity test; pooling and centering across registers;
+principal-component regression. The interval widths, residual authorship and Isaiah 1-39 were redone (`RESULTS.md`, section 11).

@@ -1,10 +1,10 @@
-"""Five figures, drawn only from results/.  Greyscale-safe: every series also differs in marker or line style."""
+"""Six figures, drawn only from results/.  Greyscale-safe: every series also differs in marker or line style."""
 from core import *
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 B,O,INK,MUT='#2a78d6','#eb6834','#1a1a19','#6b6a65'
 plt.rcParams.update({'font.family':'DejaVu Sans','font.size':8,'axes.spines.top':False,'axes.spines.right':False,'axes.edgecolor':MUT,'axes.labelcolor':INK,'xtick.color':MUT,'ytick.color':MUT,'text.color':INK,'legend.frameon':False,'pdf.fonttype':42})
 R=lambda n:json.load(open(f'{H}/results/{n}.json')); os.makedirs(f'{H}/figures',exist_ok=True)
-def done(f,n): f.savefig(f'{H}/figures/{n}.pdf',bbox_inches='tight'); f.savefig(f'{H}/figures/{n}.png',dpi=300,bbox_inches='tight'); plt.close(f); print(n)
+def done(f,n): f.savefig(f'{H}/figures/{n}.pdf',bbox_inches='tight'); f.savefig(f'{H}/figures/{n}.png',dpi=600,bbox_inches='tight'); plt.close(f); print(n)
 bce=lambda v,_:f'{abs(int(v))} BCE' if v<0 else ('1' if v==0 else f'{int(v)} CE')
 # 1 Greek prose history, authors held out
 import warnings; warnings.filterwarnings('ignore'); spec,M,_,_=greek(); m=(spec.genre=='prose_history').values; y=spec.date_ce.values.astype(float)[m]; _,p=evaluate(M[m],y,spec.author_group.values[m],null=False); r=R('greek_recovery')['prose_history | by author']
@@ -31,4 +31,11 @@ ax[0].set_ylabel('Index (higher = "later" Hebrew)'); ax[0].legend(loc='upper lef
 C=R('source_contrasts'); ks=[k for k in C if 'p_holm' in C[k]]; ks=sorted(ks,key=lambda k:C[k]['balanced_acc_blocked']); f,a=plt.subplots(figsize=(5.4,3.3))
 for i,k in enumerate(ks):
     c=C[k]; s=c['p_holm']<.05; a.plot([c['null_blocked_median'],c['balanced_acc_blocked']],[i,i],color=MUT,lw=1,zorder=1); a.scatter(c['null_blocked_median'],i,marker='|',s=60,color=MUT,zorder=2); a.scatter(c['balanced_acc_blocked'],i,s=46,color=B if s else 'white',edgecolor=B,lw=1.4,zorder=3)
-a.set_yticks(range(len(ks)),ks,color=INK); a.set(xlim=(.25,1.03),xlabel='Balanced accuracy, neighbouring passages held out together'); a.set_title('Filled: survives correction for ten contrasts.  Tick: shuffled labels',loc='left',fontsize=8); done(f,'figure5_sources')
+a.set_yticks(range(len(ks)),[k.replace("1-39","1–39").replace("40-55","40–55").replace("56-66","56–66") for k in ks],color=INK); a.set(xlim=(.25,1.03),xlabel='Balanced accuracy, neighboring passages held out together'); a.set_title('Filled: survives correction for ten contrasts.  Tick: shuffled labels',loc='left',fontsize=8); done(f,'figure5_sources')
+# 6 time and distance between prophetic books, against distance between sources
+PA=R('paper'); f,ax=plt.subplots(1,2,figsize=(7.2,3.3),gridspec_kw=dict(width_ratios=[1.25,1],wspace=.32)); a=ax[0]; Q=PA['one_ruler']; nice=lambda k:k.replace('1-39','1–39').replace('40-55','40–55').replace('56-66','56–66').replace('Joshua-Kings','Joshua–Kings').replace('Samuel-Kings','Samuel–Kings')
+ks=sorted((k for k in Q if k!='Isaiah 1-39 vs 56-66'),key=lambda k:Q[k]['distance'])
+for i,k in enumerate(ks):
+    t=k.startswith('prophecy'); c=O if t else B; a.plot(Q[k]['ci95'],[i,i],color=c,lw=1.6,solid_capstyle='round',zorder=2); a.scatter(Q[k]['distance'],i,s=36,marker='s' if t else 'o',color=c,edgecolor='white',lw=1,zorder=3)
+a.set_yticks(range(len(ks)),[nice(k) for k in ks],color=INK,fontsize=7); a.set(xlim=(0,21),xlabel='Distance between group means (95% interval)'); a.set_title('(a) Sources and books, and the division at 586',loc='left',fontsize=8)
+a=ax[1]; bp=PA['book_pairs']; dd=np.array(list(bp['distances'].values())); a.scatter(dd[:,1],dd[:,0],s=26,color=B,edgecolor='white',lw=.8,zorder=3); a.set_yticks([0,5,10,15,20]); a.set(ylim=(0,21),xlabel='Years between the two books',ylabel='Distance between the two books'); a.set_title(f"(b) {bp['pairs']} pairs of prophetic books: ρ = {bp['rho_with_years']:.2f}".replace('-','−'),loc='left',fontsize=8); done(f,'figure6_time_and_distance')

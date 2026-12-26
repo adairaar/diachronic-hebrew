@@ -14,7 +14,9 @@ in advance and what was amended after seeing results; `RESULTS.md` has the findi
 | `run_greek.py`, `run_hebrew.py`, `run_extra.py`, `run_archaizing.py` | The analyses; each writes to `results/` |
 | `forms.py`, `edition_check.py` | The seven choices of form, and how far modern editions change them |
 | `make_results.py` | Writes `RESULTS.md` from `results/` |
-| `figures.py` | Five figures, drawn only from `results/` |
+| `run_paper.py` | Analyses added for the article |
+| `figures.py` | Six figures, drawn only from `results/` |
+| `article/build_article_files.py` | The article's tables, appendices and figure files |
 
 ## Reproducing
 
