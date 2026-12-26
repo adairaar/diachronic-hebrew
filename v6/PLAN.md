@@ -152,3 +152,19 @@ each text left out in turn; the Greek index in every genre; prophecy and narrati
 other assumptions about when change began; detection along the real narrative shift; blocked and split-half
 controls for the source contrasts. The parallels are grouped by chapter of Chronicles; leaving out names in
 -yah(u) was decided after seeing them.
+
+# Analyses added for the rewritten article, 26 December 2026
+
+Definitions fixed before running `run_paper.py`. These replace parts of v5 that had not been redone.
+- **One ruler.** Distance between two groups' mean profiles, all features standardized on the same Hebrew passages. The
+  part due to sampling is subtracted: d = sqrt(|difference|^2 - expected noise), the noise estimated from runs of neighbouring passages, not
+  single ones. Intervals resample the runs. v5 subtracted a median shuffled distance, which is not on a linear scale.
+- **Book pairs.** Prophetic books with 4 or more passages: are pairs on opposite sides of 586 further apart than pairs on the
+  same side, and does distance grow with years between them? p-values permute dates among the books.
+- **Dating error.** Planted change follows the true dates; the model is fitted and scored on wrong ones.
+- **Calibration and intervals** for Greek, authors held out; interval widths taken from the other authors' errors.
+- **Authorship in Greek.** After date, genre and register are regressed out, are works by one author more alike than others?
+- **Isaiah 1-39.** Distance of each passage from the rest of its book, and nearest book, with neighbours left out.
+- **Prose and poetry.** Prose particles (definite article, object marker, relative) per 1000 words by prophetic book: do they follow date, and what
+  happens to P3 and P4 when they are regressed out?
+- **Extra contrasts** for the book-pair table; Holm correction over all contrasts together.
