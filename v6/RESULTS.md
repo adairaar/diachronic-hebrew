@@ -38,7 +38,7 @@ Guessing each text's register average, with no language, gives an error of 104 y
 | Koine | 25 | -0.36 | 0.962 |
 | Classical | 17 | -0.04 | 0.566 |
 
-It works across all non-Atticizing texts and in philosophy, not in history, narrative, oratory, or inside a register. The nine items come from general knowledge and were not checked against a handbook.
+It works across all non-Atticizing texts and in philosophy, not in history, narrative, oratory, or inside a register. Seven of the nine are documented in the literature (`run_documented.py` names the sources); without the other two (men, and kai over de) prose history gives -0.29 and the non-Atticizing texts +0.40.
 
 ## 3. Hebrew prophecy: no order recovered
 

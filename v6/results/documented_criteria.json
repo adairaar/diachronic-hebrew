@@ -1,4 +1,101 @@
 {
+ "greek_sources": {
+  "n_opt": "Bianconi and Magni 2023: 36-37",
+  "f_tt": "Rafiyenko and Serzant 2020: 5",
+  "n_prt": "Bentein 2015: 723",
+  "n_inf": "Rafiyenko and Serzant 2020: 10-11",
+  "f_hina": "Papademetriou 2020: 76",
+  "f_eis": "Rafiyenko and Serzant 2020: 9",
+  "f_thelo": "Blass 1905: 23",
+  "n_men": null,
+  "f_kai": null
+ },
+ "greek_results": {
+  "all nine": {
+   "prose_history": {
+    "n": 25,
+    "spearman": -0.2523076923076923,
+    "p": 0.8887555622218889
+   },
+   "prose_history, non-Atticizing": {
+    "n": 18,
+    "spearman": -0.13725490196078433,
+    "p": 0.7095145242737864
+   },
+   "prose_narrative": {
+    "n": 11,
+    "spearman": -0.6636363636363637,
+    "p": 0.9875506224688766
+   },
+   "prose_philosophy": {
+    "n": 10,
+    "spearman": 0.6443798763008685,
+    "p": 0.023648817559122043
+   },
+   "prose_oratory": {
+    "n": 8,
+    "spearman": 0.16666666666666666,
+    "p": 0.3497825108744563
+   },
+   "all non-Atticizing": {
+    "n": 47,
+    "spearman": 0.40130685358762813,
+    "p": 0.0026998650067496625
+   },
+   "Koine": {
+    "n": 25,
+    "spearman": -0.36153846153846153,
+    "p": 0.9620518974051298
+   },
+   "Classical": {
+    "n": 17,
+    "spearman": -0.043024173662651335,
+    "p": 0.5688715564221789
+   }
+  },
+  "the seven documented": {
+   "prose_history": {
+    "n": 25,
+    "spearman": -0.2907692307692308,
+    "p": 0.9185540722963852
+   },
+   "prose_history, non-Atticizing": {
+    "n": 18,
+    "spearman": -0.11455108359133127,
+    "p": 0.6764661766911655
+   },
+   "prose_narrative": {
+    "n": 11,
+    "spearman": -0.5727272727272728,
+    "p": 0.9669016549172541
+   },
+   "prose_philosophy": {
+    "n": 10,
+    "spearman": 0.7294866524160775,
+    "p": 0.0111994400279986
+   },
+   "prose_oratory": {
+    "n": 8,
+    "spearman": 0.14285714285714285,
+    "p": 0.375831208439578
+   },
+   "all non-Atticizing": {
+    "n": 47,
+    "spearman": 0.40234770709837414,
+    "p": 0.0026498675066246686
+   },
+   "Koine": {
+    "n": 25,
+    "spearman": -0.43153846153846154,
+    "p": 0.9830008499575021
+   },
+   "Classical": {
+    "n": 17,
+    "spearman": -0.1106335894182463,
+    "p": 0.6683165841707914
+   }
+  }
+ },
  "pages_criteria": {
   "ani_rate": 181,
   "anoki_rate": 181,
