@@ -65,6 +65,15 @@ Ten subsets were tried; the smallest p does not survive that.
 | 14 variant shares | +0.35 | 0.079 |
 | 14 variant shares, core chapters | +0.41 | 0.049 |
 
+Eight of the 12 criteria, and all 14 pairs, are listed as proposed late features in Young, Rezetko and Ehrensvard 2008, vol. 2, ch. 4. With only those (`run_documented.py`):
+
+| Index, one-sided | rho | p | without disputed passages | p |
+|---|---|---|---|---|
+| all 12 criteria | +0.10 | 0.35 | +0.24 | 0.183 |
+| the 8 documented criteria | +0.24 | 0.17 | +0.41 | 0.050 |
+| the 8, pronouns counted once | +0.13 | 0.30 | +0.20 | 0.220 |
+
+
 ## 4. What could have been seen
 
 Share of trials in which a planted change of Greek size (0.81 SDs per century, 95% 0.6 to 1.0) is detected in the 17 books:

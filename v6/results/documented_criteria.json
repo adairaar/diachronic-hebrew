@@ -1,0 +1,85 @@
+{
+ "pages_criteria": {
+  "ani_rate": 181,
+  "anoki_rate": 181,
+  "ani_share": 181,
+  "ut_nouns": 172,
+  "qahal_share": 207,
+  "infabs_rate": 165,
+  "weqatal_share": 162,
+  "wayyiqtol_rate": 162,
+  "asher_rate": null,
+  "construct_rate": null,
+  "suffix_rate": null,
+  "biqqesh_share": null
+ },
+ "pages_pairs": {
+  "ani": 181,
+  "she": 210,
+  "malkut": 197,
+  "qahal": 207,
+  "im": 203,
+  "zaaq": 189,
+  "amad": 204,
+  "infabs": 165,
+  "yah": 192,
+  "david": 178,
+  "objsfx": 174,
+  "otehem": 173,
+  "min": 176,
+  "nunpar": 167
+ },
+ "results": {
+  "all 12 criteria": {
+   "prophets": {
+    "spearman": 0.1018405674587721,
+    "p_one_sided": 0.3527323633818309
+   },
+   "without disputed passages": {
+    "spearman": 0.23680999421136162,
+    "p_one_sided": 0.18254087295635218
+   },
+   "narrative_per_century": 0.30380439692731814,
+   "prophecy_slope": 0.070949806262733,
+   "prophecy_slope_ci95": [
+    -0.031229305927895832,
+    0.2028907098290048
+   ],
+   "n_criteria": 12
+  },
+  "the 8 documented criteria": {
+   "prophets": {
+    "spearman": 0.24171797336600123,
+    "p_one_sided": 0.17294135293235338
+   },
+   "without disputed passages": {
+    "spearman": 0.4073622698350884,
+    "p_one_sided": 0.05009749512524374
+   },
+   "narrative_per_century": 0.3644172143237582,
+   "prophecy_slope": 0.10852322957334291,
+   "prophecy_slope_ci95": [
+    -0.07256294727012313,
+    0.3057015354185187
+   ],
+   "n_criteria": 8
+  },
+  "the 8, pronouns counted once": {
+   "prophets": {
+    "spearman": 0.13374243196392963,
+    "p_one_sided": 0.30418479076046195
+   },
+   "without disputed passages": {
+    "spearman": 0.19877315576290455,
+    "p_one_sided": 0.22033898305084745
+   },
+   "narrative_per_century": 0.4250126032547663,
+   "prophecy_slope": 0.05406036449318326,
+   "prophecy_slope_ci95": [
+    -0.09104967142482422,
+    0.2086806533181003
+   ],
+   "n_criteria": 6
+  }
+ }
+}

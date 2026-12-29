@@ -15,6 +15,7 @@ in advance and what was amended after seeing results; `RESULTS.md` has the findi
 | `forms.py`, `edition_check.py` | The seven choices of form, and how far modern editions change them |
 | `make_results.py` | Writes `RESULTS.md` from `results/` |
 | `run_paper.py` | Analyses added for the article |
+| `run_documented.py` | Which criteria are documented in the literature, and the prophetic result with only those |
 | `figures.py` | Six figures, drawn only from `results/` |
 | `article/build_article_files.py` | The article's tables, appendices and figure files |
 
