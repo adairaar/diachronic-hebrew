@@ -38,7 +38,7 @@ Guessing each text's register average, with no language, gives an error of 104 y
 | Koine | 25 | -0.36 | 0.962 |
 | Classical | 17 | -0.04 | 0.566 |
 
-It works across all non-Atticizing texts and in philosophy, not in history, narrative, oratory, or inside a register. Seven of the nine are documented in the literature (`run_documented.py` names the sources); without the other two (men, and kai over de) prose history gives -0.29 and the non-Atticizing texts +0.40.
+It works across all non-Atticizing texts and in philosophy, not in history, narrative, oratory, or inside a register. Eight of the nine are documented in the literature (`run_documented.py` names the sources); without the ninth (kai over de) prose history gives -0.28 and the non-Atticizing texts +0.39. Men is rare only in the Gospels and the Septuagint (0 to 1 per 1,000 words; 2 Maccabees 5); the 22 other prose histories have 8 to 19 (mean 14.5 BCE, 12.7 CE), in agreement with Blomqvist 1969: 134.
 
 ## 3. Hebrew prophecy: no order recovered
 

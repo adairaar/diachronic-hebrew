@@ -1,13 +1,13 @@
 {
  "greek_sources": {
-  "n_opt": "Bianconi and Magni 2023: 36-37",
-  "f_tt": "Rafiyenko and Serzant 2020: 5",
-  "n_prt": "Bentein 2015: 723",
-  "n_inf": "Rafiyenko and Serzant 2020: 10-11",
-  "f_hina": "Papademetriou 2020: 76",
-  "f_eis": "Rafiyenko and Serzant 2020: 9",
-  "f_thelo": "Blass 1905: 23",
-  "n_men": null,
+  "n_opt": "BDF 384-385; Bianconi and Magni 2023: 36-37",
+  "f_tt": "BDF 34; Rafiyenko and Serzant 2020: 5",
+  "n_prt": "BDF 107; Blomqvist 1969: 141-144 (emphatic particles only)",
+  "n_inf": "BDF 388; Rafiyenko and Serzant 2020: 10-11",
+  "f_hina": "BDF 388; Papademetriou 2020: 76",
+  "f_eis": "BDF 205; Bortone 2010: 186",
+  "f_thelo": "BDF 101",
+  "n_men": "BDF 447 (New Testament, papyri); against it, for historians, Blomqvist 1969: 134",
   "f_kai": null
  },
  "greek_results": {
@@ -53,26 +53,26 @@
     "p": 0.5688715564221789
    }
   },
-  "the seven documented": {
+  "the eight documented": {
    "prose_history": {
     "n": 25,
-    "spearman": -0.2907692307692308,
-    "p": 0.9185540722963852
+    "spearman": -0.28,
+    "p": 0.9113544322783861
    },
    "prose_history, non-Atticizing": {
     "n": 18,
-    "spearman": -0.11455108359133127,
-    "p": 0.6764661766911655
+    "spearman": -0.12280701754385964,
+    "p": 0.6887155642217889
    },
    "prose_narrative": {
     "n": 11,
-    "spearman": -0.5727272727272728,
-    "p": 0.9669016549172541
+    "spearman": -0.6090909090909091,
+    "p": 0.9763511824408779
    },
    "prose_philosophy": {
     "n": 10,
-    "spearman": 0.7294866524160775,
-    "p": 0.0111994400279986
+    "spearman": 0.6565379871744698,
+    "p": 0.022648867556622168
    },
    "prose_oratory": {
     "n": 8,
@@ -81,18 +81,112 @@
    },
    "all non-Atticizing": {
     "n": 47,
+    "spearman": 0.38951051379917334,
+    "p": 0.003799810009499525
+   },
+   "Koine": {
+    "n": 25,
+    "spearman": -0.3853846153846154,
+    "p": 0.9700014999250037
+   },
+   "Classical": {
+    "n": 17,
+    "spearman": -0.014751145255766172,
+    "p": 0.5248237588120594
+   }
+  },
+  "without men and kai": {
+   "prose_history": {
+    "n": 25,
+    "spearman": -0.2907692307692308,
+    "p": 0.91990400479976
+   },
+   "prose_history, non-Atticizing": {
+    "n": 18,
+    "spearman": -0.11455108359133127,
+    "p": 0.6835658217089146
+   },
+   "prose_narrative": {
+    "n": 11,
+    "spearman": -0.5727272727272728,
+    "p": 0.9683515824208789
+   },
+   "prose_philosophy": {
+    "n": 10,
+    "spearman": 0.7294866524160775,
+    "p": 0.010249487525623718
+   },
+   "prose_oratory": {
+    "n": 8,
+    "spearman": 0.14285714285714285,
+    "p": 0.375931203439828
+   },
+   "all non-Atticizing": {
+    "n": 47,
     "spearman": 0.40234770709837414,
-    "p": 0.0026498675066246686
+    "p": 0.002999850007499625
    },
    "Koine": {
     "n": 25,
     "spearman": -0.43153846153846154,
-    "p": 0.9830008499575021
+    "p": 0.984450777461127
    },
    "Classical": {
     "n": 17,
     "spearman": -0.1106335894182463,
-    "p": 0.6683165841707914
+    "p": 0.6692665366731664
+   }
+  },
+  "men per 1000 words": {
+   "histories_outside_greek_bible": {
+    "n": 22,
+    "mean_bce": 14.508684512767745,
+    "mean_ce": 12.725267876638167,
+    "low": 8.014565750068066,
+    "high": 18.76861278481889,
+    "texts": {
+     "herodotus": 13.76,
+     "thucydides": 11.84,
+     "xenophon_anabasis": 13.74,
+     "xenophon_hellenica": 18.21,
+     "polybius": 16.1,
+     "diodorus": 17.84,
+     "dionysius_antiquities": 10.07,
+     "philo_moses": 12.56,
+     "josephus_war": 15.59,
+     "josephus_antiquities": 10.33,
+     "apollodorus": 13.13,
+     "plutarch_lives": 13.44,
+     "arrian_anabasis": 12.56,
+     "appian": 14.77,
+     "pausanias": 13.61,
+     "aelian": 9.06,
+     "cassius_dio": 16.91,
+     "diogenes_laertius": 11.06,
+     "philostratus_sophists": 18.77,
+     "porphyry_pythagoras": 11.75,
+     "iamblichus": 9.32,
+     "eusebius": 8.01
+    }
+   },
+   "gospels_and_septuagint": {
+    "n": 10,
+    "mean_bce": 0.9409342722425632,
+    "mean_ce": 0.6704907263901385,
+    "low": 0.0,
+    "high": 5.061582588155897,
+    "texts": {
+     "lxx_genesis": 0.22,
+     "lxx_exodus": 0.21,
+     "lxx_1kingdoms": 0.05,
+     "lxx_judith": 0.11,
+     "lxx_2maccabees": 5.06,
+     "lxx_1maccabees": 0.0,
+     "mark": 0.47,
+     "matthew": 1.15,
+     "luke": 0.53,
+     "john": 0.52
+    }
    }
   }
  },
